@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>China Robotics Insider — Insights</title>
+  <link>https://www.robotichina.com/articles.html</link>
+  <description>Independent analysis of China's robotics and semiconductor industries.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 05 Dec 2026 09:26:48 +0000</lastBuildDate>
+  <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Same Tools, 11% More Wafers: The Real Case for Embodied AI in China's Fabs</title>
+    <link>https://www.robotichina.com/china-semiconductor-embodied-ai-leap.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-semiconductor-embodied-ai-leap.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Embodied AI will not break the EUV ceiling, but it can lift output per tool by 11%, shorten ramp and cut $200,000-an-hour downtime. Inside four Chinese deployments and six technology routes.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-semiconductor-embodied-ai.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China's Chip Fabs Run on Robots. Almost None of Them Are Humanoids</title>
+    <link>https://www.robotichina.com/china-semiconductor-robots.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-semiconductor-robots.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <description>China's AMHS market is $1.48B a year and two Japanese firms hold about 90% of it. Inside the four layers of fab automation - vacuum hands, ceiling hoists, aisle robots and the humanoid pilot - and what domestic vendors have actually qualified.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-semiconductor-robots.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Fourteen Chinese Carmakers Now Build Humanoids. The Hard Part Starts After the Demo</title>
+    <link>https://www.robotichina.com/china-automakers-humanoid-robots.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-automakers-humanoid-robots.html</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Fourteen Chinese automakers have humanoid programs. Chery has 3,000 deliveries, GAC has 63,000 km of patrol data, XPeng has a pilot line and a $6.3bn robot unit. Inside the three different businesses hiding behind one headline — and the deployment math that separates them.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-automakers-humanoids.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China Just Put Legged Robots on Its Export Control List. The Hardware Line Spares Humanoids — the Software Line Doesn't</title>
+    <link>https://www.robotichina.com/china-legged-robot-export-controls.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-legged-robot-export-controls.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Announcement No. 63, effective December 29, 2026, requires export licences for heavy, fast or long-range legged robots, high-torque integrated joints, and — critically — operating systems, simulation, training and motion-control technology designed for any legged robot. Unitree fell 8%, XPENG says IRON is compliant. Here is what the numbers actually cover.</description>
+    <media:content url="https://www.robotichina.com/assets/products/robot-export.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Hefei, China's Inland Robot Factory: Who Moved Production There, and What Is Real | China Robotics Insider</title>
+    <link>https://www.robotichina.com/hefei-china-robot-factory.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/hefei-china-robot-factory.html</guid>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    <description>The inland city of Hefei has gathered nearly 200 robot and embodied-AI companies. Geek+, YouiBot, LimX Dynamics, X Square and KUKA China have opened bases there. This analysis covers the spillover supply chain, state funds, training grounds, local makers, and which projects are still R&amp;D, modules or integration rather than volume factories.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Inside China's Intimate-Robot Industry: Doll Makers, AI Companions, and the Regulation Gap | China Robotics Insider</title>
+    <link>https://www.robotichina.com/china-intimate-companion-robots.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-intimate-companion-robots.html</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    <description>China's realistic adult-oriented doll makers are adding servo heads, LLM conversation and tactile sensors to a TPE and silicone export base. Who the main makers are, what the AI layer does, how prices compare with Realbotix, and where Chinese regulation and ethics still leave gaps.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>China's Robot Stocks Rebounded After a Week of Carnage: Musk, Margin Rules, and Beijing's Plan | China Robotics Insider</title>
+    <link>https://www.robotichina.com/china-humanoid-stocks-rebound-musk-policy.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-humanoid-stocks-rebound-musk-policy.html</guid>
+    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    <description>After a seven-session, 23.6% drawdown, A-share humanoid stocks rebounded sharply on November 23, 2026. Three forces converged: Musk's Optimus timeline, a broad market liquidity reset, and stacked domestic robot policy. What moved the tape, and what it says about the China humanoid trade.</description>
+    <media:content url="https://www.robotichina.com/assets/art-policy.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Unitree at APEC 2026: A Founder's Speech, a Street Show, and No Service Contract | China Robotics Insider</title>
+    <link>https://www.robotichina.com/unitree-apec-2026-shenzhen.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/unitree-apec-2026-shenzhen.html</guid>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Unitree's APEC week split in two: Wang Xingxing on the CEO Summit stage, G1 humanoids performing for foreign visitors on a Longgang street. The robots that actually staffed the summit belonged to other companies — and Unitree's first post-IPO quarter explains why the difference matters.</description>
+    <media:content url="https://www.robotichina.com/assets/apec-2026/robot-street.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Nvidia Without Jensen Huang: Which Chinese Robot Makers Are Exposed? | China Robotics Insider</title>
+    <link>https://www.robotichina.com/nvidia-ceo-exit-china-robot-makers.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/nvidia-ceo-exit-china-robot-makers.html</guid>
+    <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    <description>Jetson Thor and Isaac GR00T made Nvidia the default brain supplier for China's humanoids. With Jensen Huang gone, the hardware ships on — but the strategic cover, the roadmap attention and the lobbying are not guaranteed.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>AgiBot's Innovation Day 2026: 20,000 Robots, ¥2B Half-Year Revenue, and a New "Worken" Metric for the Deployment Era</title>
+    <link>https://www.robotichina.com/agibot-innovation-day-2026.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/agibot-innovation-day-2026.html</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    <description>AgiBot (智元) says it has produced 20,000 robots, booked ~¥2B H1 revenue and claims 43% of the global humanoid market. At Innovation Day 2026 it unveiled Worken, a new 'effective intelligent work hours' metric, the AHA3 architecture, GO-3 Preview and WITA-Omni 1.0.</description>
+    <media:content url="https://www.robotichina.com/assets/products/agibot-a2.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China's Embodied-AI Data Collection Business: ¥500/Hour Teleop Data, 100+ Training Centers, and a "Buy the Robot, Buy Back the Data" Debate</title>
+    <link>https://www.robotichina.com/china-embodied-ai-data-collection-business.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-embodied-ai-data-collection-business.html</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    <description>China has built 100+ embodied-AI data collection centers turning human teleoperation into robot training data. The economics: ¥500-1,000 per hour for gold-standard teleop data, a 90% data gap, and a contested 'state buys robots, companies buy back data' model.</description>
+    <media:content url="https://www.robotichina.com/assets/products/paxini.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Inovance Q3 2026 Earnings: Automation Hits +33%, but Profit and Cash Tell a Second Story</title>
+    <link>https://www.robotichina.com/inovance-q3-2026-earnings.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/inovance-q3-2026-earnings.html</guid>
+    <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    <description>Inovance (300124.SZ) Q3 2026: 9M revenue ¥37.96B (+19.9%), but recurring profit flat at ¥3.91B and operating cash flow down 77%. General automation +33% on AI capex; InoBot W1 embodied robot debuts.</description>
+    <media:content url="https://www.robotichina.com/assets/products/inovance.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Unitree H2-X "Kung Fu Legend Guardian": What We Know (and Don't) | China Robotics Insider</title>
+    <link>https://www.robotichina.com/unitree-h2-x-kung-fu-guardian.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/unitree-h2-x-kung-fu-guardian.html</guid>
+    <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    <description>Unitree's Oct 21, 2026 H2-X does backflips, jumps 4 meters, lifts a car and blocks knife strikes — 8-hour claimed endurance, no price. Specs, positioning and what's marketing vs real.</description>
+    <media:content url="https://www.robotichina.com/assets/products/h2-vs-atlas.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Unitree Q3 2026 Earnings: Revenue Accelerates to +70%, but Profit Dipped as R&amp;D Triples for Foundation Models</title>
+    <link>https://www.robotichina.com/unitree-q3-earnings-preview.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/unitree-q3-earnings-preview.html</guid>
+    <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    <description>Unitree (688836.SH) first post-IPO report: Q3 revenue ¥665M (+69.9%), but net profit ¥113M (-17.4%) as R&amp;D jumped 250% into embodied-AI models and compute. Orders and inventory point to a Q4 delivery ramp.</description>
+    <media:content url="https://www.robotichina.com/assets/products/unitree-g1.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China Harmonic Drive Reducer Suppliers: The 2026 Buyer's Guide (Leaderdrive vs HDS)</title>
+    <link>https://www.robotichina.com/china-harmonic-drive-reducer-suppliers.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-harmonic-drive-reducer-suppliers.html</guid>
+    <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    <description>China has become the world's second-largest producer of harmonic drive reducers. Leaderdrive (绿的谐波, 688017.SH) holds 60%+ of China's domestic market and supplies Tesla Optimus. Here are the top Chinese suppliers, specs and price gaps vs. Japan's Harmonic Drive Systems.</description>
+  </item>
+  <item>
+    <title>Is Roborock Chinese? Where Are Roborock Vacuums Made? The Full 2026 Guide</title>
+    <link>https://www.robotichina.com/china-roborock-company.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-roborock-company.html</guid>
+    <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    <description>Yes, Roborock (石头科技, 688169.SH) is a Chinese company headquartered in Beijing. Founded 2014 by Richard Chang, Xiaomi ecosystem, 2025 revenue RMB 18.7B, #1 global smart cleaning robot brand by IDC. Here's where its vacuums are actually made.</description>
+    <media:content url="https://www.robotichina.com/assets/products/roborock.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Winverse AI: DeepSeek Leads $40M Seed Round for Ex-Tencent Scientist's Robot Brain Startup</title>
+    <link>https://www.robotichina.com/china-winverse-ai-deepseek.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-winverse-ai-deepseek.html</guid>
+    <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+    <description>DeepSeek is leading a tens-of-millions-dollar seed round in Winverse AI, founded by ex-Tencent chief scientist Han Hu (Swin Transformer author). Valuation ~$400M. Meituan Long-Z also in.</description>
+  </item>
+  <item>
+    <title>China's AgiBot Built 20,000 Humanoid Robots — More Than the Whole World Sold in 2025</title>
+    <link>https://www.robotichina.com/china-agibot-20000-robots.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-agibot-20000-robots.html</guid>
+    <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+    <description>AgiBot (智元机器人) delivered its 20,000th humanoid robot on Sep 24, 2026 — 300 deployed at Chimelong theme park. IFR says only ~7,000 humanoids were sold globally in all of 2025. How China scaled 3x in 6 months.</description>
+    <media:content url="https://www.robotichina.com/assets/products/agibot-a2.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China Service Robotics Market 2026: Delivery, Cleaning &amp; the Software Layer Behind 85% of Global Shipments</title>
+    <link>https://www.robotichina.com/china-service-robotics-market.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-service-robotics-market.html</guid>
+    <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+    <description>China service robotics market: ~$400M commercial service robots in 2026 (IDC), 85%+ of global robot-vacuum shipments by Chinese brands. Pudu, Geek+, Gausium, Ecovacs and the software layer — dispatch, fleet and cloud brain — that US and European rivals no longer lead.</description>
+    <media:content url="https://www.robotichina.com/assets/products/pudu.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China vs. the US &amp; Europe in Humanoid Robots: Who Actually Ships in 2026?</title>
+    <link>https://www.robotichina.com/china-humanoid-market-vs-us-europe.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-humanoid-market-vs-us-europe.html</guid>
+    <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+    <description>Global humanoid shipments topped 22,000-36,000 units in H1 2026 — 86-97% of them Chinese. Figure AI is worth $39B, Tesla targets 50,000 Optimus units, but China is shipping volume. The data, both tallying methods, and what to watch.</description>
+    <media:content url="https://www.robotichina.com/assets/products/unitree-g1.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China's Educational Robot Market: Size, Policy &amp; the Companies Teaching Robots in Schools</title>
+    <link>https://www.robotichina.com/china-educational-robots-market.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-educational-robots-market.html</guid>
+    <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+    <description>China's educational robot market: RMB 1.07B hardware sales in H1 2025 (+12.5%), RMB 3.9B by 2029 (IDC). Policy drivers, UBTECH/Makeblock/Dobot vendors, and how China compares with the US and Japan.</description>
+    <media:content url="https://www.robotichina.com/assets/products/educational-robot.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China Robotics Market Size 2026: The Data Behind the World's #1 Robot Market</title>
+    <link>https://www.robotichina.com/china-robotics-market.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-robotics-market.html</guid>
+    <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+    <description>China's robotics market: RMB 300B+ revenue in 2025 (MIIT), ~28% of global demand. Cloud robotics $2.84B by 2035, educational robots RMB 3.9B by 2029, clean-room robots $1.1B in 2025 — sized with sources.</description>
+    <media:content url="https://www.robotichina.com/assets/products/robot-export.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China AMR &amp; AGV Suppliers: Geek+, Quicktron, Seer, VisionNav vs Locus, MiR, GreyOrange</title>
+    <link>https://www.robotichina.com/china-amr-agv-suppliers.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-amr-agv-suppliers.html</guid>
+    <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    <description>Chinese AMR/AGV suppliers Geek+, Quicktron, Seer Robotics, VisionNav and Hikrobot compared with Locus Robotics, MiR and GreyOrange. Specs, price, navigation and warehouse use cases.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Chinese Cobots vs Universal Robots: JAKA, AUBO, Dobot Take the Volume | China Robotics Insider</title>
+    <link>https://www.robotichina.com/china-cobots-vs-universal-robots.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-cobots-vs-universal-robots.html</guid>
+    <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
+    <description>How Chinese cobots (JAKA, AUBO, Dobot, Elite) compare to Universal Robots — specs, price, software, payload and reach. Chinese brands now hold ~85% of China's cobot market and are exporting aggressively.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Chinese Planetary Roller Screws vs GSA &amp; Rollvis: The 80% Import Gap Inside Every Humanoid Leg | China Robotics Insider</title>
+    <link>https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-planetary-roller-screws-vs-gsa-rollvis.html</guid>
+    <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
+    <description>Swiss GSA and Rollvis supply over half the world's planetary roller screws — the $1,350-2,700 linear actuators inside every humanoid leg. China still imports 80-85%, but prices are collapsing from ¥10,000 to ¥2,000, Shuanglin is building a 100,000-unit line, and NOUS ROBOT made the world's smallest screw at under ¥100. How the last Swiss bottleneck is breaking.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>China's Six-Axis Force Sensors vs ATI: 80.3% Share and a ¥50,000 Price Gap | China Robotics Insider</title>
+    <link>https://www.robotichina.com/china-six-axis-force-sensors-vs-ati.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-six-axis-force-sensors-vs-ati.html</guid>
+    <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    <description>America's ATI dominated six-axis force/torque sensors for 30 years — the robot industry's 'sense of touch'. In 2025, Chinese suppliers took 92.8% of China's humanoid robot F/T sensor market, led by Bluetech at 80.3%, at prices of ¥5,000-30,000 vs ATI's ¥70,000-80,000. How rocket scientists broke the last sensing monopoly.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>Chinese RV Reducers vs Nabtesco: How 24.98% Is Cracking a 60% Japanese Monopoly | China Robotics Insider</title>
+    <link>https://www.robotichina.com/china-rv-reducers-vs-nabtesco.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-rv-reducers-vs-nabtesco.html</guid>
+    <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    <description>Japan's Nabtesco still holds ~60% of the global RV reducer market for robot joints. But China's Shuanghuan Drive reached 24.98% domestic share, is shipping RV reducers into Tesla Optimus hips, and has cut the average price to ¥2,950. How the 30-year monopoly is breaking — and what it means for humanoid robots.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>UBTECH UWORLD U1 vs Tesla Optimus: 13,361 Orders Start Shipping Today | China Robotics Insider</title>
+    <link>https://www.robotichina.com/ubtech-uworld-u1-vs-optimus.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/ubtech-uworld-u1-vs-optimus.html</guid>
+    <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    <description>UBTECH starts delivering its UWORLD U1 companion humanoid on Sep 16 after 13,361 pre-orders — 88 DoF, prices from RMB 119,800 to 990,000. How the world's first mass-market consumer humanoid compares to Tesla Optimus, and whether the emotional-companion bet can outlast the industrial reality.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>China's Harmonic Reducers vs Harmonic Drive: 58% to 10% | China Robotics Insider</title>
+    <link>https://www.robotichina.com/china-harmonic-reducers-vs-harmonic-drive.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-harmonic-reducers-vs-harmonic-drive.html</guid>
+    <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+    <description>Harmonic Drive held 58% of the global harmonic reducer market for decades. In 2025 China's Leaderdrive passed it in its home market, took 80-90% of China's humanoid reducers, and is the only Chinese maker profitable at scale. How the robot-joint war is turning.</description>
+    <media:content url="https://www.robotichina.com/assets/og-default.jpg" medium="image"/>
+  </item>
+  <item>
+    <title>China's Cloud Robotics: The $14B Bet That Robot Brains Belong in the Cloud</title>
+    <link>https://www.robotichina.com/china-cloud-robotics.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-cloud-robotics.html</guid>
+    <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+    <description>China's cloud robotics market: $14.2B globally in 2026, ¥412.6B at home. CloudMinds' XR-4 and the ¥3B-seed-round Datta Robotics are betting 5G cloud brains beat on-device AI — the Huawei-style playbook for humanoids.</description>
+    <media:content url="https://www.robotichina.com/assets/products/cloud-robotics.webp" medium="image"/>
+  </item>
+</channel>
+</rss>
