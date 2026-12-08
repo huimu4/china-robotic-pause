@@ -511,6 +511,12 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://www.robotichina.com/database/company-dings.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://www.robotichina.com/database/company-dobot.html</loc>
     <lastmod>2026-08-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -589,6 +595,12 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://www.robotichina.com/database/company-kinco.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://www.robotichina.com/database/company-kuka.html</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -608,7 +620,7 @@
   </url>
   <url>
     <loc>https://www.robotichina.com/database/company-moons.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -917,6 +929,18 @@
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.robotichina.com/database/company-roborock.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.robotichina.com/database/company-wuzhou.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://www.robotichina.com/geek-plus-amr.html</loc>
