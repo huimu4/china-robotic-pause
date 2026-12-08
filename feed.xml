@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 09:26:48 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>From Tokens to Torque: China's Model Labs Enter Physical AI</title>
+    <link>https://www.robotichina.com/china-llm-labs-physical-ai.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-llm-labs-physical-ai.html</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Alibaba, Tencent, ByteDance, Zhipu, iFlytek, SenseTime, DeepSeek and MiniMax are all in robotics now, in four different postures. Who sells brains, who builds hands, and why the open-weight model may be eating the moat.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-llm-physical-ai.webp" medium="image"/>
+  </item>
   <item>
     <title>Same Tools, 11% More Wafers: The Real Case for Embodied AI in China's Fabs</title>
     <link>https://www.robotichina.com/china-semiconductor-embodied-ai-leap.html</link>
