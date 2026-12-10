@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Joints, Not Alliances: How China and Korea Cooperate on Robots</title>
+    <link>https://www.robotichina.com/china-korea-robotics-cooperation.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-korea-robotics-cooperation.html</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Korea buys Chinese humanoid bodies, sells Chinese factories its reducers and holds minority stakes in the labs. Inside three flows that all run one way — and a window both sides expect to close in 2028.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-korea-robotics.webp" medium="image"/>
+  </item>
   <item>
     <title>From Tokens to Torque: China's Model Labs Enter Physical AI</title>
     <link>https://www.robotichina.com/china-llm-labs-physical-ai.html</link>
