@@ -1,0 +1,125 @@
+================================================================================
+FILE: china-six-axis-force-sensors-vs-ati.html
+TITLE: China's Six-Axis Force Sensors vs ATI: 80.3% Share
+DESC: America's ATI dominated six-axis force/torque sensors for 30 years — the robot industry's 'sense of touch'.
+[h1] China's Six-Axis Force Sensors vs ATI: 80.3% Share and a ¥50,000 Price Gap
+[p] Every time a robot feels how hard it is gripping — whether crushing a bottle cap at 0.1N precision or sensing a human handshake — it is reading a six-axis force/torque sensor. For 30 years, that part was an American monopoly: ATI Industrial Automation's sensors were the industry's sense of touch, and China paid ¥70,000-80,000 per unit for them. Then the Chinese humanoid boom rewired the market. In 2025, Chinese suppliers took 92.8% of China's humanoid F/T sensor market — Bluetech alone at 80.3% — at prices of ¥5,000-30,000. The last sensing monopoly just broke, and it broke because the buyers were Chinese humanoid makers who could not afford ATI.
+[p] Force/torque sensors are the robot equivalent of proprioception — the sense that tells a machine how much force it is applying in all three linear and three rotational axes at once. Without one, a robot arm crushes everything it touches. For three decades the standard was set by one American company: ATI Industrial Automation, the global leader with roughly 22% market share, whose product line spans loads from 500 N to 65,000 N and whose sensors ship with FANUC, Universal Robots and KUKA integration kits. The global top five — ATI, Schunk, AMTI and peers — controlled more than 60% of industry revenue in 2024.
+[p] In China, the premium segments ATI still dominates tell the story of what used to happen everywhere: ATI held about 37.6% share in China's high-end research, aerospace and automotive testing segments in 2025, and foreign premium six-axis sensors sold for ¥70,000-80,000 per unit. Then came the humanoid boom — and the rules changed.
+[h2] The reversal, in numbers
+[p] The CCID report (with China Electronics News) that landed in August 2026 quantified how completely the humanoid segment flipped. In 2025, Chinese humanoid robots used roughly 13,200 six-axis force sensors — the first year above 10,000 — worth about RMB 330 million. And the top three suppliers, all Chinese, took 92.8% of the market:
+[th] Dimension
+[th] ATI Industrial Automation (US)
+[th] Bluetech (China)
+[th] Kunwei / Yuli (China)
+[th] Global share
+[td] ~22% of force/torque sensors; top-5 hold 60%+
+[td] China humanoid share 80.3% (2025)
+[td] Kunwei 9.2%, Yuli 3.3% (2025 humanoid)
+[th] China premium segment
+[td] 37.6% (2025, research/aerospace/auto-test)
+[td] Mass-market + humanoid leader
+[td] Kunwei: 53% of smart-robot (humanoid+cobot) shipments, MIR 2025
+[th] Price per sensor
+[td] ¥70,000-80,000 (premium import)
+[td] ¥5,000-30,000 mainstream range
+[td] Similar domestic range
+[th] Precision
+[td] Space/aerospace-grade, 30+ yr field data
+[td] Repeatability better than 0.1% FS; 1,000-Hz-class response
+[td] Kunwei: repeatability <0.1% FS, aerospace calibration
+[th] Customization lead
+[td] 6-8 weeks
+[td] 2-3 weeks, automated production line
+[td] Multi-version parallel iteration
+[th] Humanoid customers
+[td] FANUC, UR, KUKA integration (industrial)
+[td] AgiBot, Xiaomi, UBTECH, Galbot
+[td] Yuli: heavy-load humanoids & quadrupeds (50-1000 Nm)
+[p] The price line is the headline: Chinese mainstream sensors run ¥5,000-30,000 versus ¥70,000-80,000 for foreign premium units — a 50-70% cut that industry reports say has driven single-sensor prices down 30-40% overall. Since six-axis force sensors account for roughly 16% of a humanoid robot's BOM cost, that gap is the difference between a ¥99,000 consumer robot and a ¥250,000 research robot.
+[h2] Why China won: rockets, factories and buyers
+[p] 1. Aerospace heritage. The two leaders both trace their teams to China Aerospace Science and Technology Corporation. Bluetech and Kunwei applied space-grade strain-gauge physics and calibration to ground robots — the same 'rocket science' that gave ATI its edge is now embedded in Chinese founders' DNA. Bluetech reports precision to a thousandth of a percent-class repeatability with a 10,000-Hz-class response.
+[p] 2. Full automation. Bluetech built China's first fully automated force-sensor production line, replacing manual strain-gauge bonding (the industry's historic bottleneck). The result: custom samples in 2-3 weeks versus 6-8 weeks at international vendors, and multi-version parallel iteration — exactly what fast-moving humanoid startups need.
+[p] 3. The buyer is the moat. In 2025, Chinese humanoid startups' purchasing of six-axis sensors exceeded traditional industrial robot makers for the first time. Bluetech's customer list — AgiBot, Xiaomi, UBTECH, Galbot — is the same list defining the world's fastest-scaling humanoid companies. When your customers are the people who ship 10,000-unit humanoid orders, you win the design-ins for the next generation.
+[p] 4. The global humanoid prize. The humanoid force-sensor market is where the real war is. Global humanoid F/T sensors were worth US$621 million in 2025 and are projected to reach US$6.8 billion by 2034 (41.1% CAGR) — and ATI still leads that segment globally. China's domestic victory is the beachhead; the export battle for every humanoid arm built outside China is just starting, and it will be fought on price.
+[h2] What it means for buyers and investors
+[p] For a humanoid or cobot maker, the decision is now easy: dual-source and re-benchmark. Chinese six-axis sensors have crossed the reliability line for production robots, and at a third of the price they are no longer a compromise. Keep ATI for extreme duty or aerospace-grade applications — the field data moat is real — but for consumer humanoids, the Chinese suppliers are the only economic choice. For an investor, this is the cleanest 'localization completed' signal in the supply chain: 92.8% domestic share, sub-0.1% FS repeatability, and customers that ship. Watch Bluetech's path to IPO (it is already the market-defining name), Kunwei's robot-games validation, and whether Keli Sensing or AVIC Electromechanical convert their BOM-cost position into volume in 2027. The touch of the humanoid era is Chinese — and it costs a third as much.
+[h2] Related reading
+[h3] Chinese RV Reducers vs Nabtesco: How 24.98% Is Cracking a 60% Monopoly
+[p] Nabtesco holds ~60% of global RV reducers; Shuanghuan reached 24.98% domestic share and ships into Tesla Optimus' waist at ¥2,950 average price.
+[h3] Chinese Harmonic Reducers vs Harmonic Drive: The Other Gear War
+[p] How China's ~68% localization rate and Leaderdrive's pricing took on the Japanese harmonic monopoly.
+[h3] China's Frameless Torque Motor Suppliers: The Muscles of Humanoid Joints
+[p] The frameless torque motors inside every humanoid joint — and the Chinese makers chasing Kolmorgen and TQ.
+[h3] China's Humanoid Actuator Suppliers: Sanhua, Tuopu and the Components Inside Every Joint
+[p] The actuator stack — motor, gearbox, encoder, driver — and the Chinese suppliers riding the humanoid wave.
+[h2] More analysis
+[h3] Track the companies behind the sensors
+[p] Profiles for Bluetech, Kunwei, Yuli, Keli Sensing, AVIC Electromechanical and 95+ more Chinese robot and component makers.
+================================================================================
+FILE: china-lidar-suppliers.html
+TITLE: China's LiDAR Suppliers: Sensors Behind Robots and Cars
+DESC: China dominates the global LiDAR market. We profile the suppliers — Hesai, RoboSense, Seyond, Huawei — and how they now power robots, humanoids and cars.
+[h1] China's LiDAR Suppliers: The Sensors Powering Robots & Cars
+[p] Chinese companies make roughly 95% of the world's automotive LiDAR — and they are now powering the eyes of robots. Meet the suppliers and the technology race behind them.
+[h2] Frequently asked questions
+[h3] Who is the world's largest LiDAR maker?
+[p] Hesai leads with 120+ major OEM programs and roughly 380k units shipped in 2024. China as a whole makes about 95% of global automotive-grade LiDAR.
+[h3] Do humanoid robots need LiDAR?
+[p] Many do — LiDAR gives robots 360° depth perception for navigation and obstacle avoidance that cameras alone can't reliably provide, especially in motion.
+[h3] Which Chinese LiDAR companies are most relevant to robotics?
+[p] Hesai, RoboSense, Seyond and Huawei dominate automotive LiDAR; for robots, the same sensors are now commodity-grade at half the price of Western rivals.
+[p] Searching for "Chinese LiDAR suppliers" usually starts with a car question — but the fastest-growing answer is now about robots. Chinese companies made roughly 95% of the world's automotive LiDAR in 2025, and that same hardware is becoming the default eye for humanoids, robot dogs, lawnmowers and warehouse bots. Here is who makes it.
+[h2] Why China dominates
+[p] LiDAR used to be a niche, Velodyne-dominated market with five-figure price tags. China flipped it into a commodity by controlling three things at once: chip design (SPAD-SoC), manufacturing scale and brutal cost engineering. RoboSense's average selling price fell 52% year-on-year in early 2026 to about US$197 — at that price, LiDAR stops being a luxury and becomes a standard robot component.
+[h2] The leading players
+[th] Company
+[td] Hesai (禾赛)
+[td] RoboSense (速腾)
+[td] Seyond (图达通)
+[th] HQ
+[td] Shanghai
+[td] Shenzhen
+[td] Shanghai
+[th] Automotive share
+[td] #1 (~51-55% in 2026)
+[td] #4 (~12.8%)
+[td] #3 (~15.8%)
+[th] Robotics play
+[td] Picasso 6D full-color, FTX
+[td] #1 in global robot LiDAR (GGII Q1 2026)
+[td] Robin series, long-range
+[th] Key tech
+[td] SPAD-SoC, 6D full-color
+[td] EOCENE SPAD-SoC, Phoenix/Peacock chips, E2
+[td] Robin, high-end freespace
+[th] 2026 signal
+[td] 51% share Feb 2026, 13 months #1
+[td] H1 719k units (+169.6%), robotics +510%
+[td] Q2 +385% YoY
+[h3] Hesai (禾赛) — the volume king
+[p] Hesai is the global #1 in ADAS main LiDAR, holding roughly 51% of the Chinese market by February 2026 and 13 consecutive months at the top. It shipped more than 40% of the market in 2025 and pioneered the "6D full-color LiDAR" era with its in-house Picasso SPAD-SoC, which fuses point clouds with RGB for what it calls spatial intelligence. Its ATX unit broke into Japan's Toyota ecosystem — a rare foreign win for Chinese sensor makers.
+[h3] RoboSense (速腾) — the robotics champion
+[p] RoboSense (HKEX: 2498) is the most important name in robot LiDAR right now: it ranked #1 globally in robotics LiDAR shipments in Q1 2026, and its robotics business grew 510% year-on-year in H1 2026 while total sales hit 719,200 units (+169.6%). Its E1R all-solid-state LiDAR — compact, cheap and automotive-grade — is inside robot lawnmowers, cleaning bots and humanoids, with a record three-year, 1.2-million-unit order from KUMAR in 2025. The E2 and its EOCENE SPAD-SoC chips (Phoenix, Peacock) push robot perception toward image-grade 3D.
+[h3] Seyond (图达通) and Huawei
+[p] Seyond holds third place (~15.8%) with its long-range Robin series and is the fastest-growing premium player (+385% in Q2 2026). Huawei is the other giant — it pairs LiDAR with its own vehicle compute, holding roughly 24-26% share and shaping the market through its broader intelligent-driving ecosystem. Together Hesai, Huawei, Seyond and RoboSense control well over 90% of the market.
+[h3] The robot-native players
+[p] Beyond the auto giants, a second tier feeds robots directly: Slamtec (思岚) in Shanghai dominates 2D LiDAR for AMRs and vacuums, and YDLIDAR supplies low-cost 2D units from a few dollars up for makers and education robots. For robotics buyers, the split is simple: 2D LiDAR from Slamtec/YDLIDAR for indoor navigation; 3D solid-state from RoboSense/Hesai for perception-heavy machines.
+[h2] Why this matters for robots
+[p] The humanoid and quadruped boom needs cheap, reliable 3D perception. Unitree ships its own 4D LiDAR; RoboSense and Hesai are betting their automotive-scale economics will make "eyes" cheap enough for every robot. China's LiDAR duopoly is exporting its car-supply-chain playbook to robotics — the same story as harmonic drives and dexterous hands: components that used to be exotic are becoming commodities built at Chinese scale.
+[h2] What to watch
+[li] SPAD-SoC commoditization — when image-grade chips drop below US$100, every humanoid ships with stereo 3D as standard.
+[li] Robot-native form factors — RoboSense's E1R/E2 and Hesai's FTX are designed for robots, not cars; watch which wins the humanoid supply chain.
+[li] The 6D full-color race — fusing point clouds with RGB could make tactile-visual AI much cheaper to train.
+[h2] Related reading
+[h3] Hesai — Profile
+[p] Shanghai's global #1 in ADAS LiDAR and its robotics push.
+[h3] RoboSense — Profile
+[p] Shenzhen's robot-LiDAR champion and its EOCENE chip architecture.
+[h3] Orbbec — Depth Cameras
+[p] The stereo-vision alternative to LiDAR from the same sensor ecosystem.
+[h3] China's Dexterous Hand Suppliers
+[p] The other component supply chain deciding the humanoid race.
+[h2] More analysis
+[h3] Explore the sensor giants
+[p] Profiles, product pages and supplier analysis for China's robotics ecosystem.

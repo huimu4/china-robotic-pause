@@ -1,0 +1,206 @@
+================================================================================
+FILE: china-planetary-roller-screws-vs-gsa-rollvis.html
+TITLE: Planetary Roller Screws: China's 80% Import Gap
+DESC: Swiss GSA and Rollvis supply over half the world's planetary roller screws — the $1,350-2,700 linear actuators inside every humanoid leg.
+[h1] Chinese Planetary Roller Screws vs GSA & Rollvis: The 80% Import Gap Inside Every Humanoid Leg
+[p] Every humanoid that can walk owes its knees to a Swiss screw. Tesla's Optimus Gen 2 carries 14 inverted planetary roller screws — the linear actuators that push its hips, thighs and calves — and the suppliers named in teardown reports are GSA and Rollvis of Switzerland, who together hold more than half of a global market worth over a billion dollars. China still imports 80-85% of the planetary roller screws its robot industry uses. That is the gap now closing fastest: prices fell from ¥10,000 to about ¥2,000 per screw in a year, Shuanglin is standing up a 100,000-set production line, and NOUS ROBOT put the world's smallest roller screw — 1.5 mm across — into mass production at under ¥100 a unit.
+[p] A planetary roller screw is the strongest way known to turn a spinning motor into a straight push. Instead of steel balls rolling at points, a ring of threaded rollers makes line contact with the shaft — so a roller screw of the same size as a ball screw carries far more load, runs stiffer, and survives repeated impact. That is exactly what a knee, hip or ankle does when a 50 kg humanoid lands a step. The roller screw is the single most expensive component category in a humanoid's bill of materials — reducers and roller screws together account for roughly 33% of a robot's BOM, and one humanoid-grade screw costs an estimated $1,350-2,700 (J.P. Morgan, 2025).
+[p] For decades, almost nobody outside a handful of Swiss, Swedish, German and American factories could make one to spec. That wall is what the Chinese supply chain is now climbing — with a speed and a price curve that are rewriting who gets to sell the humanoid era its legs.
+[h2] The screw that decides how strong a robot is
+[p] Tesla's Optimus Gen 2, unveiled December 2023, is the most documented example: 28 custom actuators — 14 rotary (frameless torque motor + harmonic drive) and 14 linear (frameless torque motor + planetary roller screw), distributed through arms and legs. Teardown and supply-chain research report that the linear actuators use inverted-type roller screws supplied by Switzerland's GSA, deployed across upper arm, lower arm, thigh and lower leg. Figure AI, Agility Robotics and 1X Technologies also build roller-screw linear actuators into their robots, and Chinese humanoid programs — Unitree, UBTECH, AgiBot, Kepler and dozens more — now specify them as standard.
+[p] The manufacturing bar explains the bottleneck. Each screw and roller is case-hardened alloy steel, ground after heat treatment so shaft and rollers hold thread-lead error to roughly 3 micrometers — about one-twentieth the width of a human hair — on specialized multi-axis thread grinders that very few factories on Earth own. That is why output has not scaled with demand, why the market is growing at over 30% a year, and why Jefferies sized the global planetary roller screw market at roughly $1.8 billion with a 5-year CAGR above 30% as humanoid programs move from prototypes to production runs.
+[h2] The Swiss stranglehold
+[p] Planetary roller screws are the most concentrated precision component in robotics. Switzerland's GSA (Gewinde Satelliten Antriebe AG, founded 1982, linked to the century-old thread-grinder Gewinde Ziegler) and Rollvis (founded in Geneva 1970, acquired by GSA around 2016) are consistently reported as holding more than half of global supply. Sweden's Ewellix — the former SKF linear-motion division, sold to Triton in 2018 and acquired by Germany's Schaeffler in 2022 for about EUR 582 million — is the third pillar. America's Moog builds both standard and inverted roller screws at its Presezzo plant near Bergamo, Italy; Bosch Rexroth sells PLSA screw assemblies; Tolomatic integrates them into US actuator lines.
+[p] For China the math is stark: domestic market still roughly 80-85% import-dependent, with GSA, Rollvis and Ewellix holding about 70% of China's own planetary roller screw market, according to Chinese industry research. In other words, the country that makes more humanoid robots than anywhere else was paying Swiss prices for the component that decides whether those robots can stand.
+[h2] The comparison: Swiss incumbents vs Chinese challengers
+[th] Dimension
+[th] GSA / Rollvis (Switzerland)
+[th] Nanjing Process Equipment (China)
+[th] Shuanglin / NOUS ROBOT (China)
+[th] Global position
+[td] >50% combined global supply; GSA acquired Rollvis ~2016
+[td] Most-cited Chinese producer with mass-production capability
+[td] Shuanglin: 100,000-set line planned 2026; NOUS: world's smallest 1.5mm screw in volume
+[th] China market share
+[td] GSA + Rollvis + Ewellix ≈ 70% of China; imports 80-85% overall
+[td] Leading domestic brand; import substitution reference
+[td] Sample / early-volume stage, ramping 2026
+[th] Price per unit
+[td] ~$1,350-2,700 (humanoid-grade, J.P. Morgan 2025)
+[td] ~¥2,000-3,000 typical domestic (2025, down from ¥10,000)
+[td] NOUS micro screw <¥100; Shuanglin mini screw 3.7g
+[th] Precision
+[td] C3-C5 with decades of field data; ~3 µm lead tolerance
+[td] C5-class grinding, closing gap (2-3 grades behind)
+[td] NOUS C5-level mass production; Shuanglin 0.003mm precision claimed
+[th] Load & life
+[td] Benchmark dynamic load; 8-9/10 yield; 100k+ units/month
+[td] ~30% lower dynamic load; life 20-50% shorter; yield 60-70%
+[td] Shuanglin claims 300% load gain; NOUS 3M-cycle life on 1.5mm screw
+[th] Humanoid exposure
+[td] Optimus Gen 2 linear actuators (reported GSA); Figure/Agility/1X
+[td] Sampling with domestic humanoid programs
+[td] NOUS 1.5mm linear joints adopted by leading domestic humanoids; Shuanglin samples to NEV-backed humanoid maker
+[p] The honest gap is in volume and consistency, not existence. Chinese makers have crossed the "we can make it" threshold; the question now is whether they can make 100,000 nearly identical screws a month — which is precisely where the automotive supply chain that entered this market excels.
+[h2] The Chinese charge: gearmakers, then automakers
+[p] China's roller screw push started with precision-machine veterans — Nanjing Process Equipment (the most frequently cited domestic producer with genuine mass-production capability) and Shandong's Best Precision. Then the money arrived. In October 2024, automotive-parts maker Shanghai Beite Technology announced a roughly RMB 1.85 billion (~$260 million) investment in a dedicated planetary roller screw production base. Industry tracking shows A-share companies announcing hundreds of billions of yuan of screw capacity since 2025, including Wuzhou New Spring's 98,000-set planetary roller screw plan in Xinchang, Zhejiang.
+[p] The most interesting entrants are automotive suppliers, because they bring what roller screws actually need: batch manufacturing discipline, automotive-grade quality systems, and cost control learned over decades.
+[p] Shuanglin Co. developed a self-designed inverted planetary roller screw it says carries 300% higher load with 0.003mm precision for humanoid use, delivered its first sample batch for a humanoid joint-module program in 2025, and is scheduling a 100,000-set mass production line for 2026 after a 1,500-set pilot line. Best Precision entered through Germany's KISSLING acquisition and targets batch supply in 2026. Hengli Hydraulic is going one level up, building integrated "screw + motor + encoder" linear actuators on its hydraulic-cylinder distribution channels. Dingzhi Technology took the micro route — hollow micro roller screws aimed at fingers and wrists, an under-served corner of the market.
+[p] And then there is NOUS ROBOT (Shenzhen, founded 2023 out of a family business with 30+ years of screw manufacturing). Its claim to fame is the world's smallest planetary roller screw — 1.5mm shaft diameter, 5.5mm nut — mass-produced at C5 precision, with a 3-million-cycle life and output locked at under ¥100 per unit, roughly two orders of magnitude below prior sample prices. Its micro linear actuators have been adopted by leading Chinese humanoid makers for next-generation dexterous hands, and its investor list tells the strategic story: SAIC Capital (Angel+, Dec 2025), then a Series A over RMB 100 million led by Shanghai Semiconductor Industry Investment with Lenovo Ventures and Amber Capital (Mar 2026), then a near-100-million RMB A+ round with Shunwei Capital (2026). The same technology platform is being pushed into automotive drive-by-wire chassis — robots and cars sharing one screw.
+[h2] The three bottlenecks that decide the race
+[p] 1. Grinding machines. The highest-threshold step — grinding the nut's internal multi-start thread — still depends on high-precision thread grinders imported from Japan and Europe, with long lead times and unit costs in the millions. Domestic candidates include Qinchuan Machine Tool (which builds both grinders and screws), Huachen Equipment and Zhejiang Hademann. Whoever secures stable grinders, or builds their own, controls the speed of the entire race.
+[p] 2. Yield at scale. Overseas incumbents run 80-90% yield; Chinese heads are at 60-70%. A 20-point yield gap is a 20-point cost gap on a part where every micron costs money. Yield, not samples, is the real proof of manufacturing maturity.
+[p] 3. Monthly capacity. Chinese leaders are still at 10,000-20,000 units a month; the incumbents are above 100,000. With humanoid programs planning tens of thousands of robots a year — each needing 14+ screws — capacity, not performance, will decide who takes the first volume wave.
+[h2] The price collapse is already happening
+[p] This is the number that changes everything: planetary roller screw pricing has moved from early 10,000-yuan sample levels to roughly 2,000 yuan for many specs in 2025, with some sizes quoted at a few hundred yuan, depending on spec, precision, batch and delivery. At the micro end, NOUS locked its 1.5mm screw under ¥100. At the humanoid program level, the arithmetic is simple: a robot like UWORLD U1 at ¥119,800 or Unitree's G1 at $13.5K cannot absorb $1,350-2,700 Swiss screws in every joint — so every humanoid maker in China is dual-sourcing, and Chinese suppliers are getting design wins by the quarter.
+[p] None of this means the Swiss incumbents are finished. GSA and Rollvis carry 40+ years of field data, the yield, and the marquee customers; the entire premium industrial world still specs them. But the economics of a consumer-priced humanoid are brutal, and the direction of travel is unmistakable: the roller screw is following the same arc as RV reducers, harmonic drives and force sensors — from import monopoly to Chinese commodity in about three years.
+[h2] What it means for buyers and investors
+[p] For a humanoid maker, the strategy is dual-source and qualify now: keep a Swiss/EU primary for the first production batches, but put Chinese screws through full cycle testing immediately — 2026-2027 capacity is being booked now, and the ¥2,000 price point is real margin. For an investor, the pattern from every prior component war applies: the winner will be the company that converts a design win into disclosed volume at high yield, not the one with the best sample. Watch Shuanglin's 100,000-set line ramp, Beite's ¥1.85 billion facility, NOUS ROBOT's automotive-robot dual engine, and which of them lands in a named humanoid program's published BOM. The Swiss monopoly is not broken yet — but it is now priced in years, not decades.
+[h2] Frequently asked questions
+[h3] What is a planetary roller screw and why do humanoid robots need it?
+[p] A planetary roller screw converts a motor's rotation into linear force using threaded rollers that contact the shaft along continuous lines instead of at points like a ball screw — carrying far higher loads with longer life under repeated impact. Humanoids use them in the knees, hips, ankles and sometimes elbows, where joints must support body weight. Tesla's Optimus Gen 2 uses 14 inverted planetary roller screws, 8 in the upper body and 6 in the legs, reportedly supplied by Switzerland's GSA.
+[h3] Who dominates the global planetary roller screw market?
+[p] Switzerland's GSA (founded 1982) and Rollvis (founded 1970, acquired by GSA around 2016) together hold more than half of global supply. Sweden's Ewellix — the former SKF linear-motion division — was acquired by Germany's Schaeffler in 2022 for about EUR 582 million. Moog (US) and Bosch Rexroth (Germany) are also significant. Chinese industry research puts China's import dependency at roughly 80-85%, with GSA, Rollvis and Ewellix holding about 70% of China's own market.
+[h3] Which Chinese companies make planetary roller screws?
+[p] The leading domestic names are Nanjing Process Equipment, Shandong Best Precision, and a wave of automotive-parts entrants: Shanghai Beite (a roughly RMB 1.85 billion dedicated facility announced Oct 2024), Shuanglin (self-developed inverted screws, planning a 100,000-set line for 2026), Wuzhou New Spring (98,000-set capacity planned), Best Precision (via Germany's KISSLING), Hengli Hydraulic (integrated actuators), Dingzhi Technology (micro hollow roller screws for fingers), and NOUS ROBOT (Shenzhen, maker of the world's smallest 1.5mm-diameter planetary roller screw).
+[h3] How much cheaper are Chinese planetary roller screws?
+[p] Very roughly, a humanoid-grade planetary roller screw imported from the incumbents costs $1,350-2,700 per unit (J.P. Morgan estimate, 2025). Chinese pricing has moved from early 10,000-yuan sample levels to roughly 2,000 yuan for many specs in 2025, with some small sizes quoted at a few hundred yuan. NOUS ROBOT says its 1.5mm micro roller screw is locked at under 100 yuan per unit — about two orders of magnitude below prior sample prices. Domestic heads still trail incumbents by 2-3 precision grades, ~30% dynamic load, and 20-50% shorter life, with 60-70% yield vs 80-90% abroad.
+[h3] What is the difference between a ball screw and a planetary roller screw?
+[p] A ball screw transmits force through steel balls that make point contact with the raceway; a planetary roller screw uses threaded rollers that contact the shaft along continuous lines. That line contact lets a roller screw carry far higher loads, run stiffer, and survive repeated impact — which is why humanoid knees, hips and ankles, where joints must support body weight, specify roller screws rather than ball screws.
+[h3] How many planetary roller screws does a humanoid robot use?
+[p] A full-size humanoid typically carries 10-14 linear actuators, each built around a planetary roller screw, plus smaller screws in the fingers. Tesla's Optimus Gen 2 uses 14 inverted planetary roller screws — 8 in the upper body and 6 in the legs — reportedly supplied by Switzerland's GSA.
+[h3] Where are planetary roller screws made?
+[p] Historically Switzerland (GSA, Rollvis), Sweden (Ewellix, now part of Schaeffler), Germany and the US dominated supply. China still imports 80-85% of the roller screws its robot industry uses, but domestic production is ramping fast — Nanjing Process Equipment, Shanghai Beite, Shuanglin and Shenzhen's NOUS ROBOT (maker of the world's smallest 1.5mm screw) are the names to watch.
+[h2] Related reading
+[h3] China's Planetary Roller Screw Suppliers: The Linear Muscles of Humanoids
+[p] The full directory of Chinese roller screw makers — Nanjing Process Equipment, Beite, Shuanglin, NOUS — and who supplies what.
+[h3] Chinese RV Reducers vs Nabtesco: How 24.98% Is Cracking a 60% Monopoly
+[p] The other half of the 33% BOM: how China's Shuanghuan took on Japan's gear monopoly with a ¥2,950 price point.
+[h3] Chinese Harmonic Reducers vs Harmonic Drive: The Other Gear War
+[p] How China's ~68% localization rate took on the Japanese harmonic monopoly in robot wrists.
+[h3] China's Humanoid Actuator Suppliers: Sanhua, Tuopu and the Components Inside Every Joint
+[p] The actuator-level picture — the Chinese Tier-1s supplying Optimus and every domestic humanoid program.
+[h2] More analysis
+[h3] Track the companies behind the joints
+[p] Profiles for Shuanghuan, Shuanglin, NOUS ROBOT, Beite, Best Precision and 95+ more Chinese robot and component makers.
+================================================================================
+FILE: china-rv-reducer-suppliers.html
+TITLE: China's RV Reducer Suppliers: Heavy-Duty Robot Joints
+DESC: RV reducers carry the heavy joints of robots. We rank China's suppliers — Shuanghuan/Zhongda, Nantong Zhenkang, Zhongda Leader, Qinchuan — and compare them with harmonic drives.
+[h1] China's RV Reducer Suppliers: The Heavy-Duty Joints of Robots
+[p] Harmonic drives get the headlines, but RV reducers carry the weight. Here is who makes them in China — and how they stack up against Japan's Nabtesco.
+[p] Everyone talks about harmonic drives, but the robot's heaviest joints run on RV reducers. RV (rotary vector) reducers sit in the base, shoulder and upper arm of industrial robots and the hip/knee of humanoids — anywhere torque, rigidity and shock resistance matter more than compactness. For years Japan's Nabtesco owned this market with a roughly 60% global share. China's suppliers are now breaking in.
+[h2] Where China stands
+[p] By 2025, Chinese RV suppliers had grown to a combined share exceeding 30% of China-assembled industrial robots (CRIA / Interact Analysis). But the split is lopsided: Chinese-made RV units cover about 60% of low-to-mid-end robots, while heavy-payload machines above 20kg still import roughly 70% of their reducers. The gap is real but closing — Chinese units offer 1.5-2万 hours of life versus 4万 hours for top Japanese units, at about 30-40% of the price.
+[h2] The leading suppliers
+[th] Company
+[td] Shuanghuan Drive (双环传动)
+[td] Nantong Zhenkang (南通振康)
+[td] Zhongda Leader (中大力德)
+[th] HQ
+[td] Taizhou, Zhejiang
+[td] Nantong, Jiangsu
+[td] Ningbo, Zhejiang
+[th] China RV share
+[td] #1 domestic (~25-32%)
+[td] Top-tier (~22.6%)
+[td] Rising (~16.2% est. 2026)
+[th] 2025 volume
+[td] 128,000 units (+21.5%)
+[td] 124,000 units
+[td] —
+[th] Key edge
+[td] Heavy-load mass production, humanoid W-series
+[td] In-house cycloidal grinding
+[td] Cost-effective, broad range
+[h3] Shuanghuan Drive (双环传动) — the domestic champion
+[p] Through its controlled subsidiary HuanDong Tech (环动科技), Shuanghuan is China's #1 RV reducer maker and the only domestic brand that has reached meaningful scale in heavy-load units. It shipped about 128,000 RV units in 2025 (+21.5%) with gross margins above 35%, running at 108% capacity utilization. Its W-series humanoid reducers, designed for hip and knee joints, weigh 23% less than industrial models of the same torque, cut backlash below 15 arc-seconds, and have entered Xiaomi's CyberOne Gen-2 supply chain. Customers include Estun, UBTech and Unitree, with orders booked into late 2027.
+[h3] Nantong Zhenkang (南通振康)
+[p] Zhenkang leads with a fully self-controlled cycloidal-wheel precision grinding process and strong scale — about 124,000 RV units and RMB 585 million in revenue in 2025. It is the classic "quiet quality" supplier: less visible in media than Shuanghuan, but a reliable second source for domestic integrators.
+[h3] Zhongda Leader (中大力德) and Qinchuan (秦川机床)
+[p] Zhongda Leader is the fastest-rising name — GGII expects its share to climb to ~16.2% in 2026, helped by a broad reducer portfolio (harmonic, RV and planetary) and aggressive pricing. Qinchuan Machine Tool, a state-linked precision-machine maker, holds around 9.8% and brings heavy industrial manufacturing credibility. Smaller players like Feima Transmission (飞马传动) round out the domestic field.
+[h2] RV vs harmonic: which do robots use?
+[li] RV reducers: high torque (50-500Nm+), extreme rigidity, shock resistance, 100,000+ hour life. Used in industrial robot axes 1-4 and humanoid hip/knee.
+[li] Harmonic drives: lightweight, compact, ultra-high precision. Used in cobot and humanoid upper-body joints (shoulder, elbow, wrist) and medical robots.
+[li] The pattern: most humanoids now use both — harmonics up top, RV in the legs. That is why the humanoid boom lifts both supply chains.
+[h2] What to watch
+[li] Heavy-load localization — the 70% import share above 20kg payload is the next big prize; Shuanghuan and Qinchuan are the names to track.
+[li] Humanoid hip/knee demand — W-series-style joints could add tens of millions of RV units if humanoid production scales.
+[li] Life and consistency — closing the 2x lifespan and batch-consistency gap with Nabtesco is what unlocks premium exports.
+[h2] Related reading
+[h3] China's Harmonic Drive Suppliers
+[p] The companion piece — China's other reducer supply chain, ranked.
+[h3] Leadrive (绿的谐波) — Profile
+[p] China's global #2 harmonic drive maker and its race to the top.
+[h3] Zhongda Leader — Profile
+[p] The Ningbo reducer maker spanning harmonic, RV and planetary.
+[h3] Qinchuan Machine Tool — Profile
+[p] The state-linked precision maker pushing heavy-load localization.
+[h2] More analysis
+[h3] Explore the component giants
+[p] Profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-rv-reducers-vs-nabtesco.html
+TITLE: China's RV Reducers vs Nabtesco: Cracking 60%
+DESC: Japan's Nabtesco still holds ~60% of the global RV reducer market for robot joints.
+[h1] Chinese RV Reducers vs Nabtesco: How 24.98% Is Cracking a 60% Monopoly
+[p] For 30 years, one Japanese company quietly decided how much every industrial robot on Earth could lift. Nabtesco — the gearmaker behind roughly 60% of the world's precision RV reducers for robot joints — was the chokepoint Chinese factories could not pass. Then Shuanghuan Drive's Huandong Tech reached a 24.98% domestic share (2024), started shipping lightweight RV reducers into Tesla Optimus' waist joint, and cut China's average RV price to ¥2,950. The 30-year monopoly is breaking, and the humanoid era is making the break faster.
+[p] Every industrial robot bends at its joints, and every heavy joint — base, waist, shoulder, elbow — contains a reducer that converts a fast-spinning motor into slow, brutal torque. For three decades the part that mattered most was the RV reducer, and the company that owned it was Nabtesco. The Japanese firm's own estimate: approximately 60% of the global precision reduction gear market for medium-to-large industrial robot joints. Nabtesco and harmonic-gear maker Harmonic Drive together supply roughly 75% of the precision gears the world's robot industry runs on.
+[p] That is the wall Chinese component makers have been climbing since 2010. Today the numbers show a different picture — and the humanoid era is accelerating the change.
+[h2] The wall, quantified
+[p] Nabtesco's position was built on process, not patents alone: grinding tolerances measured in microns, zero-backlash cycloidal profiles, and 30 years of field data no newcomer can fake. It held on so long that the entire global robot industry priced its arms around Nabtesco's catalog. In 2025 the company still reported record results — FY2025 sales of ¥307.9 billion (up 9.8%) and operating profit up 60.3%, according to third-party trackers — with a new three-factory capacity plan targeting 2.34 million precision gears a year by 2030.
+[p] China's answer has been slower than the harmonic-drive story but is now unmistakable. Localization surveys put Chinese RV suppliers at roughly 22% of new robot installations in China in 2022, rising to 38% in 2024 (China Robot Industry Alliance supply-chain survey, cited June 2025) — and Macquarie reported domestic brands passing the 60% mark in China's overall RV market in 2024. The trend line is one-way, and the leader is a gear company most Westerners have never heard of.
+[h2] The challenger: Shuanghuan Drive
+[p] Zhejiang Shuanghuan Driveline (002472.SZ), better known for automotive transmission gears, has spent a decade turning its subsidiary Huandong Tech into China's No. 1 RV reducer maker. The 2024 milestone: Huandong shipped 117,000 RV reducers and took 24.98% domestic share — No. 1 among Chinese makers, second only to Nabtesco. In 2025 its robot reducer revenue reached RMB 1.209 billion, up 24.17%, at a 37.5% gross margin, with products covering the full 3-1000 kg industrial robot range.
+[th] Dimension
+[th] Nabtesco (Japan)
+[th] Shuanghuan / Huandong (China)
+[th] Zhongda Leader (China)
+[th] Global RV share
+[td] ~60% (medium/large robot joints, company estimate)
+[td] ~5% globally; No.1 domestic at 24.98% (2024)
+[td] China No.2, ~15.7% of China market (2025)
+[th] 2025 robot reducer revenue
+[td] Precision gear business inside ¥307.9B total group sales
+[td] RMB 1.209B, +24.17%, 37.5% gross margin
+[td] ~RMB 680M RV sales (est.)
+[th] Average RV price
+[td] Premium-tier import pricing
+[td] ¥2,950/unit (2025, lightweight mix)
+[td] ~¥2,780/unit industry average (domestic)
+[th] Industrial robot coverage
+[td] Global standard; adopted by top-4 robot makers
+[td] 3-1000 kg range; supplies Estun, EFORT, SIASUN
+[td] Mid-range focus; RV + harmonic dual line
+[th] Humanoid strategy
+[td] RVmini entering humanoid hip/leg joints; expanding capacity
+[td] Lightweight RV in Tesla Optimus waist (reported); 500K-unit/yr capacity plan
+[td] Lightweight RV + harmonic for humanoid fingers
+[th] Customers
+[td] FANUC, ABB, KUKA, Yaskawa
+[td] Tesla Optimus (reported), Unitree, SIASUN, AgiBot
+[td] Domestic robot OEMs
+[p] The pricing line tells the whole story of how the monopoly breaks: China's domestic RV average price sits around ¥2,780-2,950 per unit (2025), with Shuanghuan's lightweight BRV-40C actually pulling its mix-average higher. At that level, Chinese robot makers — the largest market on Earth by installed base — no longer have to wait for Japanese allocation, lead times or currency swings.
+[h2] Five dimensions where the gap is closing
+[p] 1. Precision and backlash. Nabtesco's RV-C/E families set the standard at 1 arcmin or better. Chinese makers crossed the "good enough for 3-1000 kg industrial arms" line years ago; the remaining gap is repeatability under 10,000-hour duty cycles, where Nabtesco's field data still wins.
+[p] 2. Torque density and stiffness. This is Nabtesco's deepest moat. Chinese RV designs are now within roughly 10-20% on rated torque for equivalent size, per engineering reviews — close enough that domestic arms no longer derate their payloads.
+[p] 3. Lifetime and reliability. The honest gap. Nabtesco gears run for years in foundries and car plants. Chinese RV failure rates have fallen sharply but long-duration field data is still accumulating; this is why premium industrial arms still spec Japanese gears.
+[p] 4. Price and capacity. The decisive advantage. At ¥2,780-2,950 domestic pricing — and Shuanghuan planning 500,000-unit annual capacity for its robot reducer lines (2026-2027) — China has turned the reducer from a bottleneck into a commodity. Nabtesco's counter is scale of its own: 2.34 million units planned by 2030.
+[p] 5. Supply-chain validation. The new frontier. Being certified by Estun and EFORT proved Chinese RV quality. Being reported inside Tesla Optimus — a 4,000-unit lightweight RV order for roughly 1,000 Optimus units, with exclusive supply into 2026 — signals validation at the highest-profile level in the world, even if the volume is still small.
+[h2] The humanoid twist: RV reducers leave the factory
+[p] The most important thing RV reducers do next has nothing to do with factory arms. Humanoids need high torque in the waist, hips and shoulders, where harmonic drives alone are too weak — and this is the market Nabtesco is rushing to enter, and Chinese makers are already inside. Nabtesco's answer is its RVmini line targeting humanoid hip and leg joints, with capacity expansion explicitly aimed at humanoids. Shuanghuan's answer is a lightweight RV design that reportedly sits in Optimus' waist — a joint that must hold a 57 kg torso while walking, the single highest-torque continuous-load point on a humanoid.
+[p] The economics are brutal for incumbents. A humanoid needs roughly 6-12 high-torque joints beyond what harmonic drives handle; at Chinese pricing that is a few hundred dollars of components, at Nabtesco pricing it is a meaningful share of a consumer-priced robot's bill of materials. The UWORLD U1 at RMB 119,800, Unitree's H2 at $29.9K and AgiBot's Genie 1 — none of them can hit those prices while paying Japanese gear prices for every heavy joint. This is why the RV war moved from factories to humanoids, and why China starts with the price advantage.
+[h2] What it means for buyers and investors
+[p] For a robot maker buying reducers, the message is simple: dual-source now. Chinese RV quality is proven for 3-1000 kg arms, and the 30-50% price gap means margins are real — but keep a Japanese source for the highest-reliability long-cycle applications until the 2026-2027 field data matures. For an investor, the trade is clear: the reducer is the highest-margin component in robotics, and its pricing power is moving from Tokyo to Zhejiang. Shuanghuan's 24.98% share, 37.5% gross margin and reported Tesla validation make it the bellwether; watch whether it converts the Optimus order into disclosed volume in 2027 earnings, and whether Zhongda Leader follows it into a humanoid hip program. The 60% monopoly is not gone — but it is now measured in years, not decades.
+[h2] Related reading
+[h3] China's RV Reducer Suppliers: The Heavy-Duty Joints of Robots
+[p] The full ranking of Chinese RV makers — Shuanghuan, Zhongda, Zhenkang, Qinchuan — and how RV compares to harmonic drives.
+[h3] Chinese Harmonic Reducers vs Harmonic Drive: The Other Gear War
+[p] How China's ~68% localization rate and Leaderdrive's pricing took on the Japanese harmonic monopoly.
+[h3] Chinese Robot Arms vs ABB & KUKA: China's 55% Share Takeover
+[p] The robot-level story: how Chinese arm makers used cheaper components to take the world's biggest market.
+[h3] China's Planetary Roller Screw Suppliers: The Linear Muscles of Humanoids
+[p] The other precision component in every humanoid leg — and the Chinese makers chasing the US/German incumbents.
+[h2] More analysis
+[h3] Track the companies behind the joints
+[p] Profiles for Shuanghuan, Zhongda Leader, Leaderdrive, Sanhua, Tuopu and 95+ more Chinese robot and component makers.
