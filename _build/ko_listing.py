@@ -10,7 +10,7 @@ SKIP = {"index.html", "news.html", "articles.html", "about.html", "privacy.html"
 rows = []
 for path in glob.glob(os.path.join(KO, "*.html")):
     name = os.path.basename(path)
-    if name in SKIP:
+    if name in SKIP or name.startswith("person-"):
         continue
     t = open(path, encoding="utf-8").read()
     title = re.search(r"<title>(.*?)</title>", t, re.S).group(1).strip()

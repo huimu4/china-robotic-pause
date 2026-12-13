@@ -1,0 +1,293 @@
+================================================================================
+FILE: person-qin-shentao.html
+TITLE: Qin Shentao: OriginFlow Founder, Born 2001
+DESC: From a remote Shanxi village to No.1 at Harbin Institute of Technology — building the data layer that teaches robots human hands.
+[h1] Qin Shentao
+[p] From a remote Shanxi village to No.1 at Harbin Institute of Technology — building the data layer that teaches robots human hands.
+[h2] Founder, OriginFlow · b. 2001
+[p] Founder of OriginFlow (渊澈太初) · sEMG training-data platform
+[h2] Who he is
+[p] Qin Shentao went from a remote Shanxi village to No.1 at Harbin Institute of Technology, then into a Tsinghua PhD. His company, OriginFlow, does not build robots — it builds the training data that teaches them.
+[p] OriginFlow uses neuro-muscular (sEMG) signals to capture how human hands actually work, turning fine manipulation into robot-training data. The thesis is that data, not just hardware, is the scarce infrastructure of embodied AI — and whoever owns the data owns the future.
+[h2] Why he matters
+[p] Qin is betting on the "picks and shovels" layer of robotics. The bet attracted more than 500 million yuan in five months from top VCs including Monolith and 58 — before he had even graduated. He represents a new pattern: young researchers treating data as the moat, not the robot itself.
+[h3] Key facts
+[li] Background: No.1 at Harbin Institute of Technology → Tsinghua PhD.
+[li] Approach: sEMG neuro-muscular signals → robot training data.
+[li] Funding: 500M+ yuan in ~5 months, including Monolith and 58.
+[li] Timing: Raised before graduating.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] OriginFlow and the emerging data layer of the robotics stack.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+================================================================================
+FILE: person-qu-daokui.html
+TITLE: Qu Daokui — Co-founder, SIASUN
+DESC: Jiang Xinsong's senior protégé who led more than 30 researchers out of the lab to found China's first robotics company.
+[h1] Qu Daokui
+[p] Jiang Xinsong's senior protégé who led more than 30 researchers out of the lab to found China's first robotics company.
+[h2] Co-founder, SIASUN
+[p] PhD returned from Germany · co-founder and long-time president of SIASUN
+[h2] Who he is
+[p] Qu Daokui was Jiang Xinsong's senior protégé — a PhD who returned from Germany to help turn Chinese robotics research into an industry. In April 2000, Qu led more than 30 researchers out of the Shenyang Institute of Automation to found SIASUN, deliberately crossing the line from state lab to commercial company.
+[p] The move was a turning point. Decades of robotics research in China had mostly lived inside institutes; SIASUN was the first serious attempt to make it a market business. It grew into China's largest robotics company and its first robotics company to list publicly.
+[h2] Why he matters
+[p] Qu took the foundational science of Jiang Xinsong and gave it a business model. As he put it, his goal was to turn China's robots from lab exhibits into market products. That single decision — that Chinese robotics needed companies, not just papers — shaped everything that followed.
+[h3] Key facts
+[li] April 2000: Led 30+ researchers out of the Shenyang Institute of Automation to found SIASUN.
+[li] Background: PhD who returned from Germany to lead commercialisation.
+[li] Legacy: "I wanted to turn China's robots from lab exhibits into market products."
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] SIASUN — China's first robotics company — and the industrial-robot ecosystem built around it.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · SIASUN ↗
+[p] The company website for SIASUN — products, news, careers and more.
+================================================================================
+FILE: person-shao-tianlan.html
+TITLE: Shao Tianlan — Founder, Mech-Mind
+DESC: 
+[h1] Shao Tianlan
+[p] "German engineering + Chinese AI" — a Tsinghua–TU Munich engineer building the eyes and brains of industrial robots.
+[h2] Founder, Mech-Mind
+[p] Founder of Mech-Mind (梅卡曼德) · AI + 3D-vision for industry
+[h2] Who he is
+[p] Shao Tianlan is a Tsinghua graduate who earned top honours in robotics at TU Munich and spent three and a half years at a German robotics company learning the discipline of industrial reliability. In 2016 he founded Mech-Mind to build AI + 3D-vision "eyes" and "brains" for industrial robots.
+[p] The formula — German engineering discipline applied to Chinese AI — has worked. Mech-Mind grew to roughly 22% of the global AI+3D-vision guided component market, with about half of revenue now coming from overseas markets, including Germany.
+[h2] Why he matters
+[p] Shao shows how the industrial side of Chinese robotics — less glamorous than humanoids but deeply profitable — wins on reliability and price. His company is a bridge between Chinese scale and Western engineering standards, and a key test of whether Chinese industrial-robot components can go global.
+[h3] Key facts
+[li] 2016: Founded Mech-Mind after 3.5 years at a German robotics company.
+[li] Market: ~22% of the global AI+3D-vision guided component market.
+[li] Global: ~50% of revenue from overseas, including Germany.
+[li] Focus: AI-driven 3D cameras for bin-picking and inspection.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] Mech-Mind and the industrial-robot vision layer that sees, picks and inspects.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · Mech-Mind ↗
+[p] The company website for Mech-Mind — products, news, careers and more.
+================================================================================
+FILE: person-wang-he.html
+TITLE: He Wang (王鹤): Galbot Founder and CTO
+DESC: He Wang (王鹤) is the Stanford PhD and Peking University assistant professor who founded Galbot (银河通用), one of China's best-funded embodied AI startups with 7B+ RMB raised.
+[h1] He Wang (王鹤)
+[p] The Stanford PhD and Peking University assistant professor who founded Galbot — one of China's best-funded embodied AI startups.
+[h2] Founder & CTO, Galbot (银河通用)
+[p] Assistant Professor, Peking University Center on Frontiers of Computing Studies
+[h2] Who he is
+[p] He Wang (王鹤, born 1992) is the founder and CTO of Galbot (银河通用), a Beijing-based embodied AI startup. He is also a tenure-track assistant professor and doctoral supervisor at Peking University's Center on Frontiers of Computing Studies (CFCS), and director of the PKU–Galbot Joint Lab of Embodied AI.
+[p] Wang graduated from Tsinghua's Department of Electronic Engineering in 2014, then earned his PhD at Stanford under computer-vision pioneer Leonidas Guibas. He returned to China to join PKU and in 2023 founded Galbot, which has since raised over 7 billion RMB across six rounds in under three years — making it one of the best-funded embodied AI companies in China.
+[h2] Why he matters
+[p] Galbot is the archetype of the "academic founder" wave in Chinese embodied AI: a top-tier researcher who moved from end-to-end robot-learning papers into a product company. Its G-series robots target real-world manipulation in retail and warehouse settings, and Wang has repeatedly argued that generalist robot foundation models — not scripted task automation — are the path to useful general-purpose robots. In 2026 he received the Beijing Youth May Fourth Medal, the only embodied AI figure to do so that year.
+[h3] Key facts
+[li] 1992: Born.
+[li] 2014: BEng, Tsinghua (Electronic Engineering).
+[li] 2021: PhD, Stanford (advisor: Leonidas Guibas).
+[li] 2023: Founded Galbot.
+[li] 2023–2026: Six funding rounds, 7B+ RMB raised.
+[li] 2026: Beijing Youth May Fourth Medal.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast of China's robotics founders.
+[h3] Galbot — Company Profile
+[p] The embodied AI company Wang built.
+[h3] Cutting-edge Products
+[p] See the robots Galbot and its peers ship.
+================================================================================
+FILE: person-wang-tao.html
+TITLE: Wang Tao — Founder, DJI
+DESC: The reluctant genius whose crashed graduation project became the company that defined the global drone market.
+[h1] Wang Tao
+[p] The reluctant genius whose crashed graduation project became the company that defined the global drone market.
+[h2] Founder, DJI
+[p] Founder of DJI · built from a 20 m² Shenzhen garage in 2006
+[h2] Who he is
+[p] Wang Tao is the reluctant genius of Chinese hardware. His university graduation project — a helicopter drone — crashed in a live demo, earning him a C grade and costing him his study-abroad plans. Professor Li Zexiang took him on as a master's student anyway.
+[p] In 2006, Wang founded DJI in a 20-square-metre Shenzhen garage. He was famously obsessive — sleeping in the office, refusing to ship anything that was not perfect. That stubbornness produced the Phantom, the drone that turned an aerial niche into a global consumer category.
+[h2] Why he matters
+[p] Wang Tao did not just win a market — he created it. DJI's dominance is the single most important proof that China's robotics and hardware ecosystem can produce a global category king, not just a cheaper imitator. His path from crashed demo to world leader is the founding legend of Chinese consumer hardware.
+[h3] Key facts
+[li] 2006: Founded DJI in a 20 m² Shenzhen garage.
+[li] Turnaround: Saved by professor Li Zexiang after a failed graduation demo.
+[li] Legacy: DJI built the global drone market, not just the Chinese one.
+[li] Proof point: A flagship of the XbotPark and Shenzhen hardware ecosystem.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] DJI and the aerial-robotics category it created — proof China can build global category kings.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · DJI ↗
+[p] The company website for DJI — products, news, careers and more.
+================================================================================
+FILE: person-wang-xingxing.html
+TITLE: Wang Xingxing: Unitree Founder, Born 1990
+DESC: The post-90s founder who turned cost-engineered quadrupeds into the world's best-selling humanoid robots.
+[h1] Wang Xingxing
+[p] The post-90s founder who turned cost-engineered quadrupeds into the world's best-selling humanoid robots.
+[h2] Founder, Unitree Robotics · b. 1990
+[p] Founder of Unitree Robotics · global leader in humanoid shipments
+[h2] Who he is
+[p] Wang Xingxing is the post-90s founder who turned cost-engineered quadrupeds into the world's best-selling humanoids. His company, Unitree, started with robot dogs priced far below competitors, then used that cost discipline to dominate humanoids.
+[p] The results speak in numbers: Unitree shipped more than 5,500 humanoid robots in 2025 — the global leader. Its G1 became the first mass-produced humanoid to cross 10,000 units. In 2026 the H1 was clocked sprinting at 10 m/s, near human record pace. The company filed for a Star Market IPO that cleared in a record 73 days.
+[h2] Why he matters
+[p] Wang's bet is vertical integration: build your own motors, actuators and control software, and you can price humanoids where rivals cannot follow. He represents a distinctly Chinese playbook — brutal cost engineering applied to the most ambitious machine category on earth — and he is currently winning it.
+[h3] Key facts
+[li] 2025: 5,500+ humanoid robots shipped — global leader.
+[li] G1: First mass-produced biped humanoid to cross 10,000 units.
+[li] 2026: H1 sprinted at 10 m/s; target of 10,000–20,000 humanoid shipments.
+[li] IPO: Star Market filing cleared in a record 73 days.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] Unitree — from robot dogs to the world's largest humanoid shipper — and its rivals.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · Unitree Robotics ↗
+[p] The company website for Unitree Robotics — products, news, careers and more.
+================================================================================
+FILE: person-xia-yingsong.html
+TITLE: Xia Yingsong: Zhongding Chairman, Born 1977
+DESC: The second-generation industrialist who bought a French company for €1 and turned it profitable in a year.
+[h1] Xia Yingsong
+[p] The second-generation industrialist who bought a French company for €1 and turned it profitable in a year.
+[h2] Chairman, Zhongding Co. · b. 1977
+[p] Chairman of Zhongding Co. (中鼎) · humanoid-robot components
+[h2] Who he is
+[p] Xia Yingsong is a second-generation industrialist who turned a rubber-gasket maker into a chassis-systems giant. The turning point came when he bought a French company for €1 and made it profitable in a year; over a decade he swallowed 10+ European tech firms.
+[p] Since 2024 he has bet the company on humanoid-robot components — harmonic reducers, force sensors and micro-motors — with roughly 300,000 units of orders already secured from EngineAI, Fourier and others.
+[h2] Why he matters
+[p] Xia represents the industrialists converting China's manufacturing base into the supply chain of the humanoid era. The joints, sensors and actuators inside every Chinese humanoid are increasingly coming from companies like his. He is the bridge between the "boring" precision-manufacturing economy and the robot boom.
+[h3] Key facts
+[li] Acquisition: Bought a French company for €1, turned it profitable in a year.
+[li] Expansion: 10+ European tech firms swallowed over a decade.
+[li] 2024: Bet on humanoid joints — reducers, force sensors, micro-motors.
+[li] Orders: ~300,000 reducer units from EngineAI, Fourier and others.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] Zhongding and the component layer — the muscles and tendons of humanoid robots.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · Zhongding Co. ↗
+[p] The company website for Zhongding Co. — products, news, careers and more.
+================================================================================
+FILE: person-zeng-fangqin.html
+TITLE: Zeng Fangqin: Lingyi iTech Chairwoman, Born 1965
+DESC: The 
+[h1] Zeng Fangqin
+[p] The "Apple supply-chain queen" who started at 41 in a rented workshop — and now aims to be a top-3 robotics hardware maker.
+[h2] Chairwoman, Lingyi iTech · b. 1965
+[p] Chairwoman of Lingyi iTech (领益智造) · precision manufacturing
+[h2] Who she is
+[p] Zeng Fangqin, known as the "Apple supply-chain queen," started at 41 in a rented workshop with 80 employees. Her precision-manufacturing empire, Lingyi iTech, now supplies hundreds of components per smartphone to the world's biggest device makers.
+[p] In June 2026 she listed Lingyi on the Hong Kong Stock Exchange, raising HK$8.3 billion — and pointed the money at AI servers, EVs and, most ambitiously, humanoid-robot joints and skeletons.
+[h2] Why she matters
+[p] Zeng is the industrialist converting consumer-electronics precision manufacturing into the backbone of the robot era. Her public target — to become a top-3 global hardware manufacturer in robotics — signals how seriously the established manufacturing giants now take humanoids. When the supply-chain queens move in, the industry has arrived.
+[h3] Key facts
+[li] Start: Founded at 41 in a rented workshop with 80 employees.
+[li] June 2026: Listed on HKEX, raising HK$8.3 billion.
+[li] Direction: AI servers, EVs, humanoid joints and skeletons.
+[li] Target: Top-3 global hardware manufacturer in robotics.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] Lingyi iTech and the precision-manufacturing layer powering robots and devices.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · Lingyi iTech ↗
+[p] The company website for Lingyi iTech — products, news, careers and more.
+================================================================================
+FILE: person-zhang-wei.html
+TITLE: Zhang Wei: LimX Dynamics Founder
+DESC: Zhang Wei (Will Zhang) is the SUSTech professor and former Ohio State tenured professor who founded LimX Dynamics, the Shenzhen humanoid/quadruped startup targeting 10,000+ robots deployed.
+[h1] Zhang Wei (Will Zhang)
+[p] The SUSTech professor who gave up a tenured US position to found LimX Dynamics — one of Shenzhen's fastest-moving humanoid startups.
+[h2] Founder & CEO, LimX Dynamics (逐际动力)
+[p] Professor, Southern University of Science and Technology (SUSTech)
+[h2] Who he is
+[p] Zhang Wei (known in English as "Will Zhang") is the founder and CEO of LimX Dynamics (逐际动力), a Shenzhen-based humanoid and quadruped robot company founded in 2022. He is also a tenured professor at the Southern University of Science and Technology (SUSTech) in Shenzhen.
+[p] Zhang earned his PhD in electrical and computer engineering from Purdue University, did postdoctoral work at UC Berkeley, and joined Ohio State University in 2011, where he became a tenured associate professor. He returned to China in 2019 to join SUSTech, and three years later founded LimX Dynamics.
+[h2] Why he matters
+[p] LimX is one of the few Chinese humanoid makers built on deep motion-control research rather than AI-platform assembly. Its quadruped and wheeled-legged robots have been deployed in industrial inspection and automotive scenarios, and the company raised a Series A round co-led by automotive and industrial investors in 2024, followed by tens of billions in 2026 funding that pushed its valuation toward the ten-billion-yuan range. Zhang's stated ambition is to make LimX the "NVIDIA of embodied intelligence" — a platform layer rather than just a robot maker.
+[h3] Key facts
+[li] 2009: PhD, Purdue University (ECE).
+[li] 2011–2019: Faculty at Ohio State University, tenured associate professor.
+[li] 2019: Returned to China, joined SUSTech.
+[li] 2022: Founded LimX Dynamics.
+[li] 2024–2026: Multiple funding rounds; valuation approached ten-billion-yuan unicorn status.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast of China's robotics founders.
+[h3] LimX Dynamics — Company Profile
+[p] The quadruped and humanoid robot company Zhang built.
+[h3] Cutting-edge Products
+[p] See the machines built by LimX and its peers.
+================================================================================
+FILE: person-zhao-tongyang.html
+TITLE: Zhao Tongyang — Founder, EngineAI
+DESC: The man kicked by his own robot — he restarted from scratch in 2023 with barely a year of living expenses.
+[h1] Zhao Tongyang
+[p] The man kicked by his own robot — he restarted from scratch in 2023 with barely a year of living expenses.
+[h2] Founder, EngineAI
+[p] Founder of EngineAI (众擎) · T800 humanoid
+[h2] Who he is
+[p] Zhao Tongyang is the man kicked by his own robot. A veteran of the industry, he bet a decade on robotics in 2016, sold his quadruped startup to XPeng in 2020, then restarted from scratch in 2023 with what he later said was barely a year of his kid's school fees in reserve.
+[p] The restart worked. His new company, EngineAI, hit a 10-billion-yuan valuation and is heading for a Hong Kong IPO. Its flagship T800 made headlines around the world by dancing, playing football and famously knocking its founder across a showroom with a kick.
+[h2] Why he matters
+[p] Zhao is the industry's showman — but the viral moments sit on a serious product ladder: T800 for general use, SA02 for commercial, PM01 for research. His career arc, from selling his first startup to rebounding into a 10-billion-yuan valuation, is a reminder that the humanoid boom rewards endurance as much as brilliance.
+[h3] Key facts
+[li] 2016→2020: Bet a decade on robotics; sold his quadruped startup to XPeng.
+[li] 2023: Restarted EngineAI from scratch with limited funds.
+[li] Valuation: 10 billion yuan; Hong Kong IPO in progress.
+[li] Viral: T800 knocked him across a showroom with a kick.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] EngineAI — the viral showman — plus the wider humanoid race.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · EngineAI ↗
+[p] The company website for EngineAI — products, news, careers and more.
+================================================================================
+FILE: person-zhou-jian.html
+TITLE: Zhou Jian — Founder, UBTECH
+DESC: The most persistent salesman in humanoids — he sold his house three times to keep UBTECH alive before taking it public.
+[h1] Zhou Jian
+[p] The most persistent salesman in humanoids — he sold his house three times to keep UBTECH alive before taking it public.
+[h2] Founder, UBTECH
+[p] Founder, chairman & CEO of UBTECH · world's first listed humanoid-robot company
+[h2] Who he is
+[p] Zhou Jian is the most persistent salesman in humanoids. Before UBTECH became the world's first listed humanoid-robot company (HKEX, December 2023), he sold his house three times and his cars three times to keep the company alive through years of no revenue from its signature robots.
+[p] That stubbornness built a company with a full product ladder — from the small Jimu education robots to the full-size Walker series. Today UBTECH's Walker S line is one of the few humanoids working real shifts on real automotive assembly lines, in partnership with manufacturers like BYD.
+[h2] Why he matters
+[p] Zhou took humanoids public before the hype cycle — proof of concept that capital markets would buy the story. His current bet is that factory floors, not living rooms, will pay first: the Walker S target for 2026 is 5,000 shipments. "To build a true humanoid robot, I'm willing to bet everything," he has said. He largely did.
+[h3] Key facts
+[li] 2023: UBTECH listed on HKEX — world's first listed humanoid-robot company.
+[li] Sacrifice: Sold his house three times and cars three times to keep it alive.
+[li] 2026: Walker S shipment target raised to 5,000 units.
+[li] Deployments: Working shifts on automotive assembly lines.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] UBTECH — the first listed humanoid-robot company — and its Walker S push into factories.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · UBTECH ↗
+[p] The company website for UBTECH — products, news, careers and more.

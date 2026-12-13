@@ -1,0 +1,264 @@
+================================================================================
+FILE: person-chen-hao.html
+TITLE: Chen Hao: Yingkan Zhiyi Founder and Ornithopter Builder
+DESC: A Shanghai Jiao Tong PhD candidate building flapping-wing robot birds so lifelike that real birds follow them in flight.
+[h1] Chen Hao
+[p] A Shanghai Jiao Tong PhD candidate building flapping-wing robot birds so lifelike that real birds follow them in flight.
+[h2] Founder, Yingkan Zhiyi (ornithopter robotics)
+[p] Founder of Yingkan Zhiyi (鹰瞰智翼) · ornithopter robots
+[h2] Who he is
+[p] Chen Hao is a Shanghai Jiao Tong PhD candidate with four top-journal papers and a team of fellow post-00s. Instead of quadruped or humanoid robots, his company builds ornithopter robots — flapping-wing machines so lifelike that real birds follow them in flight.
+[p] His edge is simulation-first engineering. A self-built fluid-simulation engine lets his robot birds "learn" to fly through reinforcement learning before ever touching hardware — collapsing the cost and risk of physical flight testing.
+[h2] Why he matters
+[p] Chen founded the first company focused on embodied-intelligence ornithopter robots, opening a lane most of the industry ignores. Quiet, safe and biomimetic, robot birds point to a future where robots do not just walk or fly — they blend into the natural environment.
+[h3] Key facts
+[li] Credentials: Shanghai Jiao Tong PhD candidate, four top-journal papers.
+[li] Product: Flapping-wing robot birds that real birds follow.
+[li] Method: RL training in a self-built fluid-simulation engine before hardware.
+[li] First: First company focused on embodied-intelligence ornithopter robots.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] Yingkan Zhiyi and the aerial-robotics frontier beyond drones.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+================================================================================
+FILE: person-cheng-haotian.html
+TITLE: Cheng Haotian: Gausium Founder, Born 1985
+DESC: A Cambridge graduate who ignored the humanoid hype and kept making cleaning robots — now a 14-billion-yuan business.
+[h1] Cheng Haotian
+[p] A Cambridge graduate who ignored the humanoid hype and kept making cleaning robots — now a 14-billion-yuan business.
+[h2] Founder, Gausium · b. 1985
+[p] Founder of Gausium (高仙) · commercial cleaning robots
+[h2] Who he is
+[p] Cheng Haotian, a Cambridge graduate in electronic engineering, started building robots in 2013 — before "humanoid" was a buzzword. While the industry chased viral demos, he ignored the hype and kept making commercial floor-cleaning robots.
+[p] The "boring" bet paid off. Gausium reached a 14-billion-yuan valuation, deployed robots across dozens of countries, and has a Hong Kong IPO in progress. In 2026, as the whole industry chased humanoids, he kept mopping floors — and kept compounding.
+[h2] Why he matters
+[p] Cheng is the anti-hype founder: proof that durable robotics businesses can be built on unglamorous, revenue-generating products. His engineering bench is deep — CTO Qin Baoxing is a former MIT postdoc and a founding member of autonomous-vehicle company nuTonomy — a reminder that "boring" products often hide serious technology.
+[h3] Key facts
+[li] 2013: Started building robots — before the humanoid wave.
+[li] Scale: 14-billion-yuan valuation; robots in dozens of countries.
+[li] IPO: Hong Kong listing in progress.
+[li] Team: CTO Qin Baoxing, ex-MIT postdoc, ex-nuTonomy founding team.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] Gausium and the service-robot companies making the "boring" machines that quietly scale.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · Gausium ↗
+[p] The company website for Gausium — products, news, careers and more.
+================================================================================
+FILE: person-gao-jiyang.html
+TITLE: Gao Jiyang: Galaxea AI Founder and CEO
+DESC: Gao Jiyang, born 1992, is the former Waymo and Momenta executive who founded Galaxea AI (星海图), a Tsinghua/USC-rooted embodied AI unicorn valued at billions within 18 months.
+[h1] Gao Jiyang (高继扬)
+[p] The former Waymo and Momenta executive who founded Galaxea AI in 2023 and reached unicorn status in 18 months.
+[h2] Founder & CEO, Galaxea AI (星海图)
+[p] Former Waymo senior engineer & Momenta executive director
+[h2] Who he is
+[p] Gao Jiyang (高继扬, born 1992) is the founder and CEO of Galaxea AI (星海图), a Beijing-based embodied AI foundation model company founded in September 2023. A physics Olympiad product, he entered Tsinghua's Department of Electronic Engineering and went on to earn a PhD in computer vision from USC in a record 3.5 years.
+[p] He joined Waymo as a senior engineer (working on perception and the VectorNet project) and later returned to China to become executive director at autonomous-driving startup Momenta. In 2023 he co-founded Galaxea with Tsinghua cross-institute faculty Zhao Xing and Xu Huazhe.
+[h2] Why he matters
+[p] Galaxea is part of the wave of ex-autonomous-driving talent that moved into humanoids in 2023–2024. The company raised four rounds in its first 18 months — a roughly tenfold valuation increase — and positions itself as an "embodied foundation model" play: a general "brain" that can drive wheeled, legged and dual-arm form factors. Its flagship Nexo wheeled-humanoid, launched at the 2026 World Robot Conference, has 30 degrees of freedom and 20 kg dual-arm payload.
+[h3] Key facts
+[li] 1992: Born.
+[li] Tsinghua: BEng, Electronic Engineering (physics Olympiad).
+[li] PhD: USC computer vision, 3.5 years (lab record).
+[li] Waymo: Senior engineer, perception / VectorNet.
+[li] Momenta: Executive director.
+[li] 2023: Founded Galaxea AI.
+[li] 18 months: Four funding rounds, ~10x valuation growth.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast of China's robotics founders.
+[h3] Galaxea AI — Company Profile
+[p] The embodied foundation-model company Gao built.
+[h3] Cutting-edge Products
+[p] See the Nexo wheeled-humanoid.
+================================================================================
+FILE: person-gu-jie.html
+TITLE: Gu Jie: Fourier Intelligence Founder
+DESC: Started in rehabilitation robotics before pivoting to humanoids — a detour that gave Fourier unusually disciplined actuators.
+[h1] Gu Jie
+[p] Started in rehabilitation robotics before pivoting to humanoids — a detour that gave Fourier unusually disciplined actuators.
+[h2] Founder, Fourier Intelligence
+[p] Founder of Fourier Intelligence · GR series humanoids
+[h2] Who he is
+[p] Gu Jie started in rehabilitation robotics before pivoting to humanoids. That detour was a hidden advantage: building exoskeletons and rehab machines forced Fourier to master disciplined actuator and force-control engineering — exactly the hard part of humanoid robots.
+[p] Fourier's GR-1 (2023) was one of the first mass-produced full-size humanoids, followed by GR-2 and GR-3 with up to 54 degrees of freedom. GR-3 targets elderly care and home assistance, a natural extension of the company's medical roots.
+[h2] Why he matters
+[p] Gu represents a different route into humanoids — not from quadruped cost engineering or AI hype, but from regulated medical hardware. Fourier is backed by SoftBank Vision Fund 2 and Saudi Aramco's Prosperity7, and has raised roughly US$190 million. It also open-sourced Fourier ActionNet, a large humanoid training dataset.
+[h3] Key facts
+[li] GR-1 (2023): One of the first mass-produced full-size humanoids.
+[li] GR-3: Targets elderly care and home assistance.
+[li] Funding: Roughly US$190 million, including SoftBank Vision Fund 2 and Prosperity7.
+[li] Open source: Fourier ActionNet humanoid training dataset.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] Fourier Intelligence — the rehabilitation veteran building full-size humanoids.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · Fourier Intelligence ↗
+[p] The company website for Fourier Intelligence — products, news, careers and more.
+================================================================================
+FILE: person-guo-yandong.html
+TITLE: Guo Yandong: AI2 Robotics Founder (Zhipingfang)
+DESC: A rare founder with elite research credentials plus hands-on experience in EVs and smart devices.
+[h1] Guo Yandong
+[p] A rare founder with elite research credentials plus hands-on experience in EVs and smart devices.
+[h2] Founder, AI² Robotics (Zhipingfang)
+[p] Founder of AI² Robotics (智平方) · end-to-end VLA models
+[h2] Who he is
+[p] Guo Yandong is a rare founder with elite research-lab credentials plus hands-on experience in EVs and smart devices. He worked as a researcher at Microsoft's Seattle headquarters, then served as a chief scientist and R&D executive at XPeng and OPPO before founding AI² Robotics (智平方).
+[p] His company is betting that humanoid and mobile-manipulation success is a software problem. AI² Robotics builds end-to-end VLA (vision-language-action) models, deployed through its wheeled dual-arm "AlphaBot" robot in automotive, semiconductor and biopharma plants — with a reported 50,000+ hours without core failure.
+[h2] Why he matters
+[p] Guo represents the model-first school of embodied AI: robots are the hardware, but the value is in the brain. His rule — factories first, living rooms later, and never sell robots to homes for profit in the near term — is a deliberate counterweight to the hype. He took questions three times at Davos' humanoid panel in 2026.
+[h3] Key facts
+[li] Background: Microsoft Research → chief scientist at XPeng and OPPO.
+[li] Focus: End-to-end VLA models for embodied AI.
+[li] AlphaBot: Working in automotive, semiconductor and biopharma plants.
+[li] Reliability: 50,000+ hours without core failure.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] AI² Robotics — the model-first bet on vision-language-action robots in real factories.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · AI² Robotics ↗
+[p] The company website for AI² Robotics — products, news, careers and more.
+================================================================================
+FILE: person-jiang-xinsong.html
+TITLE: Jiang Xinsong: The Father of Chinese Robotics (1931-1997)
+DESC: The founding figure of the entire industry — the man who proposed building robots in China in 1972, when almost no one took the idea seriously.
+[h1] Jiang Xinsong
+[p] The founding figure of the entire industry — the man who proposed building robots in China in 1972, when almost no one took the idea seriously.
+[h2] The Father of Chinese Robotics · 1931–1997
+[p] Chief scientist of China's 863 Program automation domain · namesake of SIASUN (新松)
+[h2] Who he was
+[p] In 1972, at a time when almost no one in China took robotics seriously, Jiang Xinsong proposed building robots. It was a bold, almost lonely idea — but he spent the next two decades proving it. His team completed China's first industrial robot in 1980, then built China's first 6,000-metre untethered underwater vehicle, pushing the country's robotics capability from zero to something real.
+[p] Jiang served as chief scientist of the automation domain of the national 863 Program — the state science initiative that would fund and coordinate much of China's early high-tech research. From that position he nurtured a generation of researchers, including the students who would later carry robotics from the lab into the market.
+[h2] Why he matters
+[p] Jiang Xinsong is the root of China's robotics family tree. Nearly every early institution and founder in this industry traces back to his lab and his students. He died of overwork in 1997 — three years before the company that would carry his legacy, SIASUN (新松), was founded in his name.
+[h3] Key facts
+[li] 1980: His team completed China's first industrial robot.
+[li] Chief scientist: Automation domain of the national 863 Program.
+[li] Legacy: SIASUN, China's first robotics company, carries his name (新松).
+[li] 1931–1997: He died three years before SIASUN was founded.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] See SIASUN and the industrial-robot ecosystem that grew from Jiang's research lab.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · SIASUN ↗
+[p] The company website for SIASUN — products, news, careers and more.
+================================================================================
+FILE: person-jiang-zheyuan.html
+TITLE: Jiang Zheyuan: Noetix Robotics Founder (松延动力)
+DESC: Jiang Zheyuan, born 1998, dropped out of Tsinghua's PhD program to found Noetix Robotics (松延动力), known for the N2 humanoid that won the Beijing half-marathon and the 9,998-yuan 'Bumi' consumer robot.
+[h1] Jiang Zheyuan (姜哲源)
+[p] The 1998-born Tsinghua dropout who founded Noetix Robotics and shipped a humanoid for under 10,000 yuan.
+[h2] Founder & Chairman, Noetix Robotics (松延动力)
+[p] Founder of the N-series humanoid and the "Bumi" consumer robot
+[h2] Who he is
+[p] Jiang Zheyuan (姜哲源, born 1998) is the founder and chairman of Noetix Robotics (松延动力), a Beijing-based humanoid robot maker founded in September 2023. He entered Tsinghua's Department of Electronic Engineering as the 28th-ranked student in Beijing's gaokao, and was pursuing a PhD in reinforcement learning before dropping out to start the company.
+[h2] Why he matters
+[p] Noetix shot to prominence at the first Beijing Humanoid Half-Marathon in 2025, where its metre-tall N2 robot — running at 3.2 m/s — took second and third place. In 2026 the company appeared on the CCTV Spring Festival Gala and launched "Bumi" (小布米), a consumer humanoid priced at 9,998 yuan — one of the cheapest full humanoids on the market. Jiang has repeatedly argued that the future of humanoids is volume, and that a sub-10,000-yuan price point is what unlocks scale. The company has raised close to 200 million RMB across rounds including a Pre-B+ in late 2025.
+[h3] Key facts
+[li] 1998: Born.
+[li] 2023: Dropped out of Tsinghua PhD; founded Noetix Robotics.
+[li] 2025: N2 finished 2nd/3rd at Beijing Humanoid Half-Marathon; raised Pre-B+ (~200M RMB).
+[li] 2026: Appeared on CCTV Spring Festival Gala; launched "Bumi" at 9,998 RMB.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast of China's robotics founders.
+[h3] Noetix Robotics — Company Profile
+[p] The humanoid company Jiang built.
+[h3] Cutting-edge Products
+[p] See the N2 and Bumi robots.
+================================================================================
+FILE: person-li-zexiang.html
+TITLE: Li Zexiang: The Professor Behind DJI and Xbot Park
+DESC: The HKUST professor who learned to manufacture founders — the man behind DJI, XbotPark and a wave of hardware unicorns.
+[h1] Li Zexiang
+[p] The HKUST professor who learned to manufacture founders — the man behind DJI, XbotPark and a wave of hardware unicorns.
+[h2] Professor & incubator founder · "Godfather of DJI"
+[p] Hong Kong University of Science and Technology professor · founder of XbotPark and Googol Tech
+[h2] Who he is
+[p] Li Zexiang is a robotics professor who learned to manufacture founders. A Hong Kong University of Science and Technology professor specialising in machine and automation, he noticed something other academics missed: China's Shenzhen–Dongguan supply chain could mint world-class hardware companies, if only students had the right training and discipline.
+[p] His students have founded more than 50 companies. In 2014 he launched XbotPark in Dongguan's Songshan Lake — an incubator that has produced more than 80 hardware companies and several unicorns. The crown jewel is DJI, whose founder Wang Tao was Li's master's student.
+[h2] Why he matters
+[p] Li built the method behind Chinese hardware startups: supply-chain immersion plus disciplined, deadline-driven hardware training. His formula is now replicated across China, and its graduates — from DJI to Narwal — define whole categories. He is the closest thing China's robotics ecosystem has to a godfather.
+[h3] Key facts
+[li] 1999: Founded Googol Tech, an early motion-control company.
+[li] 2014: Launched XbotPark in Songshan Lake — 80+ hardware companies and several unicorns since.
+[li] Mentorship: Wang Tao of DJI was his master's student.
+[li] Expansion: Shenzhen InnoX Institute and satellite bases across China.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] The XbotPark alumni wave — Narwal, DJI and 80+ hardware companies from Songshan Lake.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · XbotPark ↗
+[p] The company website for XbotPark — products, news, careers and more.
+================================================================================
+FILE: person-liu-songming.html
+TITLE: Liu Songming: LiberAI Founder, Born 2003
+DESC: Chemistry-olympiad gold medallist → Tsinghua #1 → PhD founder of LiberAI, raising half a billion yuan before graduating.
+[h1] Liu Songming
+[p] Chemistry-olympiad gold medallist → Tsinghua #1 → PhD founder of LiberAI, raising half a billion yuan before graduating.
+[h2] Founder, LiberAI (Jiangxian Tech) · b. 2003
+[p] Founder of LiberAI (将闲科技) · building "physical world models"
+[h2] Who he is
+[p] Liu Songming is the newest star of China's PhD-founder wave. A chemistry-olympiad gold medallist who topped Tsinghua's computer science programme, he won the university's top undergraduate award and became first author on the RDT series of robot manipulation models, studying under professor Zhu Jun.
+[p] In December 2025 he registered LiberAI to build "physical world models." Four months later its dexterous two-handed robot was peeling bananas — a demo that stunned the industry. In under six months the company raised nearly 500 million yuan from Sequoia China, Meituan, Shunwei (Lei Jun) and ZhenFund.
+[h2] Why he matters
+[p] Liu is the clearest signal that China's best AI students now choose robotics over pure software. His speed — from founding to nearly 500 million yuan raised in under six months — shows how fast capital moves when a top-PhD team ships a convincing demo. He speaks for a generation whose ambitions start at "world model," not "app."
+[h3] Key facts
+[li] Credentials: Chemistry-olympiad gold → Tsinghua CS #1 → Special Scholarship.
+[li] Dec 2025: Registered LiberAI to build physical world models.
+[li] Demo: Dexterous two-handed robot peeling bananas, ~4 months after founding.
+[li] Funding: Nearly 500M yuan from Sequoia China, Meituan, Shunwei, ZhenFund.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] LiberAI and the new wave of PhD founders reshaping embodied AI.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+================================================================================
+FILE: person-peng-zhihui.html
+TITLE: Peng Zhihui: AgiBot Cofounder, Ex-Huawei 'Genius Youth'
+DESC: The Huawei 
+[h1] Peng Zhihui
+[p] The Huawei "genius" who turned a 2-million-yuan salary offer into one of China's hottest robotics startups.
+[h2] Co-founder, Agibot · aka "Wild Iron Man"
+[p] Co-founder of Agibot (智元) with former Huawei VP Deng Taihua
+[h2] Who he is
+[p] Peng Zhihui is the Huawei "genius" who gave up a reported 2-million-yuan salary offer to found Agibot in 2023 with former Huawei VP Deng Taihua. Known online as "Wild Iron Man" (稚晖君) for his spectacular DIY robotics videos, he became one of China's most recognisable young engineers.
+[p] The startup rose faster than almost any in the sector. Agibot reached a 15-billion-yuan valuation in three years, backed by 10 financing rounds and more than 50 investors from Tencent to BYD. In H1 2026 it overtook Unitree in shipments — roughly 8,400 units, about 44% of the market — and launched a Hong Kong IPO.
+[h2] Why he matters
+[p] Peng personifies the shift of top AI talent into embodied AI. His famous "358 plan" — 10 billion yuan revenue by 2027, 100 billion by 2030 — is the most ambitious publicly stated target in the industry. If the humanoid race is a talent war, Peng is one of the strongest signs that China's best minds are all in.
+[h3] Key facts
+[li] 2023: Founded Agibot with former Huawei VP Deng Taihua.
+[li] Valuation: 15 billion yuan in three years; 10 rounds, 50+ investors.
+[li] H1 2026: ~8,400 shipments — overtook Unitree, ~44% market share.
+[li] Plan: 10B yuan revenue by 2027, 100B by 2030.
+[h2] Related reading
+[h3] Founders & Key Figures
+[p] Back to the full cast — two generations of the people building China's robotics industry.
+[h3] Companies & Startups
+[p] Agibot — the fastest-rising humanoid company — plus its competitors in the race.
+[h3] Cutting-edge Products
+[p] See the machines these people built — from 10 m/s humanoids to banana-peeling hands.
+[h3] Official site · Agibot ↗
+[p] The company website for Agibot — products, news, careers and more.

@@ -100,8 +100,8 @@ FOOT = """</main>
 """
 
 
-def render(slug, title, desc, kicker, h1, lede, body, published, modified=None, schema="Article"):
-    html = head(slug, title, desc, published, modified, og_type=("article" if schema == "Article" else "website"), schema=schema) + f"""
+def render(slug, title, desc, kicker, h1, lede, body, published, modified=None, schema="Article", extra="", bc_name=None):
+    html = head(slug, title, desc, published, modified, og_type=("article" if schema == "Article" else "website"), schema=schema, extra=extra, bc_name=bc_name or kicker, bc_href=f"{SITE}/ko/{slug}") + f"""
 <body>
 <header class="site-header">
   <div class="container nav-wrap">

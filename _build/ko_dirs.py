@@ -481,16 +481,16 @@ PP = [
 people_body = section(
     "1막", "개척자와 생태계 설계자",
     "씨앗을 심은 과학자와 교수들 — 그리고 '창업자를 제조하는 법'을 배운 교사.",
-    [profcard(None, "", n, "", r, b, f, None, "../" + href, "전체 프로필", photo=p) for p, n, r, b, f, href in PP[:4]]) + section(
+    [profcard(None, "", n, "", r, b, f, None, href, "전체 프로필", photo=p) for p, n, r, b, f, href in PP[:4]]) + section(
     "2막", "휴머노이드 세대",
     "두 발과 두 팔을 가진 기계가 다음 100조 위안 플랫폼이 될 수 있다고 거는 창업자들.",
-    [profcard(None, "", n, "", r, b, f, None, "../" + href, "전체 프로필", photo=p) for p, n, r, b, f, href in PP[4:14]], alt=True) + section(
+    [profcard(None, "", n, "", r, b, f, None, href, "전체 프로필", photo=p) for p, n, r, b, f, href in PP[4:14]], alt=True) + section(
     "3막", "새로운 물결: 박사 창업자",
     "AI 창업자의 평균 나이는 29세까지 내려왔다. 중국 로봇의 최신 스타들은 아직 학교에 있다.",
-    [profcard(None, "", n, "", r, b, f, None, "../" + href, "전체 프로필", photo=p) for p, n, r, b, f, href in PP[14:17]]) + section(
+    [profcard(None, "", n, "", r, b, f, None, href, "전체 프로필", photo=p) for p, n, r, b, f, href in PP[14:17]]) + section(
     "4막", "전문가와 산업 리더",
     "자기 길을 찾은 창업자들 — 그리고 공장을 로봇 부품 제국으로 바꾸는 산업인들.",
-    [profcard(None, "", n, "", r, b, f, None, "../" + href, "전체 프로필", photo=p) for p, n, r, b, f, href in PP[17:]], alt=True) + """
+    [profcard(None, "", n, "", r, b, f, None, href, "전체 프로필", photo=p) for p, n, r, b, f, href in PP[17:]], alt=True) + """
   <section class="section">
     <div class="container">
       <div class="cta-band">
