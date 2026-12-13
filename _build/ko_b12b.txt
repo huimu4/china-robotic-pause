@@ -1,0 +1,129 @@
+================================================================================
+FILE: hesai-vs-velodyne.html
+TITLE: Hesai vs Velodyne: China's $500 Lidar vs a $75K Pioneer
+DESC: In 2017 a Velodyne HDL-64E cost $75,000 and sat on every self-driving test car.
+[h1] Hesai vs Velodyne: China's $500 Lidar vs America's $75K Pioneer
+[p] In 2017 the Velodyne HDL-64E cost $75,000 and sat on top of every self-driving test car on Earth. Eight years later, Hesai ships automotive long-range lidar for under $500 — a 99.5% collapse — and owns 43% of the market. How China rewrote the cost curve, and what happened to the American pioneer.
+[p] In 2017, if you were serious about self-driving, you bolted a Velodyne HDL-64E to your roof and paid $75,000. Waymo's Pacificas and Uber's Volvos all carried one — a 64-laser, mechanically spinning, hand-calibrated instrument that was as much a status symbol of autonomy research as a sensor. Velodyne, founded by David Hall in 1999, owned the industry.
+[p] Today the industry-standard long-range lidar is Chinese. Hesai (NASDAQ: HSAI) ships ADAS long-range lidar at an average price below $500 — a 99.5% reduction from the Velodyne benchmark — and Yole Group ranks it No.1 with a 43% share of the long-range ADAS market. The pioneer merged into Ouster in 2021 and its brand is gone. This is the lidar chapter of the story we have been tracking all week: China takes the volume market, America keeps the premium corner — and sometimes loses that too.
+[h2] The takeover, in numbers
+[th] Metric
+[td] Hesai (China)
+[td] Velodyne (USA)
+[th] 2017 benchmark price
+[td] —
+[td] HDL-64E $75,000
+[th] Today's price
+[td] ADAS long-range <$500 avg (2026: ~$200 level)
+[td] Merged into Ouster (2021), brand retired
+[th] 2025 shipments
+[td] 1,620,406 units (+222.9% YoY)
+[td] n/a (no longer independent)
+[th] 2025 revenue
+[td] RMB 3.03B / $432.9M (+45.8%)
+[td] n/a
+[th] Profitability
+[td] First lidar company with full-year GAAP profit (RMB 436M, 2025)
+[td] Never profitable at scale
+[th] ADAS market share
+[td] 43% long-range ADAS (Yole, 2025) · No.1 five years running
+[td] Exited automotive
+[th] Robotics
+[td] 239,273 units (+425.8%) · No.1 in humanoid, quadruped, robotaxi, robovan, lawn mower
+[td] Pioneered robotaxi lidar, then lost it
+[th] Status
+[td] NASDAQ + HKEX listed · 2,071 patents (No.1, KnowMade) · 2M+ cumulative deliveries
+[td] Founded 1999 · SPAC'd 2019 · merged out 2021
+[p] Every number in that table points the same way. Here is how China did it, dimension by dimension.
+[h2] 1. Price: the $75,000 → $500 collapse
+[p] The $75,000 HDL-64E of 2017 was a precision instrument: 64 discrete lasers, mechanically spun mirrors, and enough hand calibration to justify the price in a world where autonomy was a research project. Seven years later, Hesai's average selling price for ADAS long-range lidar is below $500 — and 2026-generation parts (Hesai's ATX, RoboSense's MX) are reported at the $200 level. That is a 99.5% collapse.
+[p] The consequences are visible in the car market: a lidar-equipped Chinese car now sells from about RMB 80,000 ($11,000), and lidar has moved from a $100K-vehicle luxury to a standard safety feature on mass-market models. When a sensor falls 99.5% in price in under a decade, the entire industry that refused to adopt it is reorganized.
+[h2] 2. Hardware: how the cost actually disappeared
+[p] Velodyne's machines were mechanical complexity: discrete lasers, photodetectors and rotating mirror groups, with the spinning assembly the most expensive, failure-prone part. China's answer was integration onto silicon. Hesai's in-house FMC500 system-on-chip fuses the MCU, FPGA and ADC on one die with functional safety and cybersecurity built in — cutting the bill of materials where it matters most (chips are ~40% of BOM).
+[p] The result is a product line with brutal economics: the OT128 360° long-range lidar (200 m at 10% reflectivity, 0.1° × 0.125° resolution) has 66% fewer parts than its predecessor and cuts per-unit production time by over 95%, running on automated lines. Solid-state and hybrid architectures mean fewer moving parts, higher reliability and a manufacturing process built for millions of units a year.
+[h2] 3. Shipments and market share: the crossing
+[p] Hesai's 2025 results, reported in March 2026, are the industry's clearest numbers: 1.62 million units shipped (+222.9%), revenue of RMB 3.03 billion ($432.9M, +45.8%), and — a first for any lidar company ever — full-year GAAP net income of RMB 436 million. Yole Group's Automotive ADAS 2026 report puts Hesai at 43% of long-range ADAS lidar, No.1 for the fifth consecutive year, in a market where Chinese suppliers hold roughly 95% of automotive lidar overall.
+[p] In China's home market the concentration is even more extreme: 2025 main-lidar share was Hesai 41.5%, Huawei 28.2%, RoboSense 20.9% and Innolux/Tuyou 9.4% — a CR4 of essentially 100%. Hesai has design wins with 40 brands across 160+ vehicle models, including all top-10 Chinese OEMs and two top European OEMs — one is Mercedes-Benz, for an L3 program exceeding one million units.
+[h2] 4. Robotics: the second growth curve
+[p] Automotive made Hesai big; robotics is making it bigger. Robotics lidar shipments jumped 425.8% to 239,273 units in 2025, and Hesai is No.1 across four robotics submarkets (per GGII, Yole and Frost & Sullivan): humanoid & quadruped robots, robotaxis, robovans and robotic lawn mowers.
+[p] The flagship moment: Unitree equipped its humanoids with Hesai's JT128 at the 2026 Spring Festival Gala, the Chinese broadcast with a peak audience of 400 million, executing synchronized kung fu choreography. On the commercial side, Hesai has signed orders with Dreame and MOVA for robotic lawn mowers representing a backlog of over 10 million lidar units, and counts Unitree, HONOR Robot, Galbot, Magiclab and Vita Dynamics among robotics customers. The robotaxi era Velodyne once owned — 74% share in 2024 per Yole, serving nine of the world's top-10 autonomous driving companies — is now a Hesai business.
+[h2] 5. Business model: the endgame
+[p] Velodyne's story ended in 2021: after dominating 2017-2019, going public via SPAC as VLDR in 2019, it merged with Ouster — an effective exit from independent competition. The pioneer's fate is now a case study in what happens when a precision-instrument business meets a volume-manufacturing one.
+[p] Hesai runs the opposite playbook: dual listing (NASDAQ HSAI, HKEX 2525), 2,071 patents (No.1 globally per KnowMade), in-house factories in China and Thailand scaling to 4 million units of annual capacity in 2026, a 2026 guidance of 3-3.5 million shipments, and selection as the primary lidar partner for NVIDIA's DRIVE Hyperion 10 platform. It is the first lidar company to turn a GAAP profit because it treats lidar as a scale business, not an instrument business — the same lesson Unitree applied to robot dogs and Estun to robot arms.
+[p] The takeaway: if you are specifying lidar for a car, robotaxi, robot or lawn mower in 2026, the cost-performance default is Chinese — Hesai's $200-500 long-range units, a 43% market leader with European OEM sign-offs, or RoboSense's alternative line. The $75K-era is over because the $500-era is better: smaller, solid-state, automotive-grade and profitable. For the full company story, see the Hesai company profile, and for the US-listed angle, our US-listed China robotics stocks analysis.
+[h2] Related reading
+[h3] Hesai — Company Profile
+[p] The full history, product line and financials of the world's No.1 lidar maker.
+[h3] US-Listed China Robotics Stocks
+[p] HSAI and the other China robotics names trading on American exchanges.
+[h3] China's Robot Vacuums
+[p] The consumer robotics giants that buy millions of lidar units a year.
+[h3] Unitree Go2 vs Spot
+[p] The same China-vs-America price story, on four legs.
+[h2] More analysis
+[h3] Find the right lidar or robot maker in the database
+[p] Spec sheets for Hesai, RoboSense, Unitree and 90+ more Chinese robot and component makers.
+================================================================================
+FILE: humanoid-robot-battery-power-bom.html
+TITLE: Humanoid Robot Battery BOM: CATL vs Tesla Optimus
+DESC: Why a humanoid battery pack is 1-3% of BOM but the bottleneck for autonomy.
+[h1] Humanoid Robot Battery & Power Supply BOM: CATL, Unitree vs Tesla Optimus
+[p] The battery is a tiny slice of a humanoid's cost — 1–3% of BOM — yet it sets the 2–4 hour runtime that defines every spec sheet. This is the power-supply breakdown: capacities, chemistry choices, and how China's EV battery chain quietly supplies the whole industry.
+[h2] The runtime problem, in numbers
+[p] A humanoid spends almost no BOM dollars on energy — the pack is roughly 1–3% of total cost — but it dominates the product spec. Two hours of walking, lifting and manipulation is just barely enough for a work shift; every extra minute demands more weight, which demands more motors, which demands more battery — the classic robot power spiral. The published numbers make the constraint obvious:
+[th] Robot
+[th] Battery
+[th] Voltage
+[th] Rated runtime
+[th] Robot weight
+[td] Unitree H1 / H1-2
+[td] 0.864 kWh (15 Ah), hot-swappable
+[td] 67.2 V max
+[td] < 4 h (static)
+[td] ~47 kg
+[td] Unitree H2 PLUS
+[td] 0.972 kWh (15 Ah), quick-release
+[td] 75.6 V max
+[td] ~3 h
+[td] ~70 kg
+[td] Unitree A2
+[td] 0.454 kWh single / 0.907 kWh dual
+[td] —
+[td] dual-battery swap design
+[td] —
+[td] Tesla Optimus Gen 2
+[td] 2.3 kWh high-nickel pack
+[td] —
+[td] ~2 h dynamic
+[td] —
+[p] Note the pattern: even Tesla's larger 2.3 kWh pack only buys ~2 hours of active work, because a walking humanoid draws high, spiky currents. That is why the design focus is not bigger batteries but hot-swap packs and lower actuator energy consumption (see our BOM cost breakdown).
+[h2] Chemistry: why high-nickel, and when LFP loses
+[li] High-nickel NMC/NCA (250–300 Wh/kg) — dominant. It is the only chemistry that fits enough energy in a weight- and space-constrained torso while delivering the high-rate discharge walking demands. This is the chemistry in most humanoid packs today.
+[li] LFP — niche. Safer and cheaper, but its lower density powers a humanoid for only ~1 hour. It survives only in indoor service robots where safety and cost beat endurance.
+[li] Solid / semi-solid-state — fastest growing. The next lever for both density and safety; semi-solid packs are already appearing in robot demos (e.g. Joyson Electronics' solid-liquid hybrid cell) and are expected to extend runtime before 2030.
+[h2] The Chinese EV battery chain is the hidden supplier
+[p] Here is the under-appreciated point: humanoid batteries are just EV cells repackaged. The world's leading battery makers are Chinese, and they are already on the robot's board. CATL demonstrated the first heavy-duty humanoid in regular factory operation (the 50 kg-payload Galbot S1) running on CATL batteries, and its portfolio already includes 280 Wh/kg Qilin cells and 350 Wh/kg condensed (aviation-grade) cells — the exact density range humanoids will demand. Other suppliers draw on the same cylindrical and pouch-cell ecosystem that serves China's EV industry, which is why a humanoid pack can be costed and scaled almost on EV terms.
+[h2] What to watch
+[li] Semi-solid-state migration: which humanoid first ships a mass-production pack above ~300 Wh/kg, and the runtime jump it unlocks.
+[li] Hot-swap standardization: whether quick-swap packs become a fleet model (swap-and-charge off-peak) rather than single packs.
+[li] Power vs payload trade-off: heavy-duty humanoids (50 kg payload, like Galbot S1) need even larger packs — watch for dedicated heavy-humanoid battery modules from CATL/EVE/others.
+[h2] Frequently asked questions
+[h3] How big is a humanoid robot's battery?
+[p] Most humanoids run 0.5–2 kWh. Unitree H1 uses a 0.864 kWh pack for under 4 hours; H2 PLUS uses 0.972 kWh for about 3 hours; Tesla Optimus Gen 2 uses a 2.3 kWh high-nickel pack for about 2 hours of dynamic operation.
+[h3] What chemistry do humanoid robot batteries use?
+[p] High-nickel NMC/NCA dominates (250–300 Wh/kg) because weight-constrained humanoids need maximum density and high-rate discharge. LFP is safer but too low-density beyond ~1 hour; solid and semi-solid-state are the fastest-growing segment.
+[h3] Who supplies humanoid robot batteries?
+[p] The Chinese EV battery chain is the de facto supplier. CATL powers the Galbot S1 heavy humanoid and supplies Qilin-class 280 Wh/kg and condensed 350 Wh/kg cells; others draw on the same cylindrical/pouch supply that serves EVs.
+[h3] How much does a humanoid battery cost?
+[p] The pack is roughly 1–3% of total BOM cost, a small share, but it dominates runtime and weight — the bottleneck for autonomy rather than the biggest line item.
+[h2] Related reading
+[h3] Humanoid Robot BOM Cost Breakdown
+[p] The full $20,000 teardown where the battery sits.
+[h3] China's Humanoid Actuator Suppliers
+[p] The biggest BOM consumer — and why it drives the power spiral.
+[h3] Unitree G1 Specs
+[p] Where the 0.864 kWh class fits in practice.
+[h3] Unitree H2 vs Boston Dynamics Atlas
+[p] A head-to-head on the runtime frontier.
+[h3] Follow the supply chain
+[p] 115+ company profiles and supplier teardowns.

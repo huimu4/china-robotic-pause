@@ -1,0 +1,190 @@
+================================================================================
+FILE: dreame-magic-atom.html
+TITLE: Dreame Magic Atom: A Vacuum King's Humanoid Bet
+DESC: Magic Atom spun out of Dreame in Jan 2024, raised ¥500M led by Tuopu in 2026, and already runs humanoids on Dreame's own factory lines.
+[h1] Dreame Magic Atom: The Humanoid Bet of China's Robot Vacuum King
+[p] Dreame is the world's top-selling robot vacuum maker. Magic Atom — its humanoid spin-off — raised ¥500M led by auto-parts giant Tuopu, put robots on the 2026 Spring Festival Gala, and already runs them on Dreame's own factory lines. This is how a consumer robotics empire launches a humanoid war.
+[p] There are two ways into humanoids: start from a research lab, or start from a company that already makes robots by the million. Dreame (追觅科技), the world's best-selling robot vacuum brand in 2026, chose the second path — and spun out Magic Atom in January 2024 to walk it. The result is a humanoid company with something almost no rival has: a parent that manufactures tens of millions of robots a year, owns its motor and supply chain, and can serve as both investor and first customer.
+[h2] Why Magic Atom matters
+[p] Most humanoid startups are betting on a technology curve. Magic Atom is betting on a manufacturing curve. Dreame holds global leadership in robot vacuums (unit and revenue share, Q1 2026), which means mass-production discipline, in-house high-speed motors, supply-chain bargaining power and a factory where robots can train — literally. Since December 2024, MagicBot units have been running material-handling and dispensing jobs on Dreame's production lines, the same playbook Tesla uses with Optimus in its own plants. That factory-first strategy, plus a ¥500M Series A led by Tuopu Group (拓普集团, one of China's largest auto-parts makers), gives Magic Atom a capital-and-deployment moat few peers match.
+[h2] The lineup
+[th] Model
+[td] MagicBot Gen1 / X1
+[td] MagicBot Z1
+[td] MagicDog
+[td] MagicHand H01
+[th] Type
+[td] Full-size humanoid
+[td] High-dynamic humanoid
+[td] Quadruped
+[td] Dexterous hand
+[th] Key specs
+[td] 174-180cm · 67.5-70kg · 31-42 DoF · 20kg arm payload · 100 TOPS
+[td] 24-49 DoF · >130 N·m torque · 320° range · 4 m/s
+[td] -20°C to 55°C · cm-level positioning
+[td] Launched at GEIS 2026
+[th] Status
+[td] Factory-deployed since Dec 2024
+[td] Small-batch production; dev kit ~¥178,000
+[td] Small-batch production
+[td] New (2026)
+[th] Signal
+[td] 2026 CCTV Gala first robot body partner
+[td] Famous for flips and deep-bend moves
+[td] Runs in extreme temps
+[td] Grasping for consumer AI
+[h3] MagicBot X1 — the GEIS 2026 flagship
+[p] Unveiled at GEIS 2026 in Silicon Valley, the MagicBot X1 stands 180cm, weighs about 70kg and carries 31 active degrees of freedom with a joint torque ceiling of 450 N·m. Magic Atom claims a 30%+ boost in movement speed and 50%+ wider limb range versus the previous generation, offered as a commercial standard version and an R&D open version. It ships with the company's self-developed joint modules and the "Atom Universal" embodied large model.
+[h3] MagicBot Z1 — the viral one
+[p] Z1 is the small, high-dynamic humanoid that made Magic Atom famous: 24 base degrees of freedom expandable to 49, joint torque above 130 N·m, a maximum joint range of 320° (enabling deep-bend moves), and a top speed of 4 m/s. It can recover from large disturbance impacts, rise continuously from falls, and even flip. A development version sells for about ¥178,000, targeting research, education and consumer markets — and it was the star of the 2026 CCTV Spring Festival Gala, where Magic Atom became the first humanoid body partner of the broadcast.
+[h2] The Dreame factory advantage
+[p] Dreame's restructuring in mid-2026 — cutting its sprawling business units from 200 to four and trimming headcount by about 12% — explicitly preserved Magic Atom as a core pillar. The group signed a procurement agreement to deploy Magic Atom humanoids and quadrupeds across Dreame factories and retail settings, giving the startup both a training ground and a revenue stream that pure-R&D rivals lack. Combined with Tuopu's manufacturing systems from the auto world, Magic Atom's supply chain reads like a cheat sheet: motors and precision parts from Dreame's ecosystem, mass-production methods from Tuopu.
+[h2] The risks
+[li] Founder churn reports — Chinese media reported the departure of a founding figure shortly after the Gala splash; Magic Atom has not publicly confirmed leadership changes, but the signal deserves watching.
+[li] Parent-company noise — in late August 2026, European press raised questions about Dreame's finances (empty offices, paused lines, unpaid suppliers, per one outlet); Dreame denied the claims and released production footage. The vacuum core business, it says, remains fully operational.
+[li] Humanoid margins — like every rival, Magic Atom is selling hardware in a market that has not yet priced in scale; its path depends on Dreame's cash generation staying intact.
+[h2] Why it matters
+[p] Magic Atom is the cleanest test of the "consumer-robot-giant → humanoid-maker" thesis. If a company that already ships millions of vacuums can carry humanoids through its own factory floors, it shortens the loop from prototype to production dramatically. Watch whether the X1 finds paying industrial customers in 2026, and whether Dreame's core business keeps funding the bet.
+[h2] Frequently asked questions
+[h3] What is Magic Atom?
+[p] Magic Atom (魔法原子, MagicLab) is the humanoid/embodied-AI arm spun out of Dreame Technology in January 2024. It raised ¥500 million in a Series A led by Tuopu Group in March 2026.
+[h3] What humanoid robots does Magic Atom make?
+[p] Magic Atom's lineup spans the full-size MagicBot Gen1/X1 (174-180cm, 31-42 DoF), the high-dynamic small humanoid MagicBot Z1 (24-49 DoF, 4 m/s), the MagicDog quadruped and the MagicHand H01 dexterous hand.
+[h3] What are the MagicBot Z1 specifications?
+[p] Z1 has 24 base degrees of freedom expandable to 49, joint torque above 130 N·m, a maximum joint range of 320° (deep-bend capable), top speed of 4 m/s, and a development version priced near ¥178,000.
+[h3] Are Magic Atom robots really working in factories?
+[p] Yes — MagicBot units have performed material handling and dispensing on Dreame's own factory lines since December 2024, and the company's robots were the first humanoid body partner of the 2026 CCTV Spring Festival Gala.
+[h2] Related reading
+[h3] Who Is Dreame? Inside China's $4B Robot Empire
+[p] The parent company — from vacuums to a $4B ecosystem.
+[h3] Dreame Technology — Company Profile
+[p] Key facts, products and supply-chain notes.
+[h3] China's Dexterous Hand Suppliers
+[p] The manipulation race MagicHand H01 is entering.
+[h3] The China Humanoid Supply Chain
+[p] Where Dreame's motor and actuator edge fits in.
+[h2] More analysis
+[h2] Official links
+[li] Magic Atom (魔法原子): magiclab.top
+[li] Dreame Technology (追觅): dreame.tech
+[h3] Follow the supply chain
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: dreame-technology.html
+TITLE: Who Is Dreame? Inside China's $4B Robot Empire
+DESC: In Chinese, Dreame is 追觅科技 (zhuī mì). The vacuum giant made $4B in 2025, ~80% overseas, and now builds humanoids via Magic Atom. Inside Yu Hao's robot empire.
+[h1] Who Is Dreame? Inside China's $4B Robot Empire
+[p] If you own a robot vacuum in the West, odds are Dreame made it — or at least inspired it. But the Chinese company behind those cleaners is now one of the most aggressive bets on humanoid robots anywhere. Here's the full story.
+[h2] Frequently asked questions
+[h3] Is Dreame a Chinese company?
+[p] Yes. Dreame Technology (追觅科技, zhuī mì) was founded in 2017 in Suzhou by Yu Hao, a Tsinghua graduate, and is headquartered in China.
+[h3] How much revenue does Dreame make?
+[p] Dreame reported RMB 40 billion (~US$5.6 billion) in revenue for 2025, with roughly 80% coming from overseas markets and 40 million robot vacuums shipped cumulatively.
+[h3] Does Dreame make humanoid robots?
+[p] Yes — through its incubated company Magic Atom, which builds the 174cm, 42-DOF 'Xiaomai' humanoid and targets 400 commercial deliveries in 2026.
+[p] Dreame Technology (追觅科技, zhuī mì — "chase and search") was founded in 2017 in Suzhou by Yu Hao, a Tsinghua graduate who first cut his teeth on the university's "Sky Workshop" maker platform. The founding bet was simple: beat Dyson at high-speed digital motors. By 2025 the company had hit RMB 40 billion (~US$5.6B) in revenue, grown at over 100% a year for six straight years, shipped 40 million robot vacuums cumulatively and claimed the global #1 in robot vacuums by IDC data — with nearly 80% of revenue coming from overseas.
+[h2] From vacuum maker to "three-wheeled" empire
+[p] In August 2026 Dreame declared a strategic consolidation around four pillars: smart home (vacuums, floor washers, air purifiers, fridges, washers), outdoor & yard (robot mowers and pool cleaners under MOVA), smart mobility (e-scooters and e-mopeds under NAVEE), and embodied AI — humanoids built by its incubated company Magic Atom (魔法原子). The pivot followed a famously aggressive 2025 in which Dreame piled into 15 new product categories, drawing scrutiny over its pace of spending and its reported revenue figures.
+[h2] The humanoid play: Magic Atom
+[p] Magic Atom, founded in January 2024 as a Dreame-incubated unit, is the vehicle for Yu Hao's robot ambitions. Its full-size humanoid MagicBot ("Xiaomai", 小麦) stands 174cm, carries 42 degrees of freedom and ships with a self-developed dexterous hand plus the "Atom Vientiane" foundation model. It has moved from factory trials to commercial roles — guiding customers at car dealerships, serving in restaurants and managing parking-lot traffic. Magic Atom raised a 500M+ RMB Series A in March 2026, and targets 400 commercial humanoid deliveries in 2026.
+[p] Dreame claims ~90% core-component self-sufficiency for its robots — joint motors, reducers, dexterous hands and on-device AI chips — the same vertical-integration logic that let it undercut Dyson on vacuums. Its flagship concept robot is a four-wheeled, wheel-and-limb home robot with humanoid dual arms: it climbs stairs, navigates the whole home and can wipe tables and fold clothes.
+[h2] Two paths to the same future
+[p] Compare Dreame with Unitree, China's other breakout. Unitree posted RMB 1.7 billion in 2025 revenue with humanoids at 51.8% of revenue — a pure-play robotics company racing to a STAR Market IPO. Dreame is the opposite: a RMB 40 billion consumer appliance giant using cash flow from vacuums to fund a humanoid moonshot. One is the athlete, the other the industrialist. Both are betting that China's next great robot company will be built on components they already make.
+[h2] The risks
+[li] Expansion whiplash — 15 categories in one year, then a sharp consolidation; the market is watching execution.
+[li] Financial opacity — reported 2025 figures vary (net profit between RMB 3B and 5.5B depending on source), drawing regulatory attention and a founder social-media ban.
+[li] Humanoid economics — 400 units is a rounding error next to 40 million vacuums; the robot division won't matter to revenue for years.
+[h2] Why it matters
+[p] Dreame is the clearest case of a Chinese consumer-robotics winner reinvesting its war chest into embodied AI. If humanoids are the next smartphone, the people who already manufacture the world's home robots at scale have a head start that pure-play startups will struggle to match.
+[h2] Related reading
+[h3] Dreame — Company Profile
+[p] Key facts, products and timeline in our company database.
+[h3] China's Robot Vacuums
+[p] The consumer market where Dreame became the global #1.
+[h3] The Humanoid Robot Race
+[p] Unitree, UBTECH, Magic Atom and the fight for China's robots.
+[h3] The China Humanoid Supply Chain
+[p] The components every humanoid — including Dreame's — depends on.
+[h2] More analysis
+[h3] Explore the industry
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: geek-plus-amr.html
+TITLE: Geek+ AMR: The Chinese Warehouse Robot Giant
+DESC: Geek+ (极智嘉) is China's largest AMR maker — 20,000+ warehouse robots deployed, customers include Decathlon, Walmart, DHL.
+[h1] Geek+ AMR: The Chinese Warehouse Robot Giant You've Never Heard Of
+[p] Geek+ (极智嘉) is the largest AMR (Autonomous Mobile Robot) maker in China — and one of the largest in the world — with 20,000+ robots deployed across customers including Decathlon, Walmart, DHL and Toyota Logistics.
+[h2] Direct Answer: What Is Geek+?
+[p] Geek+ (Beijing Geekplus Technology Co., 极智嘉) is a Beijing-based AMR vendor founded in 2015 by Zheng Yong (郑勇), a former Amazon Kiva robotics engineer. It makes shelf-moving and tote-picking mobile robots for e-commerce, retail and 3PL warehouses. As of 2026, Geek+ has deployed over 20,000 robots across 30+ countries, with annual revenue in the hundreds of millions of dollars — making it the closest non-Chinese-rival to Amazon's Kiva fleet outside Amazon itself.
+[h2] Quick Facts
+[th] Company
+[td] Geek+ (Beijing Geekplus Technology Co., 极智嘉)
+[th] HQ
+[td] Beijing, China
+[th] Founded
+[td] 2015
+[th] Founder
+[td] Zheng Yong (ex-Amazon Kiva)
+[th] Robots deployed
+[td] 20,000+ across 30+ countries
+[th] Key customers
+[td] Decathlon, Walmart, DHL, Toyota Logistics, Suning, Alibaba
+[th] Product lines
+[td] Shelf-moving AMRs (P-series), pallet AMRs (Q-series), RoboShuttle ACR (RS-series), picking arms
+[th] Competitors
+[td] Kiva/Amazon Robotics, Hai Robotics, Locus Robotics, GreyOrange
+[h2] What Is an AMR? (Quick Refresher)
+[p] An AMR (Autonomous Mobile Robot) is a wheeled robot that navigates a warehouse floor using laser SLAM or visual markers. Unlike an AGV (which follows a fixed wire or magnetic tape), an AMR dynamically plans routes around people and obstacles. The most famous AMR deployment is Amazon's Kiva system, which moves entire shelves to human pickers.
+[h2] Geek+ Product Lineup (2026)
+[th] Product
+[th] Type
+[th] Payload
+[th] Use case
+[td] P-series (P500/P800)
+[td] Shelf-moving AMR
+[td] 500–1,000 kg
+[td] Goods-to-person picking
+[td] Q-series (Q20/Q66)
+[td] Pallet AMR
+[td] 1,000–1,500 kg
+[td] Pallet movement in manufacturing & retail
+[td] RoboShuttle RS8/RS12
+[td] ACR (rack-traveling)
+[td] Tote pick
+[td] Dense storage, e-commerce micro-fulfillment
+[td] SkyBot
+[td] Sortation AMR
+[td] Tilt-tray
+[td] Parcel sorting at hubs
+[h2] Geek+ vs Amazon Kiva vs Hai Robotics
+[th] Geek+ (China)
+[th] Amazon Kiva (US)
+[th] Hai Robotics (China)
+[th] Model
+[td] Shelf-move + ACR
+[td] Shelf-move only
+[td] ACR (rack-traveling tote)
+[th] Sold externally?
+[td] Yes, 30+ countries
+[td] No (Amazon-internal)
+[td] Yes, 40+ countries
+[th] Robots deployed
+[td] 20,000+
+[td] 1 million+ (internal)
+[td] 5,000+
+[th] Typical use
+[td] 3PL, retail, e-commerce
+[td] Amazon fulfillment centers
+[td] Dense e-commerce micro-fulfillment
+[th] Pricing model
+[td] Capex + RaaS
+[td] Internal
+[td] Capex + RaaS
+[h2] Why Buyers Search "geek+ amr"
+[p] Outside China, Geek+ is still under-marketed — most warehouse-automation engineers know Locus Robotics and 6 River Systems but have not heard of Geek+, even though it deploys at a similar global scale. When a buyer types "geek+ amr" or "amr geek+" they are usually comparing Geek+ against Locus for a 3PL or retail deployment and want to know: (1) is it a real Chinese competitor to Kiva? (2) what are the specs? (3) can it ship to my region?
+[p] The short answer: yes, it is a real competitor. Geek+ has European and North American subsidiaries, speaks English, and has reference customers at Decathlon and Walmart — but most of its 20,000+ robot fleet is still inside China and East Asia.
+[h2] Related Reading
+[li] What Is an ACR? Autonomous Case-handling Robots Explained
+[li] Hai Robotics (海柔创新) — Company Profile
+[li] China Robotics Company Database
+[p] Last updated: September 2026. Deployment numbers and product specs are based on Geek+ public announcements; verify with vendor for current configurations.
