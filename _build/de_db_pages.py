@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """German database hub + directory (paths adjusted for the /de/database/ level)."""
-import os, io
+import os, io, re
 import de_site as S
 
 DATA = [
@@ -79,10 +79,21 @@ NAV_FILES = ["index.html", "history.html", "people.html", "companies.html", "pro
 def fix(html):
     for f in NAV_FILES:
         html = html.replace(f'href="{f}"', f'href="../{f}"')
+        html = html.replace(f'href="{f}#', f'href="../{f}#')
     html = html.replace('href="database/index.html"', 'href="index.html"')
     html = html.replace('href="database/companies-directory.html"', 'href="companies-directory.html"')
     html = html.replace('action="search.html"', 'action="../search.html"')
-    html = html.replace('src="js/', 'src="../js/').replace('href="js/', 'href="../js/')
+    html = html.replace('href="../ko/', 'href="../../ko/')
+    html = html.replace('href="../sitemap.xml"', 'href="../../sitemap.xml"')
+    for d in ("css", "js", "assets"):
+        html = html.replace(f'href="../{d}/', f'href="../../{d}/')
+        html = html.replace(f'src="../{d}/', f'src="../../{d}/')
+    def pref(m):
+        attr, name = m.group(1), m.group(2)
+        if "/" in name or name.startswith(".."):
+            return m.group(0)
+        return f'{attr}="../{name}"' if os.path.exists(os.path.join(S.DE, name)) else m.group(0)
+    html = re.sub(r'(href|src)="([^"]+\.(?:html|xml))"', pref, html)
     return html
 
 os.makedirs(os.path.join(S.DE, "database"), exist_ok=True)
