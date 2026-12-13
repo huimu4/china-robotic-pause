@@ -1,0 +1,325 @@
+================================================================================
+FILE: about.html
+TITLE: About China Robotics Insider — Editorial Standards & Contact
+DESC: About China Robotics Insider: an independent guide to China's robotics industry, our editorial standards, and how to get in touch.
+[h1] About China Robotics Insider
+[p] An independent guide to China's robotics industry — who builds it, what they build, and how it all came to be.
+[h2] What this site is
+[p] China is now the world's largest robotics market and its most crowded robotics startup battleground — yet most of the story is told in Chinese. China Robotics Insider exists to make that story accessible to a global audience: the founders and entrepreneurs, the companies and startups, the development history, and the products defining the frontier.
+[h2] What we cover
+[li] History — from China's first robot in 1980 and the 863 Program to the humanoid mass-production era.
+[li] People — the pioneering scientists, professors and a new wave of 20-something PhD founders.
+[li] Companies — humanoid unicorns, industrial giants, service-robot exporters and component suppliers.
+[li] Products — the hardware actually shipping today, from humanoid sprinters to dexterous robotic hands.
+[h2] Editorial standards
+[p] We strive for accuracy over hype, and we are transparent about the limits of our data:
+[li] Facts are sourced. Figures such as shipments, valuations and market share come from company disclosures, financial filings, official media and industry research. Where definitions vary between sources (for example, what counts as a "humanoid robot"), we note it.
+[li] We distinguish facts from estimates. Early-stage industry data is often approximate; we flag uncertainty rather than hide it.
+[li] We correct ourselves. If you spot an error, please tell us — accuracy is the foundation of trust in this industry.
+[li] No pay-for-coverage. We do not accept payment to cover or omit any company. Coverage reflects editorial judgment.
+[h2] Disclaimer
+[p] China Robotics Insider is an independent editorial publication. It is not affiliated with, endorsed by, or sponsored by any company, government body or investment fund mentioned on this site. Nothing on this site constitutes investment advice; company valuations and market figures change quickly.
+[h2] Get in touch
+[p] Corrections, tips, story ideas or partnership enquiries are welcome. Email us at hello@robotichina.com. We read everything — even if we can't always reply to it all.
+[h3] Start exploring
+[p] Begin with the history, the people, or the companies — whatever pulls you in.
+================================================================================
+FILE: products.html
+TITLE: Chinese Robot Products: Humanoids, Hands, Drones
+DESC: The most impressive Chinese robot products: Unitree G1 and H1 humanoids, Agibot Yuanzheng, UBTECH Walker S, Fourier GR series, EngineAI T800, robotic hands, drone tech and more.
+[h1] Cutting-edge Products
+[p] China's robots stopped being demo props. These are the machines shipping today — from 10 m/s humanoid sprinters to dexterous hands that peel a banana.
+[h2] Humanoid Robots
+[p] The marquee category — and where China now leads the world in shipped units.
+[p] Unitree G1 - first mass-produced biped humanoid past 10,000 units
+[h3] Unitree G1
+[p] The first mass-produced biped humanoid to cross 10,000 units. An aggressively priced, standardised platform that ships to researchers, developers and increasingly commercial customers worldwide.
+[p] Unitree H1 - the humanoid sprint champion
+[h3] Unitree H1 / H2
+[p] Unitree's speed machine. In 2026 the H1 was clocked sprinting at 10 m/s — near human record pace — while the H2 adds stronger arms for real work. The company also showed a "superman" prototype jumping 2 metres vertically.
+[p] Agibot Yuanzheng A2 - full-size humanoid flagship
+[h3] Agibot Yuanzheng A2
+[p] The flagship of Agibot's "Yuanzheng" (远征) family — a full-size humanoid built around Agibot's own embodied models. Agibot shipped ~8,400 humanoids in H1 2026, the most in the world.
+[p] UBTECH Walker S - working real shifts on real assembly lines
+[h3] UBTECH Walker S
+[p] One of the first humanoids to work real shifts in real factories, collaborating on automotive assembly lines. UBTECH raised its 2026 Walker S target to 5,000 units as it pushes for "large-scale commercialisation."
+[h3] Fourier GR Series
+[p] GR-1, GR-2 and GR-3: full-size humanoids with up to 54 degrees of freedom, evolved from Fourier's rehabilitation-robotics actuation. GR-3 targets elderly care and home assistance.
+[p] EngineAI T800 - the showman humanoid
+[h3] EngineAI T800
+[p] The showman's robot — 1.7 metres tall, able to dance, play football, and knock its founder flying with a kick. A flagship of EngineAI's ladder of T800 (general), SA02 (commercial) and PM01 (research) models.
+[h3] Booster Robotics T2
+[p] The robot "footballer" — the standard player platform at the 2026 World Humanoid Robot Games and RoboCup. T2 Pro cut system latency to 4ms, with 10x the edge compute of its predecessor.
+[p] Kepler K2 - the sub-$30k industrial humanoid
+[h3] Kepler K2
+[p] A full-size humanoid targeting industrial work at sub-US$30,000 — Shanghai's challenger to Unitree's volume play.
+[p] LimX CL-1 - dynamic stair climbing humanoid
+[h3] LimX Dynamics CL-1
+[p] A full-size humanoid built on LimX's quadruped-leg engineering — dynamic walking and stair climbing from Shenzhen.
+[h2] Quadrupeds & Wheel-legged Robots
+[p] China's robot dogs are a global export hit — and wheel-legged designs are blurring the line between wheels and feet.
+[p] Unitree Go2 - the robot dog that went global
+[h3] Unitree Go2 / B2
+[p] The robot dog that became a global phenomenon — rented in fleets of 50+ in the US for inspection and entertainment. A low-cost, high-volume proof that Chinese robotics can ship hardware at scale.
+[h3] Benmo Wheel-legged Robots
+[p] Direct-drive wheel-legged platforms (D1, TITA, "Xingtian") exported to 50+ countries — from research platforms to delivery trials with JD.com. Built on Benmo's homegrown direct-drive modules.
+[h2] Manipulation & Dexterous Hands
+[p] The "last mile" of robotics — hands that can do what human hands do.
+[h3] LiberAI Dexterous Hands
+[p] A five-fingered, two-handed robot that peels bananas, opens bottles and flips pans — powered by a "physical world model" trained on human demonstration data. The demo that stunned the industry in April 2026, four months after founding.
+[h3] OriginFlow sEMG Data Platform
+[p] Not a hand, but what teaches one: neuro-muscular signal capture that turns human fine manipulation into robot-training data. The emerging "data layer" of the robotics stack.
+[h3] AlphaBot (AI² Robotics)
+[p] A wheeled dual-arm robot with an industrial-grade record — 50,000+ hours without core failure — deploying in automotive, semiconductor and biopharma plants. The vehicle for Guo Yandong's VLA model.
+[p] Astribot S1 - 10 m/s dexterous manipulation
+[h3] Astribot S1
+[p] The 10 m/s dual-arm manipulation robot — folding clothes, writing calligraphy and assembling at human-plus speed.
+[h2] Industrial Robots & Machine Vision
+[p] The backbone of the industry — arms that weld, assemble and pick at industrial speed.
+[h3] Estun Industrial Arms
+[p] Six-axis, SCARA and collaborative arms from China's No.1 industrial-robot brand — ~33,400 units shipped in 2025, overtaking the foreign "big four" in domestic market share. Deep in EV battery and PV manufacturing lines.
+[h3] Mech-Mind 3D Vision & AI
+[p] The "eyes and brain" of industrial robots: AI-driven 3D cameras and software that let arms pick unordered parts, bin-pick and inspect. ~22% of the global AI+3D-vision guided component market.
+[h3] Tianji Force-Controlled Dual Arm
+[p] One of the first force-controlled humanoid dual-arm robots to ship in volume — 2,000+ units in four months — targeting precision tasks that need a gentle, human-like touch.
+[h3] Zhongding Robot Joints
+[p] Harmonic reducers, force sensors and micro-motors — the "muscles and tendons" of humanoid robots. ~300,000 reducer units already ordered by EngineAI, Fourier and others.
+[h2] Service & Aerial Robots
+[p] From the robots already in our lives to the ones in the sky.
+[h3] Gausium Cleaning Robots
+[p] Commercial floor-cleaning robots deployed across dozens of countries — the "boring" product that quietly became a 14-billion-yuan business. A new AI-powered line launched with SoftBank's US arm in 2026.
+[h3] Narwal Robot Vacuums
+[p] Self-cleaning-mop robot vacuums that turned a Dongguan startup into a global brand, with overseas orders in the hundreds of millions in 2026. A flagship of the XbotPark alumni wave.
+[p] DJI - the reference product of the Chinese hardware ecosystem
+[h3] DJI Drones
+[p] The reference product of China's hardware ecosystem — consumer drones that defined and dominate a global category. Proof that Chinese robotics can create, not just catch up.
+[h3] Yingkan Zhiyi Ornithopter
+[p] A flapping-wing robot bird so lifelike that real birds fly alongside it. Quiet, safe and biomimetic, it learned to fly in a self-built fluid-simulation engine before touching the real sky.
+[p] Ecovacs Deebot - the home-robot pioneer
+[h3] Ecovacs Deebot
+[p] The brand that created the Chinese robot-vacuum category in 2006 — now shipping self-cleaning-mop flagships worldwide.
+[p] Roborock S8 - the hardware-specs challenger
+[h3] Roborock S8
+[p] The hardware-specs challenger — 8,000 Pa suction, dual rubber brushes and self-emptying docks that dominate the global premium segment.
+[h3] New here? Start with the big picture
+[p] Understand the forces that produced these machines — from 1980 to the humanoid era.
+================================================================================
+FILE: companies.html
+TITLE: Chinese Robot Companies and Startups: Full Directory
+DESC: A guide to China's robot companies: Unitree, Agibot, UBTECH, Fourier, DJI, SIASUN, Estun, Gausium and dozens of startups across humanoid, industrial, service, aerial and component sectors.
+[h1] Companies & Startups
+[p] More than 47 humanoid startups, a top-three industrial-robot market, and one of the world's most aggressive hardware ecosystems. Here is the landscape, sector by sector.
+[h2] Humanoid & Embodied AI
+[p] The most crowded and most funded corner of the industry. China shipped roughly 18,000 humanoids in 2025 — the majority of the global total. The bill is dominated by actuators, and actuators are dominated by motors: see how Maxon and Kollmorgen's humanoid motor capacity compares with Chinese frameless and coreless suppliers.
+[p] The cost-engineering machine. Started with quadruped robots, then became the world's largest humanoid shipper (5,500+ units in 2025; G1 passed 10,000 units). Known for aggressive pricing, full-stack self-developed actuation, and viral demo videos. Filed for a Star Market IPO that cleared in a record 73 days.
+[p] Founded by Huawei "genius" Peng Zhihui and former Huawei VP Deng Taihua. Reached a 15-billion-yuan valuation in three years with 10 financing rounds and 50+ investors. Overtook Unitree in H1 2026 humanoid shipments (~8,400 units, ~44% share) and has launched a Hong Kong IPO.
+[p] The world's first listed humanoid-robot company (HKEX 09880, Dec 2023). Famous for the Walker series and the very first humanoid robot to "ring the bell" at a stock exchange. 2026 is its "large-scale commercialisation" year: Walker S target raised to 5,000 units, with capacity planned at 10,000.
+[p] A rehabilitation-robotics veteran that pivoted into full-size humanoids. Its GR-1 (2023) was among the first mass-produced full-size humanoids; GR-2 and GR-3 followed. Backed by SoftBank Vision Fund 2 and Saudi Aramco's Prosperity7; roughly US$190M raised in total.
+[p] Founded by Zhao Tongyang (ex-XPeng robotics lead), EngineAI shot to a 10-billion-yuan valuation with its T800 full-size humanoid — the one that kicked its founder across a showroom. Product ladder: T800 (general), SA02 (commercial), PM01 (research). Heading for a Hong Kong IPO.
+[p] Founder Guo Yandong's bet on end-to-end VLA (vision-language-action) models. Its "AlphaBot" (爱宝) robots already work in automotive, semiconductor and biopharma plants. Recently valued above 20 billion yuan — reportedly the first embodied-AI unicorn in the Greater Bay Area.
+[p] Tsinghua PhD student Liu Songming's "physical world model" startup. In four months it demoed a two-handed robot peeling bananas, twisting caps and flipping pans — dexterous manipulation widely seen as robotics' "last mile." Nearly 500 million yuan raised in six months from Sequoia China, Meituan, Shunwei and ZhenFund.
+[p] Founded by Tsinghua's former "Huoshen" robot-football team captain, Cheng Hao. Positioned around developer ecosystems and education, Booster's T-series humanoids were the standard robot "player" at the 2026 World Humanoid Robot Games and RoboCup. Closed nearly 1 billion yuan in 2026 funding.
+[p] Not a robot maker — a "data layer" company. Using neuro-muscular (sEMG) signals, OriginFlow captures how human hands perform fine tasks and turns it into robot-training data, with industrial and home-service data deals. Raised 500M+ yuan in five months from Monolith, 58, and others.
+[h2] Industrial Robots
+[p] In 2025, domestic brands overtook foreign brands in China's industrial-robot market for the first time. These are the leaders.
+[p] China's first robotics company, named after the "Father of Chinese Robotics," Jiang Xinsong. The elder statesman of the industry, spanning industrial robots, mobile robots and — more recently — humanoid research platforms. Listed on the Shenzhen and Hong Kong exchanges.
+[p] The new No.1. In 2025 Estun shipped roughly 33,400 industrial robots (~10.6% share) — the first time a Chinese brand topped the domestic market, overtaking the foreign "big four." Known for vertical integration: 80%+ self-developed content including servo drives and controllers. Listed A-share + H-share (2026).
+[p] The SCARA leader and China's largest motion-control and drive company, born out of Huawei's electrics team. Inovance took a different path from Estun — leveraging its massive servo and PLC base to move up into complete robot arms. Roughly 9–12% share of the domestic industrial-robot market.
+[h2] Service & Cleaning Robots
+[p] China is the world's largest market for robot vacuums — and its commercial cleaning robots now mop floors on five continents.
+[p] The "boring" winner: 13 years of commercial cleaning robots instead of chasing humanoid hype. Valued at 14 billion yuan, robots deployed across dozens of countries, and a Hong Kong IPO in progress. Launched a new AI cleaning line with SoftBank's US arm in 2026.
+[p] Dongguan's robot-vacuum darling, founded by Zhang Junbin (a Li Zexiang/XbotPark protégé). Famous for self-cleaning mops. Exploding overseas: hundreds of millions of yuan in 2026 overseas orders and a strategic partnership with European group Sebo. Valued above 10 billion yuan.
+[p] Founded by Xiaomi-backed engineers (led by Chang Jing), Roborock built robot vacuums into a global consumer brand. Listed on the STAR Market in 2020; consistently among the world's top robot-vacuum makers by revenue.
+[p] The pioneer of Chinese home robotics — started as a vacuum-cleaner OEM in 1998 and pivoted to autonomous floor cleaners under the Deebot brand. Listed in 2018. The company that effectively created China's robot-vacuum category.
+[h2] Aerial & Special Robots
+[p] Beyond ground robots: the world's drone king, and a new generation of biomimetic flyers.
+[p] The global drone champion, founded by Wang Tao in a 20-square-metre garage. DJI dominates consumer drones worldwide and defines the reference point for China's hardware ecosystem: a category it created, and a brand the world recognises.
+[p] The world's first company focused on embodied-intelligence ornithopter (flapping-wing) robots. Founded by Shanghai Jiao Tong post-00s PhDs led by Chen Hao, with a self-built fluid-simulation engine ("Vortrix") for learning to fly. Three funding rounds in three months.
+[h2] Components, Data & the Ecosystem
+[p] The "picks and shovels" of the robot boom — and the incubator that produces it.
+[p] AI + 3D-vision "eyes" and "brains" for industrial robots. Founder Shao Tianlan brought German engineering discipline home and paired it with Chinese AI and manufacturing cost advantages. Roughly 22% of the global AI+3D-vision guided component market; ~50% of revenue from overseas.
+[p] The rubber-gasket maker turned robot-joint empire. After a decade of European acquisitions (including a French company bought for €1), Zhongding is now a top supplier of harmonic reducers, force sensors and micro-motors for humanoids — with ~300,000 units of reducer orders from EngineAI, Fourier and others.
+[p] The "Apple supply-chain queen" turned robot-hardware maker. After listing in Hong Kong in June 2026 and raising HK$8.3 billion, Lingyi is pouring capital into AI servers, EVs and humanoid-robot joints and skeletons — aiming to be a top-3 global hardware maker in robotics.
+[p] Songshan Lake's force-controlled humanoid two-arm specialist — one of the first brands to ship force-controlled dual-arm humanoids in volume, delivering 2,000+ units in four months. Backed in 2026 by Hillhouse, Meituan and Tencent, reaching unicorn status.
+[p] Dongguan's robot-chain "leading enterprise," built on injection-molding automation. Shipped ~12,000 robots in 2025 and launched "Xiaotuo," the first injection-molding-scenario humanoid. Filed for a Hong Kong listing in January 2026.
+[p] Direct-drive module specialist with 60%+ domestic share in its niche, plus a line of wheel-legged robots (D1, TITA, "Xingtian") exported to 50+ countries. Partnered with JD for last-mile delivery trials. Headed for a Hong Kong listing.
+[p] Li Zexiang's hardware startup incubator in Songshan Lake — the "Hogwarts of robotics." More than 80 companies hatched, several unicorns, and DJI as its founding legend. The model now runs in Ningbo, Changzhou, Chongqing, Shenzhen and Hong Kong.
+[h3] See the machines they make
+[p] From humanoids that sprint to hands that peel bananas — explore the hardware defining the frontier.
+================================================================================
+FILE: people.html
+TITLE: Founders and Key Figures in China's Robotics Industry
+DESC: Profiles of the people shaping China's robotics industry: Jiang Xinsong, Li Zexiang, Wang Tao, Wang Xingxing, Peng Zhihui, Zhou Jian, and a new wave of PhD founders.
+[h1] Founders & Key Figures
+[p] China's robotics industry has been built by two generations: the pioneering scientists and professors who created the ecosystem, and a startlingly young wave of founders — many still in their 20s — now raising hundreds of millions.
+[h2] The Pioneers & Ecosystem Builders
+[p] The scientists and professors who planted the seeds — and the teacher who learned to manufacture founders.
+[p] The founding figure of the entire industry. In 1972, at a time when almost no one in China took robotics seriously, Jiang proposed building robots. His team completed China's first industrial robot in 1980, then China's first 6,000-metre untethered underwater vehicle. He served as chief scientist of the automation domain of the national 863 Program. He died of overwork in 1997 — three years before the company named after him was founded.
+[p] Jiang Xinsong's senior protégé, a PhD who returned from Germany to lead the commercialisation of Chinese robotics. In April 2000, Qu led more than 30 researchers out of the Shenyang Institute of Automation to found SIASUN — turning decades of lab research into China's first robotics company.
+[p] A Hong Kong University of Science and Technology professor who learned to manufacture founders. His students founded more than 50 companies. In 2014 he launched XbotPark in Dongguan's Songshan Lake — an incubator that has produced 80+ hardware companies and several unicorns, with DJI as the crown jewel. His formula — supply-chain immersion plus disciplined hardware training — is now replicated across China.
+[p] The reluctant genius of Chinese hardware. His university graduation project crashed in a live demo — earning him a C grade and costing him his study-abroad plans. Professor Li Zexiang took him on as a master's student anyway. In 2006, Wang founded DJI in a 20-square-metre Shenzhen garage. Today DJI dominates the global consumer drone market — proof that China's robotics ecosystem can mint a global category king.
+[h2] The Humanoid Generation
+[p] The founders betting that a two-legged, two-armed machine can become the next trillion-yuan platform.
+[p] The post-90s founder who turned cost-engineered quadrupeds into the world's best-selling humanoids. Unitree shipped more than 5,500 humanoid robots in 2025 — the global leader — and its G1 became the first mass-produced humanoid to cross 10,000 units. Its H1 sprinted at 10 m/s in 2026. Wang filed Unitree for a Star Market IPO that cleared in a record 73 days.
+[p] The Huawei "genius" who turned a 2-million-yuan salary offer into one of China's hottest robotics startups. Agibot, founded in 2023 with former Huawei VP Deng Taihua, reached a 15-billion-yuan valuation in three years, overtook Unitree in H1 2026 shipments (~8,400 units) and is heading for a Hong Kong IPO. Peng's famous "358 plan": 10 billion yuan revenue by 2027, 100 billion by 2030.
+[p] The SUSTech professor who gave up a tenured position at Ohio State to found LimX Dynamics in 2022. A Purdue PhD and motion-control researcher, he aims to make LimX the "NVIDIA of embodied intelligence" — quadruped and wheeled-legged robots with a deep motion-control core, not an AI-platform shell.
+[p] The Stanford PhD (advisor: Leonidas Guibas) and Peking University assistant professor who founded Galbot in 2023. Within three years Galbot raised 7B+ RMB across six rounds, making it one of China's best-funded embodied AI startups. In 2026 he won the Beijing Youth May Fourth Medal, the only embodied AI figure honored that year.
+[p] The 1998-born Tsinghua PhD dropout whose N2 humanoid finished 2nd/3rd at the 2025 Beijing Humanoid Half-Marathon. He then launched "Bumi" — a consumer humanoid priced at 9,998 RMB, one of the cheapest full humanoids on the market. Noetix appeared on the 2026 CCTV Spring Festival Gala.
+[p] The former Waymo senior engineer and Momenta executive director who founded Galaxea AI (星海图) in 2023. A Tsinghua electronic-engineering alumnus and USC computer-vision PhD, he reached unicorn status in 18 months with four funding rounds. Galaxea positions itself as an embodied foundation model for multiple robot form factors.
+[p] The most persistent salesman in humanoids. Zhou sold his house three times and his cars three times to keep UBTECH alive before it became the world's first listed humanoid-robot company (HKEX, December 2023). Its Walker S series now targets 5,000 shipments in 2026 — a bet that factory floors, not living rooms, will pay first.
+[p] Started in rehabilitation robotics before pivoting to humanoids — a detour that gave Fourier unusually disciplined actuator engineering. Its GR-1 (2023) was one of the first mass-produced full-size humanoids, followed by GR-2 and GR-3. Backed by SoftBank Vision Fund 2 and Saudi Aramco's Prosperity7, Fourier has raised roughly US$190 million.
+[p] The man kicked by his own robot. Zhao bet a decade on robotics in 2016, sold his quadruped startup to XPeng in 2020, then restarted from scratch in 2023 with barely a year of living expenses. His new company, EngineAI, hit a 10-billion-yuan valuation and is heading for a Hong Kong IPO. His robot T800 made headlines by kicking him across a showroom.
+[p] A rare founder with elite research-lab credentials plus hands-on experience in EVs and smart devices. His company pursues end-to-end VLA (vision-language-action) models, and its "Aibo" robot is already working in automotive, semiconductor and biopharma plants. His Dalianite rules: factories first, living rooms later — and never sell robots to homes for profit in the near term.
+[h2] The New Wave: PhD Founders
+[p] The average AI-founder age has dropped to 29. China's newest robotics stars are still in school.
+[p] Chemistry-olympiad gold medallist → Tsinghua computer science #1 → top undergrad award (Special Scholarship) → first author on the RDT series → PhD student under professor Zhu Jun. In December 2025 he registered LiberAI to build "physical world models." Four months later its dexterous two-handed robot was peeling bananas. In under six months: nearly 500 million yuan raised from Sequoia China, Meituan, Shunwei (Lei Jun) and ZhenFund.
+[p] From a remote Shanxi village to No.1 at Harbin Institute of Technology, then a Tsinghua PhD. OriginFlow doesn't build robots — it builds the training data that teaches them, using neuro-muscular (sEMG) signals to capture how human hands actually work. The "data as infrastructure" bet attracted more than 500 million yuan in five months from top VCs including Monolith and 58.
+[p] A Shanghai Jiao Tong PhD candidate with four top-journal papers and a team of fellow post-00s. Instead of quadruped or humanoid robots, his company builds ornithopter robots — flapping-wing machines so lifelike that real birds follow them in flight. A self-built fluid-simulation engine lets his robot birds "learn" to fly through reinforcement learning before touching hardware.
+[h2] The Specialists & Industrial Leaders
+[p] Founders who found their lane — and the industrialists converting factories into robot-component empires.
+[p] A Tsinghua graduate who earned top honours in robotics at TU Munich and spent 3.5 years at a German robotics company learning the discipline of industrial reliability. In 2016 he founded Mech-Mind to build AI + 3D-vision "eyes" and "brains" for industrial robots. His "German engineering + Chinese AI" formula has grown the company to ~22% of the global AI+3D-vision guided component market.
+[p] A Cambridge graduate who started building robots in 2013 — before "humanoid" was a buzzword. He ignored the hype and kept making commercial cleaning robots. The "boring" bet paid off: a 14-billion-yuan valuation, robots in dozens of countries, and a Hong Kong IPO in progress. When the whole industry chased humanoids in 2026, he kept mopping floors.
+[p] The second-generation industrialist who bought a French company for €1 and turned it profitable in a year. Over a decade he swallowed 10+ European tech firms and turned a rubber-gasket maker into a chassis-systems giant. Since 2024 he has bet the company on humanoid-robot joints — harmonic reducers, force sensors, micro-motors — with 300,000 units of orders already secured.
+[p] The "Apple supply-chain queen" who started at 41 in a rented workshop with 80 employees. Her precision-manufacturing empire now supplies hundreds of components per smartphone. In June 2026 she listed Lingyi on the Hong Kong Stock Exchange, raising HK$8.3 billion — and pointed the money at AI servers, EVs and, most ambitiously, humanoid-robot joints and skeletons.
+[h3] Put names to the machines
+[p] Now see the products these people built — from 10 m/s humanoids to banana-peeling hands.
+================================================================================
+FILE: history.html
+TITLE: History of China's Robotics Industry, 1980 to Now
+DESC: A timeline of China's robotics industry: the first robot in 1980, the 863 Program, SIASUN's founding in 2000, the robot-replacement boom, and today's humanoid mass-production era.
+[h1] Four Decades, One Ascent
+[p] China went from zero domestic robots in 1980 to the world's largest robotics market — and now the world's largest humanoid-robot manufacturer. Here is how it happened, in six acts.
+[h3] A lone scientist plants the flag
+[p] In 1972, Jiang Xinsong of the Shenyang Institute of Automation made what was then a fringe proposal: that China should build robots. Eight years later, in 1980, his team completed China's first industrial robot — a teach-and-playback manipulator. At a time when few in the country took robotics seriously, Jiang's stubbornness earned him the title that sticks today: "Father of Chinese Robotics."
+[h3] National will meets the lab
+[p] In 1986, China launched the 863 Program, a national high-tech research plan that made robotics a strategic priority. Jiang Xinsong served as chief scientist of the automation domain. Under its umbrella, Chinese teams completed the PJ-1 painting robot (1990), developed seven series of industrial robots with proprietary IP, ran more than 100 application projects and built nine industrialisation bases. By the 1990s, research capability was genuinely world-class — the missing piece was a market.
+[h3] China's first robotics company is born
+[p] In April 2000, a team led by Qu Daokui — a protégé of Jiang Xinsong — spun out of the Shenyang Institute of Automation to found SIASUN, named in honour of the late Jiang. It was China's first dedicated robot company. Over the next decade, SIASUN and peers such as Estun (founded 1993) turned research into products, while the country's booming automotive and electronics factories created an endless stream of demand. In 2013, China overtook Japan to become the world's largest industrial-robot market — a position it has never relinquished.
+[h3] "Machine replacing man" reshapes a nation
+[p] In 2014, Dongguan — the heart of the "world's factory" — became the first city to launch a "robot replacement" (机器换人) initiative. That same year, HKUST professor Li Zexiang founded XbotPark in Songshan Lake, an incubator that would spawn more than 80 hardware companies and several unicorns, with DJI as its crown jewel. Meanwhile consumer robotics took off: Ecovacs and Roborock turned Chinese homes into robot vacuums' largest market. The era's defining shift: China stopped just buying robots and started building its own ecosystem.
+[h3] Tesla's Optimus lights the fuse
+[p] Tesla's Optimus reveal in 2022 poured petrol on the global humanoid race — and China reacted fastest. 2023 was the inflection year: Agibot was founded by Huawei "genius" Peng Zhihui in Shanghai; Fourier shipped its GR-1 humanoid; UBTECH became the world's first listed humanoid-robot company on the Hong Kong Stock Exchange in December. More than 47 Chinese humanoid startups were now chasing the same prize.
+[h3] From demo to factory floor
+[p] 2025 was the crossing point: domestic brands overtook foreign brands in China's industrial-robot market for the first time, and China shipped roughly 18,000 humanoid robots — the majority of the global total. Unitree filed for a Star Market IPO in a record 73 days; Agibot followed toward Hong Kong. 2026 is widely called the "year of mass production," but also the year of consolidation — the capital that once backed 50 players is concentrating on five to eight. The industry has entered its most consequential act yet.
+[h2] Key turning points at a glance
+[th] Year
+[th] Milestone
+[th] Why it matters
+[td] 1980
+[td] China's first industrial robot built （示教再现机械手）
+[td] Proof that Chinese labs could build robots from scratch.
+[td] 1986
+[td] 863 Program launched （863计划）
+[td] Robotics became a national strategic priority.
+[td] 1990
+[td] PJ-1 painting robot completed （PJ-1喷涂机器人）
+[td] First robot aimed at real industrial application.
+[td] 2000
+[td] SIASUN founded （新松机器人）
+[td] China's first dedicated robot company; the industry goes commercial.
+[td] 2013
+[td] China becomes #1 industrial-robot market
+[td] Largest demand base in the world, with the supply to match.
+[td] 2014
+[td] Dongguan "robot replacement"; XbotPark founded （机器换人 / 松山湖XbotPark）
+[td] Policy push + ecosystem incubator produce DJI and a hardware startup wave.
+[td] 2022
+[td] Tesla Optimus revealed
+[td] Ignites the global humanoid race; China responds fastest.
+[td] 2023
+[td] UBTECH lists (HKEX); Fourier GR-1 ships; Agibot founded （优必选上市）
+[td] Humanoids become investable, shippable, and crowded.
+[td] 2025
+[td] Domestic brands top China's industrial-robot market; ~18,000 humanoids shipped （国产份额首超外资）
+[td] China's robotics industry reaches escape velocity.
+[td] 2026
+[td] Mass-production year; Unitree & Agibot head to public markets （量产元年）
+[td] The shakeout begins — capital concentrates on a few winners.
+[p] Shipment figures are industry estimates reported by Chinese media and consultancies; definitions of "humanoid robot" vary by source.
+[h3] Meet the people behind the timeline
+[p] The history is written by stubborn scientists and 20-something founders. Get to know them.
+================================================================================
+FILE: contact.html
+TITLE: Contact China Robotics Insider
+DESC: Contact China Robotics Insider for corrections, story tips, press and partnerships.
+[h1] Contact China Robotics Insider
+[p] Questions, corrections, story tips or business inquiries — we read everything.
+[h2] Get in touch
+[p] Email us at info@robotichina.com for:
+[li] Corrections — we fact-check every article and fix errors promptly.
+[li] Story tips — know a company, founder or product we should cover?
+[li] Press & partnerships — interviews, data licensing, advertising inquiries.
+[li] Company database — update or claim your company profile in our directory.
+[h2] Response time
+[p] We typically reply within 2–3 business days. For urgent matters, put "URGENT" in the subject line.
+[h2] Editorial independence
+[p] China Robotics Insider is an independent publication. Coverage is never influenced by paid placements, and any sponsored content would be clearly labeled as such.
+================================================================================
+FILE: privacy.html
+TITLE: Privacy Policy — China Robotics Insider
+DESC: Privacy Policy for robotichina.com (China Robotics Insider): what data we collect, how cookies and third-party advertising (Google AdSense) work, and your choices.
+[h1] Privacy Policy
+[p] Last updated: August 26, 2026 · Effective for the site at robotichina.com ("China Robotics Insider").
+[h2] 1. Who we are
+[p] China Robotics Insider ("we", "us") operates the website at www.robotichina.com. We are an independent editorial publication covering China's robotics industry. This policy explains what information we handle when you visit our site.
+[h2] 2. Information we collect
+[p] We are a content website and do not require you to create an account to read our content. We collect very little data directly:
+[li] Information you send us voluntarily — if you email us (for example, to report a correction or send a tip), we keep that correspondence only to respond to you. We do not sell or share it.
+[li] Standard technical data — like most websites, our hosting and analytics services may log basic technical information (such as IP address, browser type, pages visited) to operate the site securely and understand aggregate traffic.
+[h2] 3. Cookies
+[p] Cookies are small text files stored on your device. Our site may use cookies for the following purposes:
+[li] Essential functionality — cookies needed to make the site work correctly.
+[li] Advertising cookies — if and when we enable advertising (see Section 4 below), third-party advertising partners may use cookies to serve and measure ads.
+[p] You can control or delete cookies through your browser settings. Disabling cookies may affect your experience but should not prevent you from reading our content.
+[h2] 4. Third-party advertising (Google AdSense)
+[p] We may display advertisements served by third parties, including Google AdSense. As part of its service, Google and its partners may use cookies (such as the DoubleClick cookie) to serve ads based on your prior visits to this and other websites.
+[li] Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the Internet.
+[li] You may opt out of personalised advertising by visiting Google Ads Settings.
+[li] You can learn more about how Google uses data at Google's "How Google uses data when you use our partners' sites or apps".
+[li] For visitors in the EEA/UK, we will only set advertising cookies with your consent where required by applicable law.
+[h2] 5. Analytics
+[p] We may use privacy-respecting analytics tools to understand which pages are useful. Any analytics we use process aggregate, anonymised data; we do not build individual visitor profiles for advertising beyond what advertising partners do under their own policies.
+[h2] 6. Third-party links
+[p] Our articles may link to external websites (company sites, news sources, regulators). We are not responsible for the privacy practices of those third-party sites. Please review their policies before providing them any information.
+[h2] 7. Data sharing
+[p] We do not sell or rent your personal information. We share data only with the service providers we rely on to run the site (hosting, analytics, advertising), each of which processes data under its own privacy policy.
+[h2] 8. Data security
+[p] We take reasonable measures to protect the limited data we hold. Because we collect very little personal data, the risk profile is low; nevertheless, we follow standard security practices for the services we use.
+[h2] 9. Children's privacy
+[p] Our site is not directed at children under 13, and we do not knowingly collect personal information from children.
+[h2] 10. Your rights
+[p] Depending on where you live (for example, GDPR in the EEA/UK, or CCPA/CPRA in California), you may have rights to access, correct, delete or restrict processing of your personal data. To exercise any of these rights, contact us using the details below.
+[h2] 11. Changes to this policy
+[p] We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. Continued use of the site after changes constitutes acceptance of the revised policy.
+[h2] 12. Contact us
+[p] Questions about this policy or your data can be sent to hello@robotichina.com.
+[h3] Back to the industry
+[p] Legal pages done — now go explore the robots.
+================================================================================
+FILE: terms.html
+TITLE: Terms of Service — China Robotics Insider
+DESC: Terms of Service for China Robotics Insider — cookies, advertising, content and liability rules.
+[h1] Terms of Service
+[p] The rules that govern your use of robotichina.com.
+[h2] 1. Acceptance of terms
+[p] By accessing or using China Robotics Insider ("the Site"), you agree to these Terms of Service. If you do not agree, please do not use the Site.
+[h2] 2. Content & accuracy
+[p] The Site provides editorial information about China's robotics industry for general informational purposes. While we strive for accuracy, we do not warrant that all content is complete, current or error-free. Information should not be relied upon as professional, investment or legal advice.
+[h2] 3. Intellectual property
+[p] Original articles, graphics and site design are the property of China Robotics Insider. You may share brief excerpts with attribution and a link to the original page. Systematic reproduction, scraping or commercial reuse without written permission is prohibited. Product images and trademarks remain the property of their respective owners.
+[h2] 4. Cookies & advertising
+[p] The Site uses cookies and similar technologies to understand traffic and improve the experience. The Site may display advertising served by third-party networks, including Google AdSense, which may use cookies to serve ads based on your prior visits. You can opt out of personalized advertising via Google's Ads Settings: adssettings.google.com. See our Privacy Policy for details.
+[h2] 5. Third-party links
+[p] The Site links to external websites for reference. We are not responsible for the content, policies or practices of third-party sites.
+[h2] 6. Limitation of liability
+[p] To the maximum extent permitted by law, China Robotics Insider shall not be liable for any direct, indirect, incidental or consequential damages arising from use of the Site or reliance on its content.
+[h2] 7. Changes
+[p] We may update these Terms from time to time. Continued use of the Site after changes constitutes acceptance of the revised Terms.
+[h2] 8. Contact
+[p] Questions about these Terms: contact us or email info@robotichina.com.
+================================================================================
+FILE: search.html
+TITLE: Search — China Robotics Insider
+DESC: Search China Robotics Insider for companies, founders, products, history and news.
+[h1] Search the site
+[p] Find companies, founders, products and articles across China Robotics Insider.
