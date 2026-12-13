@@ -1,0 +1,284 @@
+================================================================================
+FILE: tencent-robotics.html
+TITLE: Tencent Robotics: Building Brains, Not Bodies
+DESC: Tencent Robotics X Lab refuses to mass-produce robot bodies. Instead it builds the 'brain' — Xiao Liu, the Tairos platform and embodied-AI models.
+[h1] Tencent Robotics: Why China's Biggest Tech Giant Builds Brains, Not Bots
+[p] While others race to ship humanoids, Tencent refuses to mass-produce robot bodies. Its Robotics X Lab builds the "brain" instead — from the Xiao Liu eldercare robot to the Tairos platform.
+[p] Search "Tencent Robotics" and you will find a company that is deliberately doing the opposite of its rivals. Unitree ships thousands of units; AgiBot and UBTECH chase factory deployments. Tencent's Robotics X Lab, led by chief scientist Zhang Zhengyou, refuses to mass-produce robot bodies — it builds demonstration robots only to pressure-test algorithms, then sells the "brain" to everyone else.
+[h2] Xiao Wu → Xiao Liu: an eldercare bet
+[p] Tencent's flagship is a wheeled humanoid for home and eldercare. In September 2024 it unveiled the 5th-generation Xiao Wu (小五) — a wheel-leg hybrid that was tested in nursing homes helping with chores, fetching packages and assisting elderly users to stand. At WAIC in July 2026, Tencent showed Xiao Liu (小六), the direct successor: 165 cm, 70 kg, 38 degrees of freedom, with key-rope (cable-tendon) drive and three-finger hands. Its headline skill is Chinese-medicine massage — the robot records professional techniques through self-developed tactile and force sensing, then uses reinforcement learning to adapt pressure to each person's muscles. It has mastered four two-arm massage routines.
+[h2] The platform play: Tairos & OpenClaw
+[p] Tencent's real product is software. With the Futian Laboratory it built Tairos, billed as China's first "plug-and-play" embodied-intelligence platform offering large models, development tools and data services. By WAIC 2026, Tairos had been deployed across robots from Unitree, PaXini, Leju, Dobot and Engine AI. Tencent also open-sourced OpenClaw, an embodied-AI agent ecosystem — the LeXiang M1 humanoid became the first mass-producible robot to connect to it. Its Xiao Wu even completed China's first cross-floor delivery in an open commercial complex at Shanghai's West Bund International Legal Service Center.
+[h2] Two foundation models
+[p] Under the hood sit two embodied base models Tencent launched at WAIC 2026: Hy-Embodied-VLM-1.0 (a vision-language model that lets robots "see" the world) and Hy-Embodied-RxBrain-1.0 (a world-cognition model that lets them reason and imagine). In August 2026 Tencent open-sourced three of these embodied models — a bid to set the standard in the same way it did for WeChat.
+[h2] Why not build robots?
+[p] Zhang Zhengyou is frank about the limits. He argues eldercare is the hardest scene in embodied AI — the combination of touch, force and vision is not yet solved, and he calls the "iPhone moment" for humanoids premature. The lab's demonstration robots exist to squeeze the hardest problems out of the most difficult real-world scenarios. Tencent has no plans for a "Xiao Qi" — its bet is that the winners of the robot era will be whoever owns the brain, not the body.
+[h2] What it means
+[li] Software is the moat — if Tairos and the open models win, Tencent becomes the Android of Chinese robotics.
+[li] Eldercare is the frontier — China's aging population makes this the most strategically important — and hardest — market.
+[li] Different lane — while Unitree races on hardware volume, Tencent races on adoption of its platform.
+[h2] Related reading
+[h3] Tencent Robotics X — Profile
+[p] The lab, the robots and the platform behind Tencent's bet.
+[h3] The Great Humanoid Robot Race
+[p] Unitree, AgiBot, UBTECH and the rest — where Tencent fits.
+[h3] China's Humanoid Robot Policy & Funding
+[p] The policy and capital engine behind China's robot boom.
+[h3] AgiBot A2 vs Unitree G1
+[p] How China's flagship humanoids compare on specs.
+[h2] More analysis
+[h3] Follow the ecosystem
+[p] Company profiles, product pages and analysis for China's robotics ecosystem.
+================================================================================
+FILE: ubtech-uworld-u1-vs-optimus.html
+TITLE: UBTECH UWORLD U1 vs Optimus: 13,361 Orders Ship
+DESC: UBTECH starts delivering its UWORLD U1 companion humanoid on Sep 16 after 13,361 pre-orders — 88 DoF, prices from RMB 119,800 to 990,000.
+[h1] UBTECH UWORLD U1 vs Tesla Optimus: 13,361 Orders Start Shipping Today
+[p] While Tesla Optimus is still rehearsing inside factories, a Shenzhen company just shipped the first consumer-grade companion humanoid to actual paying homes. On September 16, UBTECH (9880.HK) began delivering its UWORLD U1 series — 88 degrees of freedom, silicone skin, an emotional AI model, and an order book of 13,361 units priced from RMB 119,800 to 990,000. It is the first mass-market humanoid on the planet, and its launch defines the fork in the road between the American and Chinese robot industries.
+[p] Read the launch coverage from either side of the Pacific and you see two different industries. Tesla frames Optimus as the biggest business in the world — a $20,000-30,000 general-purpose worker robot for factories, logistics and eventually everything. UBTECH, at its June 30, 2026 global launch, framed the U1 differently: "The iPhone moment for humanoid robots begins with emotional companionship," said founder Zhou Jian. One company is selling a workforce. The other is selling a companion that remembers you.
+[p] Today the companion shipped first.
+[h2] What just happened
+[p] UBTECH's sub-brand UWORLD opened delivery of the U1 series on September 16, prioritizing the domestic Chinese market. The order book stood at 13,361+ units — roughly four times the total full-size humanoids UBTECH sold in all of 2025 (1,079 units, itself up 35,866% year over year). The company targets more than 10,000 deliveries in 2026, with international certification and overseas sales planned for 2027.
+[p] The U1 is not a work robot. The Lite version (RMB 119,800, ~$16.5K) is a torso-only companion. The Pro (RMB 169,800, ~$24K) is the full-body flagship. The Ultra, in male and female forms at RMB 990,000 and RMB 880,000 respectively, is a near-art-grade luxury piece with skin that replicates pores, blood vessels and fingerprints.
+[h2] The U1, by the numbers
+[th] Dimension
+[th] UBTECH UWORLD U1 (China)
+[th] Tesla Optimus (US)
+[th] Positioning
+[td] Consumer companion — "emotional companionship"
+[td] General-purpose industrial worker
+[th] Price
+[td] RMB 119,800-990,000 (Pro ≈ $24K); retail listings ~$27.5K-35K for Lite/Pro
+[td] Target $20K-30K; not offered for sale
+[th] Degrees of freedom
+[td] 88 DoF, 24 in the hands
+[td] Not disclosed (28-40 by analyst estimate)
+[th] Body
+[td] Male 183cm/42kg · female 168cm/35.2kg; silicone skin, 33-axis facial tendon network, 19 active face DoF, 300+ micro-expressions
+[td] ~173cm/57kg (Gen 2); industrial exoskeleton aesthetic
+[th] AI
+[td] Resonance-LM emotional model, 20+ emotion recognition, on-device encrypted memory, 200 TOPS
+[td] Neural nets trained on factory manipulation data
+[th] Status
+[td] Shipping Sep 16, 2026 — 13,361 pre-orders
+[td] Internal small-batch deployment; no consumer sales date
+[th] Battery
+[td] 2-4 hours per charge, hot-swap capability
+[td] ~2-3 hours (reported)
+[p] The contrast is not just product strategy — it is the entire business model. Optimus is an opex play sold to factories that already buy Tesla energy and software. The U1 is a consumer electronics play with luxury-tier margins at the top and a Shenzhen supply chain built for volume at the bottom.
+[h2] Why UBTECH bet on the heart, not the factory
+[p] UBTECH has spent 14 years building Walker industrial humanoids and education robots. The U1 pivot to companionship looks sentimental, but it is arithmetic. China's humanoid market in 2026 is still tiny: global shipments are forecast at roughly 50,000-60,000 units, and industrial buyers purchase in tens, not thousands. A companion robot with a 13,361-unit order book in six weeks is a demand curve no factory customer can match — and it lets UBTECH exercise its real asset: mass production, the thing American humanoid startups do not yet have.
+[p] The risks are equally real. Analysts pointed out immediately that the U1's "emotional value" is unproven as a recurring business, and that the 13,361 orders were taken on deposits, not full payment. The delivery test — 12x last year's volume through a brand-new Shenzhen factory — is the actual exam, and it runs through Q4 2026.
+[h2] What it means for buyers and investors
+[p] For a purchaser, the U1 is the first humanoid you can genuinely buy today — but treat the "Ultra" tier as a luxury statement, the Pro as the real product, and expect software (Resonance-LM) to improve faster than hardware. For an investor, the U1 answers a question Optimus has not: there is measurable consumer demand for humanoids in China at real prices. Whether UBTECH converts 13,361 deposits into 10,000 delivered, working robots by December 31 will be the single most important data point in the global humanoid industry this year.
+[p] One more thing worth watching: UBTECH plans 2027 international certification. If the U1 passes CE/FCC and lands in Europe and North America — where the only comparable product is a $179,950 luxury import — the U1 Pro at $24,000 does to the consumer humanoid market what Unitree's G1 did to research robotics: it resets the price floor.
+[h2] Related reading
+[h3] UBTECH (优必选) — Company Profile
+[p] The full financials, product lines and 9880.HK listing history of China's first listed humanoid maker.
+[h3] Unitree H2 vs Atlas: $29.9K vs $420K
+[p] How China prices a heavy-duty humanoid against Boston Dynamics' flagship.
+[h3] China's Humanoid Elderly-Care Robots
+[p] The care market that is quietly becoming humanoids' first real revenue.
+[h3] Dreame's Magic Atom: The Vacuum Giant's Humanoid Bet
+[p] Another Chinese consumer giant pushing humanoids toward the home.
+[h2] More analysis
+[h3] Track the companies behind the U1
+[p] Profiles for UBTECH, Unitree, AgiBot, Sanhua, Tuopu and 95+ more Chinese robot and component makers.
+================================================================================
+FILE: unitree-go2-vs-spot.html
+TITLE: Unitree Go2 vs Boston Dynamics Spot: $1.6K vs $74.5K
+DESC: Unitree Go2 starts at $1,600. Boston Dynamics Spot starts at $74,500. A 47x price gap between the world's best-selling robot dog and the industrial gold standard — specs, software and who should buy what.
+[h1] Unitree Go2 vs Spot: China's $1.6K Robot Dog vs America's $74.5K Standard
+[p] The Go2 is the world's best-selling robot dog at $1,600. Boston Dynamics' Spot is the industrial gold standard at $74,500. That is a 47x gap — here is what each price actually buys you.
+[p] No two robot dogs better capture the US-China robotics divide than the Unitree Go2 and Boston Dynamics' Spot. One is a $1,600 product that ships to hobbyists by the tens of thousands. The other is a $74,500 industrial instrument that has become the default choice for oil rigs, power plants and construction sites. Same form factor, 47x apart on price — and both are right.
+[h2] Head-to-head: the numbers that matter
+[th] Spec
+[td] Unitree Go2 (China)
+[td] Boston Dynamics Spot (US)
+[th] Starting price
+[td] US$1,600 (Air) · Pro $2,800 · EDU $3,790
+[td] US$74,500 (Explorer) · $120K+ fully loaded
+[th] Availability
+[td] In stock, order online anywhere
+[td] Enterprise sales, lead times 4-8 weeks
+[th] Dimensions
+[td] 70 × 31 × 40 cm
+[td] 110 × 50 × 84 cm
+[th] Weight
+[td] ~15 kg
+[td] ~32.5-33.8 kg
+[th] Degrees of freedom
+[td] 12
+[td] 12 (+6-DoF arm option)
+[th] Max speed
+[td] 2.5 m/s (Air) · up to ~5 m/s (X/EDU)
+[td] 1.6 m/s (5.8 km/h)
+[th] Payload
+[td] 7 kg (Air) · up to 12 kg (X/EDU)
+[td] 14 kg (20 kg max recommended)
+[th] Battery
+[td] 8,000 mAh · 1-2 h (15,000 mAh · 2-4 h EDU)
+[td] 564 Wh · ~90 min
+[th] Perception
+[td] Built-in 4D LiDAR L2 (360° × 96°)
+[td] 5 stereo camera pairs, 360° (LiDAR optional)
+[th] Ruggedness
+[td] IP54
+[td] IP54, -20°C to 55°C
+[th] Software
+[td] Unitree SDK + ROS2, open developer ecosystem
+[td] Python/gRPC SDK, GraphNav, Autowalk, Orbit fleet mgmt
+[th] Deployment proof
+[td] World's best-selling robot dog; Unitree holds ~60-70% of global quadrupeds
+[td] 1,500+ units in customer hands (company figure; third parties estimate 3,000+)
+[p] Read the table closely and you will find the whole story: China wins on price, speed and openness; America wins on payload, software maturity and the longest industrial track record in the category.
+[h2] 1. Price: a 47x gap, and it keeps widening
+[p] The Go2 Air starts at $1,600; the research-grade Go2 EDU — with full SDK, ROS2 and an optional Jetson Orin — is $3,790. Even the enterprise Go2 (3D LiDAR, cloud fleet tools) costs $8,900. For the price of a single Spot Explorer you can buy roughly 20 Go2 EDU units or 47 Go2 Air units.
+[p] Spot starts at about $74,500 for the Explorer bundle. Add the arm (~$65,000), thermal payloads, a charging dock (~$10,000) and enterprise software, and a working industrial configuration passes $120,000 — before annual software subscriptions that run $15,000-25,000. Unitree's total lineup, all models combined, costs less than one fully-loaded Spot.
+[h2] 2. Hardware: Go2 is faster, Spot is stronger
+[p] The Go2 is the athlete: up to ~3.7 m/s on X/EDU models (5 m/s peak), half Spot's weight at 15 kg, and it carries a 4D LiDAR L2 built into every model — Unitree's own 360°×96° hemispherical sensor with 0.05 m minimum detection. It climbs 30-40° slopes, steps over 15-16 cm obstacles, and runs 1-2 hours (2-4 hours on the EDU's 15,000 mAh battery).
+[p] Spot is the workhorse: 14 kg of payload versus the Go2's 7-12 kg, a 300 mm step height, ±30° slopes, and a 360° perception stack that has been refined through six years of industrial deployment. Its 564 Wh battery runs about 90 minutes — comparable to the Go2 — and it self-rights, auto-charges and replans around obstacles on autonomous missions.
+[h2] 3. Software: open ecosystem vs enterprise stack
+[p] This is where the 47x gap starts to feel fair. Spot ships with GraphNav (map-and-replay autonomous routes), Autowalk (record a route by driving it once) and Orbit (fleet management with analytics), plus a mature Python/gRPC SDK and ROS2 support. For a company running 20 Spots across a chemical plant, that software is the product.
+[p] The Go2's answer is an open SDK and ROS2 with the largest developer community in quadruped robotics — the same playbook Unitree used to win the consumer market. Researchers can hack, extend and experiment freely, and the ecosystem of third-party projects around the Go2 is bigger than Spot's. But out of the box, the Go2 does not ship autonomous inspection workflows; that engineering is yours to do.
+[h2] 4. Deployment proof: the gold standard vs the volume king
+[p] Spot has been commercially deployed since June 2020. Boston Dynamics reports over 1,500 units in customer hands (third-party analysts estimate 3,000+), across oil & gas, utilities, construction, mining and public safety — inspecting more than 130,000 industrial assets. It is the only robot dog with a six-year enterprise reliability record.
+[p] The Go2 is the volume king. Unitree's quadrupeds account for an estimated 60-70% of global robot-dog shipments, and the Go2 specifically has become the default choice for labs, universities, makers and light inspection — the same cost-discipline strategy Unitree is now applying to humanoids (see our G1 vs Figure 02 comparison).
+[h2] 5. Who should buy which?
+[li] Buy the Go2 if you are a researcher, educator, maker or startup: the $1,600-3,790 pricing, open SDK and ROS2 make it the best research quadruped ever shipped at this price. Buy several; run experiments nobody can run on a $75K platform.
+[li] Stay with Spot if you run mission-critical inspections in hazardous or hard-to-reach environments and need Autowalk/GraphNav, a validated payload ecosystem (thermal, gas, radiation) and enterprise support with SLAs. Reliability contracts are what you are paying for.
+[li] The honest middle: for light commercial inspection, the Go2 Enterprise ($8,900) covers an estimated 70% of typical use cases at a tenth of Spot's price — but for compliance-heavy deployments, Spot remains the safe choice.
+[p] The takeaway: the Go2 and Spot are not really competitors — they are two different products that happen to share four legs. China is proving that robot dogs can be consumer electronics; America is proving they can be enterprise instruments. The 47x price gap is the clearest single number in the whole US-China robotics story, and it is the same force now pulling humanoid prices down. For the components inside both machines, see who makes China's robot LiDAR, and for the company behind the Go2, read the Unitree company profile.
+[h2] Related reading
+[h3] Unitree G1 vs Figure 02
+[p] China's $13.5K humanoid vs America's $130K humanoid — the same story, standing up.
+[h3] Unitree Robotics — Company Profile
+[p] The Hangzhou company behind the Go2, B2, G1 and H2.
+[h3] China's LiDAR Supply Chain
+[p] Hesai, Livox and the sensors that give Chinese robots their eyes.
+[h3] Unitree G1 Specs — Full Breakdown
+[p] Every spec of the world's most-shipped humanoid.
+[h2] More analysis
+[h3] Compare against rivals in the database
+[p] Spec sheets for Unitree, Deep Robotics and dozens more Chinese robot and component makers.
+================================================================================
+FILE: unitree-go2-vs-xiaomi-cyberdog.html
+TITLE: Unitree Go2 vs Xiaomi CyberDog: Quadruped Comparison
+DESC: Unitree Go2 vs Xiaomi CyberDog 2 — China's two most popular robot dogs go head to head. We compare specs, price, sensors, AI and which one to buy in 2026.
+[h1] Unitree Go2 vs Xiaomi CyberDog: China's Quadruped Robots Compared
+[p] One is the best-selling robot dog on Earth; the other is Xiaomi's ecosystem play. Here is the honest Go2 vs CyberDog 2 comparison for 2026.
+[p] Searching for "Unitree Go2 vs Xiaomi CyberDog" means you have moved past the novelty and are actually deciding which robot dog to buy. Good — these are the two machines most people worldwide are choosing between, and they come from opposite philosophies.
+[h2] The two contenders
+[p] Unitree's Go2 (from ~US$1,600) is the world's best-selling robot dog — a performance machine built for engineering, research and serious autonomy work. Xiaomi's CyberDog 2 (~US$1,785, ¥12,999) is an ecosystem product — a consumer-grade quadruped riding on Xiaomi's AIoT platform and an aggressively open-source SDK. Same species, different jobs.
+[h2] Head-to-head
+[th] Spec
+[td] Unitree Go2
+[td] Xiaomi CyberDog 2
+[th] Price
+[td] From ~US$1,600
+[td] ~US$1,785 (¥12,999)
+[th] Height / weight
+[td] ~40 cm / ~15 kg
+[td] 48.1 cm / ~8.9 kg
+[th] Degrees of freedom
+[td] 12
+[td] 12 (CyberGear joints)
+[th] AI compute
+[td] 8-core CPU + 4D LiDAR L1
+[td] 21 TOPS NX chip + 2 co-processors
+[th] Sensors
+[td] 4D LiDAR L1 (360°×90°, 0.05 m), wide-angle camera, IMU
+[td] 19 sensors: RealSense depth, fisheye, ToF, laser, ultrasonic, 4 mics, touch
+[th] Battery / runtime
+[td] 8,000 mAh 28.8 V (opt. 15,000), ~2-4 h
+[td] ~90 min
+[th] Top speed
+[td] ~3.5-3.7 m/s
+[td] ~1.6 m/s
+[th] Key trick
+[td] Front flips, handstand walking, Rage Mode
+[td] Backflips, 30,000+ simulated-dog training
+[th] Strategy
+[td] Performance + volume + autonomy
+[td] Ecosystem + open source + consumer reach
+[h2] Why the Go2 matters
+[p] The Go2 is the machine that turned quadruped robots from lab curiosities into a global consumer-industrial product. Its self-developed 4D LiDAR L1 sees 360°×90° down to 0.05 m, the 8,000 mAh 28.8 V pack runs 2-4 hours with hot-swap options, and the EDU model adds foot-end force sensing and a 12 kg payload. It flips, walks on its front legs, and hits ~3.5-3.7 m/s. At ~US$1,600, it undercuts every serious alternative and ships by the tens of thousands.
+[h2] Why the CyberDog 2 matters
+[p] The CyberDog 2 is Xiaomi's bet that quadrupeds win through software and ecosystem, not raw specs. It packs a 21 TOPS NX chip with two co-processors, 19 sensors including RealSense depth and touch, and a deliberately open-source platform with a huge developer community. Xiaomi trains each behavior on over 30,000 simulated dogs. It is lighter (8.9 kg), cheaper-feeling and less agile than the Go2 — but for tinkerers and students, the open ecosystem is the whole point.
+[h2] Which one should you pick?
+[li] Choose the Go2 if: you are an engineer, integrator, researcher or serious hobbyist who wants the most capable, fastest, most reliable robot dog for the money — and a proven track record in real deployments.
+[li] Choose the CyberDog 2 if: you want to learn robotics, hack on an open-source platform, or plug into Xiaomi's ecosystem (voice, home, mobile) — and you value community over peak performance.
+[li] Note: for heavy payloads or industrial inspection, look at the Go2 EDU or the Go2-W (wheeled) variant instead of either base model.
+[h2] The honest take
+[p] This is not really a fair fight, and Xiaomi knows it. Unitree builds a working robot; Xiaomi builds a learning platform shaped like a robot. If you want the best robot dog, buy the Go2. If you want the best way to learn how robot dogs work, the CyberDog 2's open ecosystem is genuinely valuable. Most buyers who compare these two end up on the Go2 — that is why it ships in the numbers it does.
+[h2] Related reading
+[h3] Unitree Robotics — Profile
+[p] Hangzhou's cost-engineering humanoid and quadruped maker.
+[h3] Unitree Go2 Specs, Fully Broken Down
+[p] Every Go2 spec — dimensions, joints, LiDAR, battery, price.
+[h3] Unitree Go2 — Product Page
+[p] The Go2 in the product database, with the full model matrix.
+[h3] Robot Vacuums: China's Consumer Robotics
+[p] How China's other quadruped-adjacent robotics conquered homes.
+[h2] More analysis
+[h3] See both ecosystems side by side
+[p] Profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: unitree-h2-x-kung-fu-guardian.html
+TITLE: Unitree H2-X 'Kung Fu Legend Guardian': What We Know
+DESC: Unitree's Oct 21, 2026 H2-X does backflips, jumps 4 meters, lifts a car and blocks knife strikes — 8-hour claimed endurance, no price.
+[h1] Unitree H2-X "Kung Fu Legend Guardian": Backflips, a Car Lift, and No Price Tag
+[p] On October 21, 2026, Hangzhou-based Unitree released a one-minute demo of the H2-X — a themed variant of its H2 biped that rolls over cars, drops 4 meters, kicks through door panels and claims up to 8 hours on battery. No price, no order channel, no spec sheet. Here is what is actually new, what is choreography, and why the stock limit-upped the next day.
+[h2] TL;DR
+[li] What it is: a "Kung Fu Legend Guardian" performance variant of the Unitree H2, shown in a demo video on Oct 21, 2026 — positioned around security, rescue and patrol storylines.
+[li] Key claim: up to ~8 hours of operation vs ~3 hours on the base H2.
+[li] Hardware: inherited H2 bones — 182 cm, ~70 kg, 31 DoF, 360 N·m leg torque, 2070 TOPS max onboard compute.
+[li] What you can't do: buy it. No price, no delivery date, no ordering channel.
+[li] Why it matters: it extends the humanoid "stunt race" narrative and came the same week Wang Xingxing called an embodied-AI "ChatGPT moment" likely within 1–2 years. Unitree shares limit-upped 20% on Oct 22.
+[h2] What the demo actually shows
+[p] The one-minute video is staged as a series of set pieces rather than a workflow. In order: the robot does a front roll over a car, drops from a roughly 4-meter ledge and rolls to absorb the landing, chains together several aerial kicks, then acts out a rescue — shielding a person from a knife strike, evading danger, and lifting the front of a car after a simulated crash. A separate clip shows a kick leaving a dent in a car door panel.
+[p] Unitree states the footage was shot in real time without speed-up. That claim has not been independently verified, and the set pieces are choreographed: they advertise what the H2 platform's motors, torque and balance algorithms can do, not evidence of reliable daily operation. There is no housekeeping, factory pick-and-place, or autonomous patrol routine demonstrated.
+[h2] Hardware: mostly the H2, plus a battery claim
+[p] The H2-X is not a clean-sheet machine. It shares the H2 chassis, whose known specs give us the baseline:
+[th] Parameter
+[th] H2 / H2-X
+[td] Height
+[td] ~182 cm (1,820 × 456 × 218 mm)
+[td] Weight
+[td] ~70 kg (with battery)
+[td] Degrees of freedom
+[td] 31 (6 per leg, 7 per arm, 3 waist, 2 head)
+[td] Leg joint peak torque
+[td] 360 N·m
+[td] Arm joint peak torque
+[td] 120 N·m
+[td] Arm payload
+[td] ~7 kg rated, ~15 kg peak
+[td] Onboard compute
+[td] up to 2,070 TOPS (air-cooled, top config)
+[td] Connectivity
+[td] Wi-Fi 6, Bluetooth 5.2
+[td] Endurance (claimed)
+[td] ~8 hours on H2-X vs ~3 hours on base H2
+[p] The one number that is genuinely new is the endurance jump from ~3 hours to a claimed ~8. How Unitree closed that gap — a larger battery pack, power management, or both — has not been detailed, and no test conditions were released. Treat 8 hours as an official claim until someone independent runs it.
+[h2] Positioning: "bodyguard" fantasy vs product reality
+[p] The naming ("Kung Fu Legend Guardian" / 功夫传奇守护) and the knife-block, car-lift choreography are a pitch for a security-and-rescue future. On Weibo, the "Unitree lifts a car to rescue people" clip trended on Oct 22, and commenters sketched a future where a humanoid stands watch at home. Reaction in the West was more measured: Ray Wang noted the security/emergency-response positioning, while Darius Dawid's take summed it up — "China is moving incredibly fast. Now show us what this machine can do in the real world."
+[p] That is the right frame. The H2-X is a locomotion showcase, in the same lineage as Boston Dynamics' parkour Atlas clips — except Unitree's underlying H2 is a $29,900 catalog product while Atlas is not for sale at any price. The stunt race is now happening on hardware you can actually order.
+[h2] The wider Unitree news dump
+[p] The H2-X dropped inside a bigger news cycle. On Oct 22 at the 2026 World Physical AI Conference in Hangzhou, founder Wang Xingxing said embodied AI could reach its "ChatGPT moment" within one to two years — up to three — when robots break through at understanding and executing real-world tasks. He also disclosed that roughly 10,000–20,000 G1 units have rolled off the line since its May 2024 launch, which Unitree says makes it the world's best-selling humanoid.
+[p] Markets noticed: Unitree (688836.SH) rose by its 20% daily limit on Oct 22. The H2-X is also a useful warm-up ahead of Unitree's first post-IPO Q3 earnings report on Oct 29 — a reminder to investors that, beyond margins and humanoid mix, the product roadmap is still moving at stunt-video speed.
+[h2] What to watch
+[li] Price and channel: whether the H2-X ever becomes orderable, and at what premium over the $29,900 H2.
+[li] Battery verification: independent endurance testing to see if the 8-hour claim holds outside the demo.
+[li] Autonomy, not athletics: real value for security/rescue buyers needs unsupervised patrol, obstacle handling and decision-making — not choreographed kicks.
+[li] The H2 Plus angle: the June H2 Plus is the NVIDIA Isaac GR00T research reference; watch whether the H2-X's torque/battery upgrades flow into that developer line.
+[h2] FAQ
+[h3] Is the H2-X for sale?
+[p] No. Unitree has not announced a price, delivery date or ordering channel. It is a themed showcase built on the H2 platform; do not assume the base H2's $29,900 price transfers to it.
+[h3] How is it different from the regular H2?
+[p] Mechanically it shares the H2 chassis. The announced differences are the performance/rescue choreography package and a claimed ~8-hour endurance versus ~3 hours on the base H2. Full H2-X-specific hardware details have not been published.
+[h3] Could this actually be a security or rescue robot?
+[p] The aspiration is real and the platform's strength (360 N·m leg torque, ~15 kg peak arm payload) is relevant. But what has been shown is choreography, not autonomous security, fire-response or vehicle-extrication capability. Budget for a real-world product only after Unitree publishes pricing and task-level demonstrations.
+[h2] More Unitree coverage
+[h3] Find the right humanoid in the database
+[p] Spec sheets for Unitree, Fourier, UBTECH, AgiBot and 90+ more Chinese robot and component makers.

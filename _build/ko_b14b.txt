@@ -1,0 +1,407 @@
+================================================================================
+FILE: unitree-q3-earnings-preview.html
+TITLE: Unitree Q3 2026: Revenue +70%, Profit Down on R&D
+DESC: Unitree (688836.SH) first post-IPO report: Q3 revenue ¥665M (+69.9%), but net profit ¥113M (-17.4%) as R&D jumped 250% into embodied-AI models and compute.
+[h1] Unitree Q3 2026 Earnings: Revenue Accelerates to +70%, but Profit Dipped as R&D Triples for Foundation Models
+[p] On the evening of October 28, Unitree Robotics (688836.SH) filed its third-quarter report — its first earnings since the August 19 STAR Market IPO. The headline numbers look split: revenue growth actually accelerated, but net profit fell. The cause is neither weakness nor a problem, exactly — it is a deliberate, very large bet on embodied-AI foundation models. Here is the full read, built only on the official filing and verified broker reporting.
+[h2] The headline numbers
+[th] Metric
+[th] Q3 standalone
+[th] YoY
+[th] 9M cumulative
+[th] YoY
+[th] Revenue
+[td] ¥665M
+[td] +69.93%
+[td] ¥1.817B
+[td] +55.71%
+[th] Net profit (attributable)
+[td] ¥113M
+[td] −17.37%
+[td] ¥387M
+[td] +270.54%
+[th] Recurring net profit (扣非)
+[td] ¥105M
+[td] −17.42%
+[td] ¥349M
+[td] −18.78%
+[th] Gross margin
+[td] 50.58%
+[td] —
+[td] 54.02%
+[td] −5.73 pct
+[th] R&D expense
+[td] ¥127M
+[td] +249.58%
+[td] ¥263M
+[td] +191.48%
+[th] R&D as % of revenue
+[td] 19.10%
+[td] +9.82 pct
+[td] 14.47%
+[td] +6.74 pct
+[th] Operating cash flow
+[td] —
+[td] —
+[td] ¥194M
+[td] −54.69%
+[p] Source: Unitree 2026 Q3 report (cninfo/SSE, Oct 28); Dongwu Securities note dated Oct 29. The 9M net profit growth of +270% is against a prior period depressed by a large one-off share-based compensation charge; the recurring (扣非) line is the cleaner read.
+[h2] Why revenue accelerated but profit fell
+[p] Two things happened at once. Revenue accelerated from +48.5% in H1 to +69.9% in Q3 — the G1 humanoid line and quadruped shipments are still scaling, and the product mix (humanoids were 51.8% of 2025 revenue, quadrupeds 41.6%) is broadening. But R&D nearly tripled to ¥127M in the quarter, adding about ¥91M of expense year-on-year, which is almost exactly the swing that turned a revenue beat into a profit miss.
+[p] The company's own explanation is explicit: spending went to "embodied-AI large-model R&D and compute, plus expanding the engineering team." This is not a one-off cost — it is a strategic pivot. At the October 22 World Physical AI Conference in Hangzhou, Wang Xingxing named three priorities: (1) scale production, (2) build physical-AI small models tailored to Unitree hardware, and (3) stand up an ultra-large compute cluster. The company is pre-researching what it calls a "self-evolving V1.0" physical-AI foundation model, and showed off the Dex5-S five-finger dexterous hand alongside industrial, commercial and education reference setups.
+[p] Gross margin also compressed: 54.02% for the nine months vs 60.44% in FY2025, and just 50.58% in Q3. That is consistent with earlier evidence that humanoid margins have slid from 87.7% (2023) to ~63% (2025) as G1+ pricing, components and scaling costs weigh.
+[h2] What the balance sheet says about Q4
+[p] Investors worried about a demand slowdown should look at two working-capital lines instead of the P&L:
+[li] Contract liabilities (customer prepayments) ¥233M, +70.2% from year-start — orders in hand and cash already collected.
+[li] Inventory ¥1.019B, +177.2% from year-start — a deliberate parts and finished-goods stockpile for Q4 and early-2026 delivery.
+[li] Cash position: total assets jumped 216% to ¥10.16B and equity 242% to ¥8.91B after the IPO, giving Unitree a large war chest to fund the model/compute buildout without raising more capital soon.
+[p] The offset: operating cash flow fell 54.7% to ¥194M as procurement, payroll and R&D cash outflows grew with revenue. That is normal for a company ramping working capital ahead of delivery, but Q4 collections are the proof point.
+[h2] The valuation question
+[th] View (post-report)
+[th] Detail
+[th] Stock / market cap
+[td] ¥695.9 close; ~¥281.5B (~$39B); 52-week range ¥404 – ¥1,100
+[th] Dongwu Securities (Oct 29)
+[td] Buy, first coverage; 2026E net ¥552M, 2027E ¥916M, 2028E ¥1.508B
+[th] Implied P/E
+[td] ~510x (2026E) / 307x (2027E) / 187x (2028E)
+[th] Revenue forecasts (Dongwu)
+[td] ¥2.627B (2026E) / ¥4.313B (2027E) / ¥5.953B (2028E)
+[p] Source: Dongwu Securities note, Oct 29, 2026; closing price ¥695.90. Earlier sell-side views were split (JPMorgan Underweight at ¥300 target; Nomura ¥370); Dongwu is the first post-IPO note to underwrite the model-and-compute pivot explicitly.
+[p] At ~510x forward earnings, the stock is not pricing in the current P&L — it is pricing in the chance that Unitree becomes not just the world's humanoid hardware leader (5,511 units shipped in 2025, ~32% global share) but also a physical-AI software platform. The Q3 R&D surge is the down payment on that bet. Whether the "self-evolving V1.0" model actually lands, and whether it widens Unitree's hardware moat, is what 2027–2028 earnings multiples depend on.
+[h2] Corporate moves
+[p] The same evening as the report, Unitree announced a ¥20M capital increase into the Hangzhou Embodied AI Application Pilot Base (a JV controlled by Hangzhou state capital), keeping its 10% stake. The pilot base is still investment-stage (9M revenue ¥0.45M, net loss ¥15.2M), so this is an ecosystem/policy play rather than a revenue line.
+[h2] Frequently asked questions
+[h3] What were Unitree's Q3 2026 results?
+[p] Q3 revenue was 665 million yuan (+69.93% YoY), net profit attributable to shareholders was 113 million yuan (−17.37%), and recurring net profit was 105 million yuan (−17.42%). For the nine months, revenue reached 1.817 billion yuan (+55.71%) and net profit was 387 million yuan, though recurring profit fell 18.78%.
+[h3] Why did profit fall while revenue grew 70%?
+[p] Q3 R&D spending tripled to 127 million yuan (+249.58%), 19.1% of quarterly revenue, as Unitree invested in embodied-AI foundation models, compute clusters and headcount. Gross margin also compressed to 50.58% in Q3 from roughly 60% a year earlier.
+[h3] Is the order book growing?
+[p] Yes on the balance sheet: contract liabilities (customer prepayments) rose 70.2% to 233 million yuan, and inventory more than doubled to 1.019 billion yuan (+177%), which management frames as stockpiling to support Q4 and 2026 deliveries.
+[h3] What is Unitree's strategy now?
+[p] Founder Wang Xingxing says the priorities are scaling production, building physical-AI small models tuned to Unitree's own robots, and standing up an ultra-large compute cluster. The company is pre-researching a "self-evolving V1.0" physical-AI foundation model and showed the Dex5-S five-finger dexterous hand.
+[h3] How is the stock valued?
+[p] Unitree closed at 695.9 yuan after the report, market cap about 281.5 billion yuan. Dongwu Securities initiated coverage on October 29 with a Buy rating and 2026–2028 net profit forecasts of 552M / 916M / 1.508B yuan, implying P/E of roughly 510x / 307x / 187x.
+[p] Disclaimer: China Robotics Insider is an independent editorial site. Nothing on this page is investment advice; every figure should be verified against the official SSE/cninfo filing before any decision.
+[h2] Related reading
+[h3] Inovance Q3 2026 Earnings
+[p] The other pillar of Chinese automation reported the same week.
+[h3] Unitree H2-X "Kung Fu Legend Guardian"
+[p] The October 21 product launch behind Q4 shipments.
+[h3] Humanoid Actuator Suppliers in China
+[p] The component supply chain Unitree buys from.
+[h3] The China Robot Stock Wave
+[p] How public-market investors are trading the sector.
+[h2] More analysis
+[h2] Sources
+[li] Unitree 2026 Q3 report (Eastmoney disclosure): 公告原文 ↗
+[li] National Business Daily summary: 每日经济新闻 ↗
+[li] Dongwu Securities Q3 note (PDF): 东吴证券 ↗
+[li] Caixin report: 财新网 ↗
+[h3] Follow the earnings season
+[p] We are interpreting every major China robotics earnings release as it lands.
+================================================================================
+FILE: unitree-vs-kepler.html
+TITLE: Unitree G1 vs Kepler K2: Specs and Positioning
+DESC: Unitree G1 vs Kepler K2 — two very different Chinese humanoids. We compare specs, positioning, price and which one makes sense for your use case.
+[h1] Unitree G1 vs Kepler K2: Which Humanoid Fits You?
+[p] Two Chinese humanoids, two completely different bets. Unitree's G1 wins on cost and volume; Kepler's K2 targets industrial work. Here is the honest comparison.
+[p] Searching for "Unitree G1 vs Kepler K2" means you are past the hype and actually comparing humanoids. Good. Here is the straight comparison of two very different Chinese machines — and which one fits which job.
+[h2] The fundamental difference
+[p] The G1 and K2 are not really competitors in the same lane. Unitree's G1 is a cost-engineered, small, fast humanoid built for volume. Kepler's K2 is a full-size machine aimed at industrial and commercial deployment. One is trying to be the iPhone of humanoids; the other is trying to be the forklift.
+[h2] Head-to-head
+[th] Company
+[td] Unitree (Hangzhou)
+[td] Kepler (Shanghai)
+[th] Robot
+[td] G1
+[td] K2
+[th] Size / weight
+[td] ~127 cm / ~35 kg
+[td] Full-size humanoid
+[th] Primary market
+[td] R&D, education, agile demos, volume sales
+[td] Industrial & commercial tasks
+[th] Strengths
+[td] Price, agility, best-selling volume, M107 joints
+[td] Full-size reach, industrial focus
+[th] Hands
+[td] Three-finger, 12 DOF
+[td] Full dexterous hands
+[th] Provenance
+[td] World's best-selling robot-dog maker
+[td] Newer, electronics-heritage founders
+[th] Strategy
+[td] Volume + cost
+[td] Industrial practicality
+[h2] Which one should you pick?
+[li] <strong>Choose the G1 if:</strong> you want a humanoid for research, education, demos, agile motion research, or you simply want the most shipped, most supported humanoid at the lowest price.
+[li] <strong>Choose the K2 if:</strong> you are building for an industrial or commercial pilot — factory, logistics, service — where full-size reach and task practicality matter more than cost per unit.
+[li] <strong>Or neither yet:</strong> if your goal is manipulation-heavy service tasks, the middle ground (AgiBot, Fourier GR series) may fit better than either.
+[h2] The honest take
+[p] The G1 is winning today on volume and price — it is the benchmark every Chinese rival measures against. The K2 represents a different bet: that industrial buyers will pay for a full-size, task-ready machine. Watch both: if the humanoid market splits into "cheap and everywhere" vs "big and industrially useful," these two are the leading representatives of each camp.
+[h2] Related reading
+[h3] Unitree Robotics — Profile
+[p] Hangzhou's cost-engineering humanoid and quadruped maker.
+[h3] Kepler Robotics — Profile
+[p] Shanghai's K2 full-size industrial humanoid.
+[h3] Unitree G1 Specs, Fully Broken Down
+[p] Every G1 spec — height, weight, DOF, battery, price.
+[h3] Unitree G1 — Product Page
+[p] The G1 product profile in the database.
+[h2] More analysis
+[h3] See both companies side by side
+[p] Unitree, Kepler and dozens more humanoid profiles in the database.
+================================================================================
+FILE: us-listed-china-robotics-stocks.html
+TITLE: US-Listed China Robotics Stocks: XPEV, FFIE, HSAI
+DESC: Only three US-listed China plays put robotics in their core story: XPeng (XPEV, IRON + $900M robot round), Faraday Future (FFIE, 9 robots on Sep 19) and Hesai (HSAI, robot LiDAR #1). Tickers, facts and the Unitree IPO cautionary tale.
+[h1] US-Listed China Robotics Stocks: XPEV, FFIE, HSAI and the 2026 Robot Stock Wave
+[p] US investors who want China robotics exposure have a surprisingly short list of direct tickers: XPeng (XPEV) with its IRON humanoid and a $900M robot funding round, Faraday Future (FFIE) pivoting into embodied AI with nine robots launching September 19, and Hesai (HSAI), the world's #1 robot LiDAR maker. Here is what each is actually doing — and the Unitree IPO cautionary tale that frames the whole sector.
+[p] If an American investor wants to own the Chinese robot story, the menu is thinner than the headlines suggest. The buzziest Chinese robot companies — Unitree, AgiBot, UBTECH's main listing — are not on US exchanges at all. But three US-listed names genuinely carry robot stories, and two of them are moving fast enough that September 2026 is the month to track them. This is a field guide to those tickers, built only on verifiable public facts.
+[h2] The field: who is actually tradeable
+[p] China's robot leaders are mostly private (AgiBot, Galbot, Fourier) or listed in Hong Kong and Shanghai (UBTECH, 9880.HK; Unitree, 688836.SH). On US exchanges, the direct and semi-direct options are these:
+[th] Ticker
+[th] Company
+[th] Robot story
+[th] Latest (Sep 2026)
+[th] XPEV (NYSE)
+[td] XPeng
+[td] IRON humanoid; PX robotics unit
+[td] >$900M round at $6.3B post-money (Aug 24); automated IRON line live Sep 8
+[th] FFIE (NASDAQ)
+[td] Faraday Future
+[td] EAI robots: humanoid, quadruped, wheeled-arm
+[td] 9 robots launching & on sale Sep 19; K-12/research/security/inspection solutions
+[th] HSAI (NASDAQ)
+[td] Hesai
+[td] Robot & automotive LiDAR
+[td] Global #1 robot LiDAR (GGII Q1 2026); E1R solid-state line
+[th] BIDU / BABA / TCEHY
+[td] Baidu / Alibaba / Tencent
+[td] Strategic investors in robot ventures
+[td] Alibaba & Tencent committed to XPeng's robot round
+[th] UBTRF (OTC)
+[td] UBTECH
+[td] Walker S, UWORLD U1 humanoids
+[td] H1 2026 revenue ¥1.27B (+104%); U1 orders 13,361 units, deliveries from Sep 16
+[p] Sources: XPeng Q2 2026 results (Aug 25) and Sep 8 press release; Faraday Future investor update (Sep 13); GGII via Hesai releases; UBTECH H1 2026 interim results (Aug 28); 36Kr and Sina Finance. Not investment advice.
+[h2] XPEV: the serious one
+[p] XPeng (NYSE: XPEV; HKEX: 9868) is the US-listed China name with the most substantial robot program. On August 24, 2026, its robotics unit (PX / Pengxing) closed a first funding round of more than $900 million at a post-money valuation above $6.3 billion — the largest single-round private financing ever recorded in China's embodied-AI industry. IDG Capital led, Gaorong Ventures participated, and Tencent and Alibaba each committed strategic investment, with He Xiaopeng's own affiliates subscribing $300 million. XPeng keeps control of the unit.
+[p] Two weeks later, on September 8, XPeng switched on what it calls the world's first automated production line for advanced general-purpose humanoids: an IRON unit completed automated final assembly and walked off the line under its own power, with more than 80% of core processes automated. Management targets mass production by end-2026, store and campus deployment in early 2027, and a global launch — including overseas sales — in 2027, at a monthly output of thousands of units. (See our full breakdown: XPENG's IRON walks off China's first automated humanoid line.)
+[h2] FFIE: nine robots, one pivot
+[p] Faraday Future (NASDAQ: FFIE) is the volatile, high-risk version of the same story. Founder YT Jia, who built FF as an EV maker, has redirected the company into embodied AI (EAI) robotics. The product line already has a shape: at the NADA show in Las Vegas (May 2026) FF launched its first batch — the FF Futurist full-size professional humanoid, the FF Master athletic humanoid, and the FX Aegis quadruped — claiming to be the first North America-based company delivering both humanoid and quadruped robots. In late August it added the NextFuturist humanoid and Next Aegis quadruped.
+[p] On September 19 at 5:00 p.m. PT, FF holds its "Four-Core Full-Stack AI" launch: nine robot devices will be unveiled and put on sale, covering humanoid, quadruped and wheeled-arm forms across sizes, plus four industry productivity solutions (K-12 education, research, security, inspection) and its "one brain, many forms" EAI 2.0 ecosystem. The roadmap: a robot factory running this year, the first product off the line in February 2027, and a ten-year commitment of at least $5 billion across robotics, AI, advanced manufacturing and the industrial ecosystem. FF has also added a senior advisor focused on US government procurement. The caveats are as large as the ambition — FF has a history of dilution, delivery delays and regulatory risk, so treat this ticker as a speculative story, not a fundamental one.
+[h2] HSAI: the quiet compounding machine
+[p] Hesai (NASDAQ: HSAI) is the least glamorous and most revenue-backed of the three. It is the global #1 in robot LiDAR (GGII, Q1 2026) and the #1 automotive LiDAR supplier in China (51% share as of February 2026, 13 straight months at the top). Its E1R solid-state LiDAR is designed for robots — lawn mowers, vacuums and humanoids — and it has locked in large-volume robot orders (a 1.2-million-unit agreement with KUMAR among them). For investors who want robot-sector exposure with an actual revenue line, HSAI is structurally different from XPEV and FFIE. See our full supplier analysis: China's LiDAR suppliers.
+[h2] The cautionary tale: Unitree's IPO
+[p] No US-listed China robotics guide is complete without the sector's risk display of 2026. Unitree, the world's biggest humanoid shipper, listed on China's STAR Market (688836.SH, A-shares — not US) on August 19 at a 150.80 yuan IPO price. It opened at 1,100 yuan, up 629%, valuing the company at ¥444.9B — and then fell without pausing: below 850 yuan on day one, -16% on day two, below 550 yuan (a halving) by its 11th session, and below 500 yuan by September 14, roughly 55% off the peak. The lesson for anyone buying robot names anywhere: this sector prices in years of perfection, and valuations can halve in eleven sessions even for the strongest operator. US-listed China robot stocks carry the same exposure plus geopolitical and ADR-specific risk.
+[h2] What to watch through Q4 2026
+[p] Three events now sit on the calendar: FF's September 19 launch (do the nine robots exist beyond renders, and does anything ship this year?); XPENG's end-2026 mass-production target (IRON volume versus Tesla Optimus's slip, per our production-line analysis); and Hesai's robot-LiDAR order book converting into quarterly revenue. Everything else is noise until those three resolve.
+[h2] Frequently asked questions
+[h3] Which Chinese robot companies are listed on US stock exchanges?
+[p] For direct exposure to China robotics on US exchanges, the practical list is short: XPeng (NYSE: XPEV) with its IRON humanoid and the PX robotics unit that raised over $900M; Faraday Future (NASDAQ: FFIE), which is pivoting into embodied-AI robots with nine products launching September 19, 2026; and Hesai (NASDAQ: HSAI), the world's #1 robot LiDAR maker. Chinese internet giants with robot exposure such as Baidu, Alibaba and Tencent trade on US exchanges as ADRs, and UBTECH is available on US OTC markets (UBTRF) though its primary listing is Hong Kong (9880.HK).
+[h3] Is Unitree listed on US exchanges?
+[p] No. Unitree Robotics listed on China's STAR Market (A-shares) on August 19, 2026 under ticker 688836.SH. It opened at 1,100 yuan against a 150.80 yuan IPO price — up 629% — then lost half its value within 11 trading days and fell below 500 yuan by September 14, a drop of roughly 55% from the peak. US investors can currently access Unitree only indirectly through stakes held by listed vehicles.
+[h3] What is Faraday Future's robotics business?
+[p] Faraday Future (FFIE) is pivoting to embodied AI (EAI) robotics. It launched its first robot line at the NADA show in Las Vegas in May 2026 (FF Futurist humanoid, FF Master athletic humanoid, FX Aegis quadruped) and added the NextFuturist and Next Aegis in August. On September 19, 2026 it plans to launch and sell nine robot devices covering humanoid, quadruped and wheeled-arm forms, plus four industry solutions (K-12 education, research, security, inspection). It targets a factory running this year and its first product off the line in February 2027, with a ten-year, $5B-plus commitment to robotics, AI and advanced manufacturing.
+[h3] Did XPeng's robot business raise funding?
+[p] Yes. In August 2026, XPeng's robotics unit (PX / Pengxing) closed a first round of more than $900 million at a post-money valuation above $6.3 billion — the largest single private round ever recorded in China's embodied-AI industry. IDG Capital led, Gaorong Ventures participated, and Tencent and Alibaba each committed strategic investment, with He Xiaopeng's affiliates subscribing $300 million. XPeng retains control, and its IRON humanoid moved to automated production lines on September 8, 2026.
+[h3] Are US-listed China robotics stocks a safe bet?
+[p] No equity is 'safe', and robot stocks are especially volatile. Unitree's A-share IPO halved in eleven trading days; FFIE has a history of dilution and regulatory risk; and robotics revenue is still tiny for every company above except Hesai. This article is editorial research, not investment advice — any position should be sized for total loss and reviewed against official filings.
+[p] Disclaimer: China Robotics Insider is an independent editorial site. Nothing on this page is investment advice; verify every figure against official company filings before making any decision.
+[h2] Related reading
+[h3] XPENG's IRON Walks Off China's First Automated Humanoid Line
+[p] The factory milestone behind the XPEV robot story.
+[h3] China's LiDAR Suppliers: Sensors Powering Robots & Cars
+[p] Hesai, RoboSense and the robot sensor layer.
+[h3] The Humanoid Robot Race
+[p] Unitree, AgiBot, UBTECH, XPENG and the global field.
+[h3] China Ships 97% of the World's Humanoids
+[p] Who ships what, and where the volume comes from.
+[h2] More analysis
+[h2] Official links
+[li] XPeng official: xpeng.com
+[li] Faraday Future investor relations: investors.ff.com
+[li] Hesai official: hesaitech.com
+[li] UBTECH official: ubtrobot.com
+[h3] Track the robot stocks
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: what-is-an-acr.html
+TITLE: What Is an ACR? Autonomous Case-Handling Robots
+DESC: An ACR (Autonomous Case-handling Robot) is a warehouse robot that walks on top of storage racks and picks individual totes or cartons — pioneered by China's Hai Robotics. Compare ACR vs AGV vs AMR, top vendors and use cases.
+[h1] What Is an ACR? Autonomous Case-handling Robots Explained
+[p] An ACR (Autonomous Case-handling Robot) is a warehouse robot that rides on top of storage racks and picks individual totes or cartons — a category pioneered by China's Hai Robotics (海柔创新) in 2016.
+[h2] Direct Answer: What Is an ACR?
+[p] An ACR is a wheeled robot that lives on the rack structure itself. It climbs onto the top beam of a storage rack, extends a lift mechanism down to the correct shelf level, and picks or places a single plastic tote (or carton) without human touch. The tote is then brought to a workstation where a human picks the individual SKUs — a goods-to-person workflow with far higher storage density than floor-based AGVs.
+[p] The category was invented and standardized by Shenzhen-based Hai Robotics (海柔创新) with its HaiPick system, first shipped in 2017. Today "ACR" is sometimes used generically across Chinese warehouse-robot vendors, but when buyers outside China search "hai robotics acr" they are almost always asking about this rack-traveling tote-picking robot.
+[h2] How an ACR Works
+[li] Rack integration: Standard warehouse racking is modified with a rail/profile on the top beam where the ACR drives.
+[li] Tote storage: Plastic totes (usually 500×400×300 mm) are stacked in the rack; multiple SKUs can share a tote.
+[li] Robot travel: The ACR drives horizontally on the rack top between aisles, using laser SLAM or markers for navigation.
+[li] Vertical lift: A telescoping mast reaches down to pick the target tote (typical 4–10 m rack height).
+[li] Transfer to workstation: The tote is carried to a conveyor or lift that drops it to a picking station on the floor; the human picks items and the tote goes back.
+[h2] ACR vs AGV vs AMR
+[th] ACR (HaiPick)
+[th] AGV/AMR shelf carrier (Kiva/Geek+)
+[th] Robotic arm picking
+[th] Travels on
+[td] Top of racking beams
+[td] Warehouse floor
+[td] Fixed or mobile base
+[th] What it moves
+[td] Individual totes / cartons
+[td] Whole shelves or pallets
+[td] Individual items
+[th] Storage density
+[td] Very high (vertical, narrow aisles)
+[td] Lower (wide aisles + shelf footprint)
+[td] Variable
+[th] Throughput (per robot)
+[td] ~60–100 totes/hour
+[td] ~40–60 shelves/hour
+[td] ~600–1,000 picks/hour (fixed cell)
+[th] Best for
+[td] SKU-dense e-commerce, 3PL, pharma
+[td] Big-box, bulk storage
+[td] High-volume single-SKU packing
+[th] Pioneer
+[td] Hai Robotics (China, 2016)
+[td] Kiva Systems (US, 2003)
+[td] Many, US/Japan
+[h2] Top Chinese ACR Vendors (2026)
+[th] Vendor
+[th] HQ
+[th] Flagship ACR product
+[th] Notes
+[td] Hai Robotics (海柔创新)
+[td] Shenzhen
+[td] HaiPick A42 / A42D / Capro
+[td] Invented the category; deployed in 40+ countries
+[td] Geek+ (极智嘉)
+[td] Beijing
+[td] RoboShuttle RS8 / RS12
+[td] Largest Chinese AMR vendor; added ACR line in 2021
+[td] Quicktron (快仓)
+[td] Shanghai
+[td] Quicktron ACR series
+[td] Strong in JD and automotive logistics
+[td] Landwise (兰剑智能)
+[td] Jinan
+[td] A-Type AS/RS with ACR
+[td] Listed on STAR Market (688557.SH)
+[td] Wit (音飞储存)
+[td] Nanjing
+[td] ACR retrofit solutions
+[td] Traditional racking maker moving into robotics
+[h2] Typical ACR Use Cases
+[li] E-commerce micro-fulfillment: Dense SKU count, fast turnover, limited warehouse footprint.
+[li] 3PL contract logistics: Mixed-customer totes, rapid reconfiguration.
+[li] Pharma & healthcare distribution: Controlled-temperature tote storage, traceability.
+[li] Apparel & footwear: Seasonal SKU churn, high tote count.
+[li] Automotive spare parts: Thousands of low-volume SKUs in compact racks.
+[h2] Why Buyers Search "hai robotics acr"
+[p] Outside China, ACR is still a little-known category — most logistics engineers still think in terms of Kiva-style shelf-moving AMRs. When a warehouse manager starts researching dense storage automation and types "hai robotics acr" or "acr robot" into Google, they are usually at the very first stage of comparing HaiPick against a traditional AS/RS or a Geek+ shelf-moving system. This article exists to answer that question before they land on a vendor page.
+[h2] Related Reading
+[li] Hai Robotics (海柔创新) — Company Profile
+[li] Geek+ AMR: The Chinese Warehouse Robot Giant
+[li] China Robotics Company Database
+[p] Last updated: September 2026. Throughput figures are vendor-typical and vary by SKU mix, rack height and batch size.
+================================================================================
+FILE: where-to-buy-chinese-harmonic-reducers.html
+TITLE: Where to Buy Chinese Harmonic Reducers (2026 Guide)
+DESC: A 2026 buyer's guide to sourcing harmonic drive reducers from China: top suppliers (Leaderdrive, Laifual, Han's, Tongchuan), price ranges, MOQ, lead times, precision grades and how to compare with Japanese Harmonic Drive AG.
+[h1] Where to Buy Chinese Harmonic Drive Reducers (2026)
+[p] Buying harmonic drive reducers from China cuts cost by 40–70% vs Japanese Harmonic Drive AG, but quality varies widely. This guide covers the top suppliers, price ranges, MOQ, lead times and what to check before you order.
+[h2] Direct Answer: Where to Buy
+[p] The best first stop for a non-China buyer is one of the top three publicly traded Chinese harmonic reducer makers: Leaderdrive (Green Harmonic, 688017.SH), Laifual Drive, or Hans Robot's harmonic division. All three export directly, have English websites and ship to the US/EU. For smaller orders or prototyping, use Alibaba with a verified top-tier supplier rating of 4.5+ and at least 5 years on the platform. Avoid no-name brands unless you are sampling for non-critical applications.
+[h2] Chinese Harmonic Reducer Suppliers — Comparison
+[th] Vendor
+[th] HQ
+[th] Stock
+[th] Export ready?
+[th] Typical customer
+[td] Leaderdrive / Green Harmonic (绿的谐波)
+[td] Suzhou
+[td] 688017.SH
+[td] Yes (English site, global shipping)
+[td] Unitree, Fourier, UBTECH, Sanhua
+[td] Laifual Drive (来福谐波)
+[td] Jiaxing
+[td] Private, unicorn
+[td] Yes
+[td] Aubo, Elite Robots, startup humanoids
+[td] Hans Robot Harmonic (大族谐波)
+[td] Shenzhen
+[td] Part of Hans Laser
+[td] Yes
+[td] Hans own cobots + external
+[td] Tongchuan Technology (同川科技)
+[td] Hangzhou
+[td] Private
+[td] Limited
+[td] Chinese domestic arm makers
+[td] Han's reducer (汉宇集团)
+[td] Zhongshan
+[td] 300403.SZ
+[td] Limited
+[td] Domestic appliance + robots
+[h2] Price Range (2026, indicative)
+[th] Size
+[th] Japanese Harmonic Drive AG
+[th] Top Chinese (Leaderdrive/Laifual)
+[th] Budget Chinese (no-name)
+[td] 14-size (50 N·m)
+[td] $350–450
+[td] $120–180
+[td] $60–90
+[td] 17-size (80 N·m)
+[td] $500–650
+[td] $180–260
+[td] $90–130
+[td] 20-size (120 N·m)
+[td] $700–900
+[td] $260–380
+[td] $130–180
+[td] 25-size (250 N·m)
+[td] $1,100–1,400
+[td] $420–600
+[td] $200–280
+[p] Buyers on Alibaba should expect the right-hand column for sample orders; top brands usually require a quote and ship from Shanghai or Shenzhen within 2–4 weeks in small quantity.
+[h2] What to Specify Before You Order
+[li] Size / model number: match the Japanese HD model (e.g. CSG-17-100) — Chinese makers use cross-reference numbering.
+[li] Reduction ratio: standard 50:1, 80:1, 100:1, 120:1; 100:1 is the most common for robot joints.
+[li] Precision grade: backlash ≤ 1 arc-minute is typical for top brands; budget units may be 3–5 arc-min and unsuitable for precision arms.
+[li] Input speed / rated torque: confirm against your motor.
+[li] Cross-bearing / output options: hollow-shaft, integrated motor flange, etc.
+[h2] MOQ, Lead Time & Payment
+[th] Channel
+[th] MOQ
+[th] Lead time
+[th] Payment
+[td] Direct from top brand (quote)
+[td] 1–10 units samples
+[td] 2–4 weeks
+[td] T/T 30% deposit, 70% before shipment
+[td] Alibaba verified supplier
+[td] 1 piece
+[td] 1–2 weeks in stock
+[td] Alibaba trade assurance
+[td] Bulk OEM (1000+)
+[td] 1,000+
+[td] 8–12 weeks
+[td] T/T, L/C
+[h2] Chinese vs Japanese Harmonic Drive — What Gives?
+[p] Japanese Harmonic Drive AG (the original inventor, HQ Tokyo/Deutschland) still holds the tightest tolerances and longest fatigue life in the sub-1-arc-minute class, which is why aerospace and medical robots still default to it. For humanoid robots, collaborative arms and light industrial use, top Chinese brands (Leaderdrive, Laifual) now meet the same 1-arc-minute spec at 40–60% lower cost, which is why every major Chinese humanoid maker — Unitree, Fourier, AgiBot, UBTECH — uses them. Budget brands are fine for hobbyist and non-critical prototypes but will show backlash drift after a few thousand hours.
+[h2] Red Flags to Avoid
+[li] No English datasheet or no CAD model on the website.
+[li] Price more than 50% below Leaderdrive's quote for the same size — likely rebranded budget unit.
+[li] Refusing to send a sample for destructive testing.
+[li] Specifying only "high precision" without a concrete arc-minute number.
+[li] Alibaba store with < 3 years of trading history and no buyer reviews with photos.
+[h2] Related Reading
+[li] Chinese Harmonic Reducers vs Harmonic Drive AG: The Spec Showdown
+[li] Top Chinese Harmonic Drive Suppliers
+[li] Leaderdrive (Green Harmonic) — Company Profile
+[p] Last updated: September 2026. Prices are indicative street prices for standard models and vary by quantity, spec and FX. Always request a formal quote from the vendor.
