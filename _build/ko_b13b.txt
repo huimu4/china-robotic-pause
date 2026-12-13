@@ -1,0 +1,72 @@
+================================================================================
+FILE: robot-startup-funding.html
+TITLE: How China's Robot Startups Raise Hundreds of Millions
+DESC: More than 100 billion yuan poured into China's humanoid-robot startups in two years.
+[h1] Inside the Money
+[p] More than ¥100 billion poured into China's humanoid-robot startups in two years. Some raised fortunes before shipping a product at scale. Here's how the money works — and where it's heading.
+[p] The easiest way to understand China's robotics boom is to follow the money. In the two years since Tesla's Optimus reveal lit the fuse, more than ¥100 billion has poured into humanoid robotics in China alone. The result is a funding landscape unlike anything the hardware world has seen — startups raising hundreds of millions of yuan before their products leave the lab.
+[h2] The record-setter: Agibot
+[p] Shanghai's Agibot, founded in 2023 by Huawei "genius" Peng Zhihui, is the purest example. It reached a 15-billion-yuan valuation in three years — through 10 financing rounds and more than 50 investors. It then overtook Unitree in H1 2026 humanoid shipments and launched a Hong Kong IPO. Few startups anywhere have raised so much, so fast, on such a young product line.
+[h2] The regional giant: EngineAI
+[p] Shenzhen's EngineAI shows how capital flows beyond the coastal hubs. It shot to a 10-billion-yuan valuation on the back of its viral T800 humanoid, then closed a US$200 million Series B in 2026 led by a Hennan fund and Luxshare — a sign that local governments and supply-chain giants are co-investing in the next champions.
+[h2] The model-first valuation: AI² Robotics
+[p] AI² Robotics (智平方) flipped the script by selling investors on software. Founder Guo Yandong's bet on end-to-end vision-language-action models lifted the company's valuation above 20 billion yuan — reportedly making it the first embodied-AI unicorn in the Greater Bay Area.
+[h2] The new wave: student founders, six-figure checks
+[p] Then there is the newer generation. LiberAI, founded by a Tsinghua PhD student in 2025, raised nearly 500 million yuan in six months from Sequoia China, Meituan, Shunwei and ZhenFund — before its banana-peeling demo stunned the industry. OriginFlow, a 26-year-old founder's data-layer startup, raised 500 million yuan in five months. Booster Robotics closed nearly 1 billion yuan in 2026 funding. The average AI-founder age in China has dropped to 29.
+[p] The logic behind the frenzy: investors are betting on a single milestone — a humanoid that can work an eight-hour factory shift at a price below a human worker. If and when that machine arrives, the market is potentially enormous. The problem: too many startups chasing one prize.
+[h2] Where the money is going
+[p] The industry now calls 2026 the "year of mass production" — but also the year of consolidation. The capital that once spread across more than 47 startups is concentrating on five to eight leaders. The shakeout is a feature, not a bug: in the funding frenzy, the winners are separating from the field. The question is which of the seven companies in our humanoid race guide will be left standing.
+[h2] Related reading
+[h3] The Humanoid Robot Race
+[p] The seven companies the money is betting on — profiles and trajectories.
+[h3] Founders & Key Figures
+[p] Peng Zhihui, Guo Yandong, Cheng Hao and the 20-something PhDs raising hundreds of millions.
+[h3] Companies & Startups
+[p] The full landscape behind the funding — who's raising, who's shipping.
+[h3] Company official sites
+[p] Unitree ↗ · Agibot ↗ · EngineAI ↗
+[h2] More analysis
+[h3] Watch the money move
+[p] New rounds close weekly in China's robotics scene. This site tracks the winners as the race evolves.
+================================================================================
+FILE: tencent-robotics-fullstack-2026.html
+TITLE: Tencent Robotics: Full-Stack AI Without a Body
+DESC: Tencent Robotics X: from Max quadruped and TRX-Hand dexterous hand to Tairos platform, Hy-Embodied open models (Apache 2.0) and the WAIC 2026 full-stack embodied-intelligence debut. No humanoid of its own — instead the 'titanium screw' of China's robot industry: models, cloud, simulation, plus strategic stakes (Unitree, Linjiedian).
+[h1] Tencent's Robot Playbook: Full-Stack Embodied AI Without Building the Body
+[p] Every Chinese internet giant is courting robotics. ByteDance, Alibaba and Meituan invest. Huawei builds the full stack, Xiaomi and BYD cast humanoids. Tencent — through Robotics X, the Tairos platform, open Hy-Embodied models and a cloud three-tier stack — is trying a different seat: the "titanium screw" (Tairos) of China's robot industry. No humanoid of its own; instead models, simulation, data tools, cloud infrastructure and carefully chosen upstream stakes.
+[h2] 1. The seat Tencent chose
+[p] China's tech giants split three ways on robotics. Pure investors: ByteDance, Alibaba and Meituan hold stakes across the sector (Unitree, AgiBot, 1X-parallel startups and data companies). Full-stack builders: Huawei spans chips-to-apps; Xiaomi and BYD cast their own humanoids. Tencent: platform, models, cloud — and a research lab that deliberately never commercialized its own body. Zhang Zhengyou frames the goal as "from disembodied intelligence toward embodied, from split modules toward an integrated closed loop," with each capability "tested in a continuous loop of perception, physical interaction and action."
+[h2] 2. Eight years of Robotics X
+[li] 2018: Robotics X founded in Shenzhen under Tencent's TEG, alongside Tencent AI Lab, led by Zhang Zhengyou (the computer-vision researcher known for the Zhang camera-calibration method).
+[li] 2023: self-developed TRX-Hand (3- and 5-finger) and TRX-Arm — a breakout in dexterous manipulation.
+[li] 2024: fifth-generation human-environment robot Xiaowu ("Little Five"), a wheeled-legged compound robot integrating tactile perception and safe interaction.
+[li] 2025: with Futian Lab, launch of Tairos ("titanium screw"), China's first modular embodied-AI software platform offering LLMs, development tools and data services; first partner cohort: Dobot (越疆), Leju (乐聚), Paxi (帕西尼), DST (擎朗), EngineAI (众擎), Unitree (宇树).
+[li] 2026: open-sourced Hy-Embodied-0.5-X with the Hunyuan team (Apr); full-stack embodied-intelligence debut at WAIC 2026 (Jul 17-20).
+[h2] 3. The hardware line: research, not products
+[p] Robotics X's bodies are demonstration platforms that validate the software stack. The latest showpiece at WAIC 2026 was Xiaoliu ("Little Six"), a cable-driven dual-arm masseur that became one of the show's viral attractions: force, tactile and vision sensing at ~1-2ms touch latency and ~15-30ms vision latency, with reinforcement learning reproducing a TCM practitioner's hand techniques and adjusting force to muscle stiffness — a "sense, reason, act" showcase rather than a sellable product. The lesson Tencent draws: the hard problem is the tight perception-action loop, and that is a software-and-data problem at heart.
+[h2] 4. The model matrix: Hy-Embodied, open under Apache 2.0
+[p] At WAIC 2026 Tencent split robot intelligence into three cooperating foundation models, jointly built by the Hunyuan (Hy) team and Robotics X, all released under Apache License 2.0:
+[li] Hy-Embodied-VLM-1.0 (perception): language-vision-spatial joint understanding; delivers performance comparable with the previous flagship model at one-tenth the compute.
+[li] Hy-Embodied-RxBrain-1.0 (reasoning/planning): Tencent's first model to couple text reasoning with visual imagination in a continuous cognitive sequence — the robot's "left brain."
+[li] Hy-Embodied-VLA-0.5 (action): trained on 10,000+ hours of high-quality (largely handheld human) data, unifying vision, language and action for cross-embodiment deployment.
+[p] The openness is deliberate and unusual for a Chinese platform company: at a time when rivals keep robot policies behind partner agreements, Tencent shipped weights plus a 2,000+ hour slice of handheld data under a permissive license — and separately, the Hunyuan Hy3 LLM (released Jul 6, 2026) topped OpenRouter's global usage leaderboard within a week (+68× API calls vs Hy2), giving the embodied line a strong foundation-model sibling.
+[h2] 5. Tairos: the "titanium screw" and the cloud stack
+[p] Tairos — named as the tiny screw that holds a robot together — is Tencent's answer to "every robot maker is rebuilding the same brain." It modularizes the stack: a multi-modal perception model ("right brain"), a planning LLM ("left brain") and a perception-action joint model ("cerebellum"), exposed through standardized APIs and an SDK, with cloud services (simulation, data platform, dev tools) on top. WAIC 2026 added TairosAgent — an embodied-native agent framework with a hardware abstraction layer (HAL) so skills port across robot morphologies — and Apexio, an always-on embodied agent; the cloud side runs on Isaac Sim with 62 object classes and 20 interaction animations, plus Genesis-Scene 3D asset generation from Tencent Games. Tencent Cloud's three-tier embodied architecture (compute, model service, perception-interaction) and the industry-first Embodied-AI-as-a-Service (EaaS) complete the picture: "from model to body to application" in one rental pipeline.
+[h2] 6. Go-to-market: partners first, then upstream stakes
+[li] Unitree. In January 2026 Robotics X signed a strategic partnership with Unitree, providing planning and perception models via SDK/cloud; the pair's G1 robot now runs guided tours at the Dunhuang Mogao Grottoes digital exhibition center (and at a Shanghai law firm's global HQ showroom) — real deployments, not demos.
+[li] Ecosystem. Dobot's X-Trainer arm "cooks on voice" via Tairos; EngineAI's PM01 appears in the Shenzhen Shangye Upperhills robot retail flagship; partners span Leju, Paxi, DST and more, with a strategic framework with Xuhui district (Shanghai) for embodied-AI industry clustering.
+[li] Upstream stake. In May 2026, Tencent (via Shanghai Qishan Investment) and Baidu took shares in Linjiedian (临界点创新), the dexterous-hand company spun out of AgiBot in January 2026 — maker of the flagship tendon-driven OmniHand 3 Ultra-T (22+3 DoF, 500g hand, 1,000N tendon force, 0.3s open-close) and the world's smallest mass-produced hand, OmniHand 3 Lite. Dexterous hands are the industry's hardest "chokepoint" component; Tencent's bet mirrors its platform logic — own the enabling layer.
+[h2] 7. Reading the play: why Tencent is right (and where it's not)
+[p] The case for Tencent's seat: bodies are commoditizing fast (Unitree, EngineAI, AgiBot and 100+ Chinese builders; 55%+ domestic share in industrial robots, price wars everywhere), while models, simulation and data pipelines remain scarce and recurring-revenue-rich. Open-weight models lower the adoption barrier, which is exactly what a platform wants. The cloud pitch (EaaS, TI-ONE, HAI, TRRO remote teleoperation, TRTC real-time audio-video) monetizes the same AI wave as enterprise agents, but with a physical-world attach.
+[p] The open questions are real: Hy-Embodied's headline claims are vendor-reported on Tencent's own benchmarks (RoboTwin 2.0 and a 38-benchmark VLM suite) — independent reproduction on external leaderboards isn't public yet; RxBrain-1.0's benchmark and parts of its code were still "forthcoming" at release; the 10,000+ demonstration hours are largely handheld human data that must cross the sim-to-real gap; cross-embodiment validation so far covers a handful of arms (JAKA K1, Astribot S1, Dobot X-Trainer), not the full partner fleet; and Xiaoliu, the most memorable artifact, is a curated showcase not tied to a released checkpoint. Tencent also holds no equity control over any volume humanoid maker — its value capture depends on partners staying on the platform rather than verticalizing (the way Unitree, with its own models and capital, might). In the end, the "titanium screw" thesis is a bet on fragmentation: as long as China's robot market stays a crowded, heterogeneous field, the platform layer wins; the moment one body maker consolidates end-to-end, the screw gets commoditized too.
+[h2] Frequently asked questions
+[h3] Does Tencent build its own humanoid robots?
+[p] No. Robotics X builds research platforms (Max, Ollie, TRX-Hand, Xiaowu/Xiaoliu) but commercializes software: open Hy-Embodied models, the Tairos platform and Tencent Cloud infrastructure — "the titanium screw" of China's robot industry.
+[h3] What did Tencent release at WAIC 2026 for robotics?
+[p] A full-stack debut: Hy-Embodied model matrix (VLM-1.0, RxBrain-1.0, VLA-0.5; Apache 2.0), TairosAgent framework, Apexio agent, upgraded Tairos, and Tencent Cloud's embodied three-tier stack plus EaaS.
+[h3] How does Tencent's strategy compare with other giants?
+[p] Not Huawei (full-stack hardware) or Xiaomi/BYD (casting humanoids), nor pure investors like Alibaba/ByteDance/Meituan — Tencent combines platform+models+cloud with selective stakes (Unitree partnership; Linjiedian hand-maker investment with Baidu).
+[h3] Why is the dexterous hand critical to Tencent's bet?
+[p] Hands are the hardest chokepoint component in humanoid supply chains. Tencent built TRX-Hand in 2023 and, in May 2026, invested in AgiBot's spun-out hand unit Linjiedian alongside Baidu — an upstream stake that mirrors its platform logic.
+[p] Related reading: China's humanoid robot race · The embodied-AI data-collection business · AgiBot Innovation Day 2026 · China's robot funding heat map 2026 · China's companion robots.
+[p] Sources: Tencent Robotics X official site; Tencent Newsroom — "Tencent Unveils Full-Stack Embodied Intelligence Solution; ADP 4.0 Launches Globally at WAIC 2026" (Jul 20, 2026); CNR (央广网) — WAIC 2026 Tencent embodied full-stack (Jul 19, 2026); China Daily — Tencent AI Buddy at WAIC (Jul 18, 2026); Tencent Cloud — Tairos launch announcement (Jul 27, 2025); tairos.tencent.com platform page (accessed Nov 2026); AI Wiki — Hy-Embodied technical review (Jul 23, 2026); aibangbots — Tencent/Baidu invest in Linjiedian (May 11, 2026).
