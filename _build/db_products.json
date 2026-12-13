@@ -1,0 +1,1067 @@
+[
+ {
+  "slug": "product-agibot-a2",
+  "title": "AgiBot A2 (Yuanzheng) Humanoid Robot Specs & Supply-Chain | China Robotics Insider",
+  "desc": "Full specifications for AgiBot A2 (Yuanzheng) humanoid robot: dexterous hands, actuators, sensors, release date, pricing and comparison vs Unitree G1.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "AgiBot A2 (Yuanzheng) Humanoid Robot",
+  "lede": "AgiBot A2, codenamed Yuanzheng (远征), is the second-generation full-size humanoid from AgiBot with self-developed dexterous hands.",
+  "chips": [
+   "AgiBot (智元)",
+   "Product"
+  ],
+  "cn": "AgiBot (智元)",
+  "subtitle": "AgiBot A2 (Yuanzheng) Humanoid Robot",
+  "official": "https://www.agibot.com",
+  "img": "../assets/products/agibot-a2.webp",
+  "img_alt": "AgiBot A2 (Yuanzheng) Humanoid Robot",
+  "fig": "AgiBot A2 (Yuanzheng) Humanoid Robot — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "AgiBot A2 is AgiBot's second-generation full-size humanoid platform, targeting industrial inspection, factory logistics and embodied-AI research.",
+     "It is notable for its self-developed dexterous hand with high degrees of freedom, enabling fine manipulation tasks most competing humanoids cannot perform.",
+     "The company, founded by former Huawei genius-scholar Peng Zhihui, shipped ~8,400 humanoids in H1 2026 — the most in the world."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Degrees of Freedom",
+        "44+ DOF (incl. dexterous hands)"
+       ],
+       [
+        "Height",
+        "Approx 170 cm"
+       ],
+       [
+        "Weight",
+        "Approx 55 kg"
+       ],
+       [
+        "Walking Speed",
+        "Up to 1.5 m/s"
+       ],
+       [
+        "Payload",
+        "Approx 10 kg per arm"
+       ],
+       [
+        "Battery Life",
+        "Approx 2 hours"
+       ],
+       [
+        "Release Date",
+        "2025"
+       ],
+       [
+        "Pricing",
+        "Enterprise quotation"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "Self-developed high-torque rotary joint actuators for lower body.",
+     "Integrated linear actuators for upper body and arm joints.",
+     "Self-developed multi-finger dexterous hand with tactile sensing.",
+     "Depth camera + LiDAR + IMU + joint torque sensors."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "AgiBot vertically integrates key actuators and dexterous-hand production in-house.",
+     "Reducer components sourced from domestic suppliers including Leaderdrive (Green Harmonic).",
+     "Battery packs use domestic lithium-ion cells; compute uses Chinese AI chip solutions."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Compared with Unitree G1, AgiBot A2 is taller, heavier and carries more DOF — particularly in the hands — making it stronger at manipulation. Versus Tesla Optimus, A2 is already in limited commercial deployment in Chinese factories."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "AgiBot Profile",
+     "Unitree G1 Spec Sheet",
+     "Kepler Robotics Profile",
+     "Astribot Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-astribot-s1",
+  "title": "Astribot S1 Robot Specs — 10 m/s Dexterous Manipulation | China Robotics Insider",
+  "desc": "Astribot S1 desktop dual-arm robot specs: 10 m/s end-effector speed, 50+ DOF, dexterous manipulation and comparison with humanoid hands.",
+  "kicker": "Database · Manipulation Product",
+  "h1": "Astribot S1",
+  "lede": "Astribot S1 is a desktop dual-arm robot with 10 m/s end-effector speed — one of the fastest and most dexterous manipulation platforms in the world.",
+  "chips": [
+   "Astribot (星尘智能)",
+   "Product"
+  ],
+  "cn": "Astribot (星尘智能)",
+  "subtitle": "Astribot S1",
+  "official": "",
+  "img": "../assets/products/astribot-s1.webp",
+  "img_alt": "Astribot S1",
+  "fig": "Astribot S1 — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "S1 is Astribot's flagship manipulation robot, unveiled in 2024, built on the team's experience from Tencent Robotics X Lab.",
+     "It demonstrated tasks from folding clothes and writing calligraphy to assembling objects — at human or superhuman speed.",
+     "The 10 m/s end-effector speed is among the fastest ever shown in a commercial-grade manipulation robot."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "End-effector Speed",
+        "Up to 10 m/s"
+       ],
+       [
+        "Degrees of Freedom",
+        "50+ DOF (dual arms + hands)"
+       ],
+       [
+        "Payload",
+        "Dual-arm manipulation"
+       ],
+       [
+        "Form",
+        "Desktop dual-arm (wheeled base variant)"
+       ],
+       [
+        "Origin",
+        "Shenzhen, founded by ex-Tencent Robotics X engineers"
+       ],
+       [
+        "Release Date",
+        "2024"
+       ],
+       [
+        "Pricing",
+        "Enterprise / research quotation"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-speed joint actuators enabling 10 m/s end-effector motion.",
+     "Force-torque sensing for delicate manipulation.",
+     "Camera + depth perception with learning-based control."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "Astribot vertically integrates arm and hand actuation in-house.",
+     "Shenzhen component ecosystem for motors, reducers and sensors.",
+     "Part of the broader embodied-AI data flywheel in China."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Versus humanoid platforms, Astribot S1 gives up locomotion for a wheeled, desktop-accessible arm with unmatched speed and dexterity. It competes with a new wave of Chinese 'embodied AI' manipulation robots such as LiberAI's two-arm demo."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Astribot Profile",
+     "AgiBot A2 Spec Sheet",
+     "Deep Robotics Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-ecovacs-deebot",
+  "title": "Ecovacs Deebot Robot Vacuum Specs & Features | China Robotics Insider",
+  "desc": "Ecovacs Deebot X-series robot vacuum specs, mopping, AI obstacle avoidance, pricing and why Ecovacs rules the home robot market.",
+  "kicker": "Database · Consumer Robot",
+  "h1": "Ecovacs Deebot",
+  "lede": "Ecovacs Deebot is the robot vacuum that put Chinese home robotics on the global map — a category creator since 2006.",
+  "chips": [
+   "Ecovacs (科沃斯)",
+   "Product"
+  ],
+  "cn": "Ecovacs (科沃斯)",
+  "subtitle": "Ecovacs Deebot",
+  "official": "https://www.ecovacs.com",
+  "img": "../assets/products/ecovacs-deebot.webp",
+  "img_alt": "Ecovacs Deebot",
+  "fig": "Ecovacs Deebot — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "Ecovacs created the first mass-market robot vacuum in China and has shipped tens of millions of units worldwide.",
+     "Deebot X-series models combine laser navigation, self-cleaning mopping and AI obstacle avoidance.",
+     "Ecovacs also makes commercial robots and robot lawn mowers, making it the broadest home-robotics brand in the world."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Category",
+        "Robot vacuum & mop"
+       ],
+       [
+        "Navigation",
+        "LiDAR + 3D structured light"
+       ],
+       [
+        "Mopping",
+        "Self-cleaning rotating mops (X-series)"
+       ],
+       [
+        "Obstacle Avoidance",
+        "AI + dual cameras"
+       ],
+       [
+        "First Product",
+        "2006 (first mass-market Chinese robot vacuum)"
+       ],
+       [
+        "Pricing",
+        "From ~US$300"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-efficiency brushless suction motors.",
+     "Self-cleaning rotating mop modules with pressure sensing.",
+     "LiDAR + camera + inertial navigation fusion."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "Ecovacs integrates most of its stack in Suzhou, from motors to software.",
+     "Batteries, sensors from China's mature consumer electronics chain.",
+     "Vertical integration keeps costs down at global volume."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Versus Roborock and Narwal, Ecovacs was first to market and retains the broadest product line. Its strength is software and app ecosystem; Roborock counters with stronger hardware specs per dollar."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Ecovacs Profile",
+     "Roborock S8 Spec Sheet",
+     "Roborock Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-engineai-t800",
+  "title": "EngineAI T800 Humanoid Robot Specs & Supply-Chain | China Robotics Insider",
+  "desc": "EngineAI T800 full-size humanoid specs, actuators, sensors, pricing and comparison with Unitree G1 and Kepler K2.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "EngineAI T800",
+  "lede": "EngineAI T800 is a full-size humanoid from Shenzhen's EngineAI — the showman robot known for dancing, football and a viral kick.",
+  "chips": [
+   "EngineAI (众擎)",
+   "Product"
+  ],
+  "cn": "EngineAI (众擎)",
+  "subtitle": "EngineAI T800",
+  "official": "https://www.engineai.com.cn",
+  "img": "../assets/products/engineai-t800.webp",
+  "img_alt": "EngineAI T800",
+  "fig": "EngineAI T800 — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "T800 is the flagship of EngineAI's ladder of T800 (general), SA02 (commercial) and PM01 (research) humanoids.",
+     "It gained global attention for agility stunts — dancing, playing football and even kicking its own founder in a viral demo.",
+     "EngineAI is one of the fastest-scaling Chinese humanoid startups, founded in 2023 in Shenzhen."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Height",
+        "Approx 173 cm"
+       ],
+       [
+        "Weight",
+        "Approx 57 kg"
+       ],
+       [
+        "Degrees of Freedom",
+        "Full-body humanoid DOF"
+       ],
+       [
+        "Mobility",
+        "Biped walking, running, dynamic agility"
+       ],
+       [
+        "Models",
+        "T800 (general), SA02 (commercial), PM01 (research)"
+       ],
+       [
+        "Release Date",
+        "2024"
+       ],
+       [
+        "Pricing",
+        "Enterprise / research quotation"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-torque joint actuators tuned for dynamic agility.",
+     "Force-sensitive actuation for balance and impact resilience.",
+     "Vision + IMU perception for locomotion and interaction."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "EngineAI designs its own core actuators in Shenzhen.",
+     "Reducer and sensor supply draws on China's humanoid component ecosystem (Zhongding, Leaderdrive).",
+     "Beneficiary of Shenzhen's humanoid industry support policies."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Versus Unitree G1, T800 is a full-size machine positioned for commercial and showcase roles rather than low-cost research volume. Its PM01 smaller sibling competes directly with G1's budget segment."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "EngineAI Profile",
+     "Unitree G1 Spec Sheet",
+     "Kepler Robotics Profile",
+     "LimX Dynamics Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-kepler-k2",
+  "title": "Kepler K2 Humanoid Robot Specs & Supply-Chain | China Robotics Insider",
+  "desc": "Kepler K2 full-size humanoid robot specs, actuators, industrial deployment plans, pricing and comparison with Unitree G1.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "Kepler K2",
+  "lede": "Kepler K2 is a full-size humanoid from Shanghai's Kepler Robotics, targeting industrial deployment at competitive cost.",
+  "chips": [
+   "Kepler Robotics (开普勒)",
+   "Product"
+  ],
+  "cn": "Kepler Robotics (开普勒)",
+  "subtitle": "Kepler K2",
+  "official": "",
+  "img": "../assets/products/kepler-k2.webp",
+  "img_alt": "Kepler K2",
+  "fig": "Kepler K2 — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "Kepler builds full-size humanoids aimed at industrial and logistics tasks, with the K2 as its flagship.",
+     "The company emerged as one of the few Chinese startups targeting sub-US$30,000 full-size humanoids.",
+     "K2 is positioned to compete directly with Unitree G1 on price while offering a taller, heavier form factor."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Height",
+        "Approx 175 cm"
+       ],
+       [
+        "Weight",
+        "Approx 80 kg"
+       ],
+       [
+        "Degrees of Freedom",
+        "Full-body humanoid DOF"
+       ],
+       [
+        "Mobility",
+        "Biped walking with industrial payload"
+       ],
+       [
+        "Target",
+        "Industrial, logistics, warehouse"
+       ],
+       [
+        "Release Date",
+        "2024"
+       ],
+       [
+        "Pricing",
+        "Targeted sub-US$30,000 class"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-torque joint actuators for full-size payloads.",
+     "Modular limb design for serviceability.",
+     "Vision + IMU perception with industrial focus."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "Kepler sources components across China's humanoid supply chain.",
+     "Beneficiary of Shanghai's embodied-AI industry cluster and funds.",
+     "Reducers and actuators from domestic suppliers including Leaderdrive."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Versus Unitree G1, Kepler K2 is taller and heavier, closer in role to AgiBot A2 and EngineAI T800 — but targets a lower price than full-size rivals to compete with G1's volume play."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Kepler Robotics Profile",
+     "Unitree G1 Spec Sheet",
+     "EngineAI T800 Spec Sheet",
+     "AgiBot Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-limx-cl1",
+  "title": "LimX Dynamics CL-1 Humanoid Robot Specs | China Robotics Insider",
+  "desc": "LimX Dynamics CL-1 full-size humanoid specs, actuators, sensors and comparison with Unitree G1 and Kepler K2.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "LimX Dynamics CL-1",
+  "lede": "LimX Dynamics CL-1 is a full-size humanoid from Shenzhen, built on the company's strong quadruped-leg foundation.",
+  "chips": [
+   "LimX Dynamics (逐际动力)",
+   "Product"
+  ],
+  "cn": "LimX Dynamics (逐际动力)",
+  "subtitle": "LimX Dynamics CL-1",
+  "official": "",
+  "img": "../assets/products/limx-cl1.webp",
+  "img_alt": "LimX Dynamics CL-1",
+  "fig": "LimX Dynamics CL-1 — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "CL-1 is LimX's full-size humanoid, announced in 2024, developed from the company's quadruped and wheeled-leg robots.",
+     "LimX is known for aggressive gait engineering — its humanoid has demonstrated dynamic walking and stair climbing.",
+     "The company, founded by ex-ETH and ex-Carnegie Mellon robotics engineers, targets whole-body locomotion research and industrial roles."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Height",
+        "Approx 170 cm"
+       ],
+       [
+        "Weight",
+        "Approx 55 kg"
+       ],
+       [
+        "Degrees of Freedom",
+        "Full-body humanoid DOF"
+       ],
+       [
+        "Mobility",
+        "Dynamic biped walking, stair climbing"
+       ],
+       [
+        "Origin",
+        "Spin-off of quadruped platform"
+       ],
+       [
+        "Release Date",
+        "2024"
+       ],
+       [
+        "Pricing",
+        "Research / enterprise quotation"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-power density actuators inherited from LimX's quadruped line.",
+     "Force-sensitive whole-body control for dynamic balance.",
+     "Vision + IMU perception stack."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "LimX self-develops key locomotion algorithms and actuator control.",
+     "Shenzhen-based, drawing on the local humanoid component cluster.",
+     "Reducers from domestic suppliers including Leaderdrive."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Versus Unitree G1, CL-1 is a full-size machine emphasizing locomotion research and industrial trials rather than low-cost volume. It competes with Kepler K2 and EngineAI T800 in the full-size segment."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "LimX Dynamics Profile",
+     "Unitree G1 Spec Sheet",
+     "Kepler Robotics Profile",
+     "EngineAI Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-roborock-s8",
+  "title": "Roborock S8 Robot Vacuum Specs & Features | China Robotics Insider",
+  "desc": "Roborock S8 robot vacuum specs, dual rubber brushes, self-emptying dock, obstacle avoidance, pricing and comparison with Ecovacs.",
+  "kicker": "Database · Consumer Robot",
+  "h1": "Roborock S8",
+  "lede": "Roborock S8 is a flagship robot vacuum from the company that turned hardware specs into a global home-robotics brand.",
+  "chips": [
+   "Roborock (石头科技)",
+   "Product"
+  ],
+  "cn": "Roborock (石头科技)",
+  "subtitle": "Roborock S8",
+  "official": "https://www.roborock.com",
+  "img": "../assets/products/roborock-s8.webp",
+  "img_alt": "Roborock S8",
+  "fig": "Roborock S8 — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "Roborock started as a Xiaomi ecosystem company in 2014 and became an independent global brand, known for best-in-class hardware.",
+     "The S8 series pairs dual rubber brushes, strong suction and self-emptying docks with advanced obstacle avoidance.",
+     "Roborock consistently ranks among the highest-selling robot vacuums in Europe and North America."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Category",
+        "Robot vacuum & mop"
+       ],
+       [
+        "Suction",
+        "Up to 8000 Pa class (flagship)"
+       ],
+       [
+        "Brushes",
+        "Dual counter-rotating rubber brushes"
+       ],
+       [
+        "Dock",
+        "Self-emptying + self-washing mop dock"
+       ],
+       [
+        "Obstacle Avoidance",
+        "3D structured light + RGB camera"
+       ],
+       [
+        "Pricing",
+        "From ~US$400"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-efficiency brushless motors with strong suction.",
+     "VibraRise / spinning mop modules with lifting.",
+     "LiDAR + 3D structured light navigation."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "Roborock designs core components in-house, from motors to the docking station.",
+     "Manufacturing and supply chain in Shenzhen / China's consumer electronics cluster.",
+     "App and software stack developed in-house in Beijing."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Versus Ecovacs, Roborock is the hardware-specs challenger with stronger suction and brushes per dollar; Ecovacs counters with a broader line and earlier brand presence. Both dominate the global premium segment."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Roborock Profile",
+     "Ecovacs Deebot Spec Sheet",
+     "Ecovacs Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-ubtech-walker-s",
+  "title": "UBTECH Walker S Humanoid Robot Specs & Supply-Chain | China Robotics Insider",
+  "desc": "UBTECH Walker S / S1 industrial humanoid specs, sensors, deployment in car factories, pricing and comparison with Unitree G1 and Tesla Optimus.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "UBTECH Walker S / S1",
+  "lede": "UBTECH Walker S is the world's first humanoid to work real shifts in real factories — collaborating on automotive assembly lines.",
+  "chips": [
+   "UBTECH Robotics (优必选)",
+   "Product"
+  ],
+  "cn": "UBTECH Robotics (优必选)",
+  "subtitle": "UBTECH Walker S / S1",
+  "official": "https://www.ubtrobot.com",
+  "img": "../assets/products/ubtech-walker.webp",
+  "img_alt": "UBTECH Walker S / S1",
+  "fig": "UBTECH Walker S / S1 — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "Walker S is UBTECH's industrial humanoid, first shown in 2023, with the Walker S1 refining it for factory use.",
+     "It is one of the first humanoids to complete real shifts on automotive assembly lines, working alongside human workers.",
+     "UBTECH — the world's first listed humanoid company (HKEX, 2023) — raised its 2026 Walker S target to 5,000 units."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Degrees of Freedom",
+        "42 DOF (Walker S1)"
+       ],
+       [
+        "Height",
+        "Approx 170 cm"
+       ],
+       [
+        "Weight",
+        "Approx 76 kg"
+       ],
+       [
+        "Hands",
+        "Dexterous hands for part handling and tool use"
+       ],
+       [
+        "Deployment",
+        "Automotive assembly, logistics"
+       ],
+       [
+        "Release Date",
+        "2023 (Walker S), 2024 (S1)"
+       ],
+       [
+        "Pricing",
+        "Enterprise quotation"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-torque joint actuators with precise force control.",
+     "Multi-finger dexterous hands for gripping automotive parts.",
+     "Vision + LiDAR + IMU perception for human-robot collaboration."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "UBTECH vertically integrates core components including its own servo drives.",
+     "Harmonic reducers sourced from domestic suppliers including Leaderdrive (Green Harmonic).",
+     "Deployment backed by partnerships with major Chinese automakers."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Versus Unitree G1, Walker S is a heavier, full-size industrial machine targeting factory shifts rather than research labs. Versus Tesla Optimus, Walker S has already achieved real commercial deployments in Chinese factories."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "UBTECH Robotics Profile",
+     "Unitree G1 Spec Sheet",
+     "Fourier Intelligence Profile",
+     "EngineAI Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-unitree-g1",
+  "title": "Unitree G1 Humanoid Robot Specs & Supply-Chain | China Robotics Insider",
+  "desc": "Full specifications for Unitree G1 humanoid robot: 23 DOF body, 12-DOF hands, 127 cm / 35 kg, US$16,000-class pricing, sensors and comparison vs Tesla Optimus.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "Unitree G1 Humanoid Robot",
+  "lede": "Unitree G1 is the compact, cost-engineered humanoid that became the world's best-selling humanoid robot — built for research labs, developers and early commercial use.",
+  "chips": [
+   "Unitree Robotics",
+   "Product"
+  ],
+  "cn": "Unitree Robotics",
+  "subtitle": "Unitree G1 Humanoid Robot",
+  "official": "https://www.unitree.com",
+  "img": "../assets/products/unitree-g1.webp",
+  "img_alt": "Unitree G1 Humanoid Robot",
+  "fig": "Unitree G1 Humanoid Robot — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "Unitree G1 is Unitree's mass-oriented humanoid platform, targeting research laboratories, enterprise customers and embodied-AI developers.",
+     "It inherits actuator technology from Unitree's quadruped robots and supports whole-body motion control and dexterous manipulation.",
+     "Positioned as a low-cost alternative to full-size humanoids, G1 is the most-shipped humanoid robot line in the world."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Degrees of Freedom",
+        "23 in body + 12-DOF three-finger hands"
+       ],
+       [
+        "Height",
+        "Approx 127 cm (4 ft 2 in)"
+       ],
+       [
+        "Weight",
+        "Approx 35 kg (77 lb)"
+       ],
+       [
+        "Walking Speed",
+        "Up to ~2 m/s"
+       ],
+       [
+        "Joints",
+        "Unitree M107 joint motors, high torque density"
+       ],
+       [
+        "Sensors",
+        "3D LiDAR, depth cameras, IMU"
+       ],
+       [
+        "Battery",
+        "Swappable, ~2-hour typical operation"
+       ],
+       [
+        "Release Date",
+        "2024"
+       ],
+       [
+        "Pricing",
+        "From ~US$16,000 (education/reference config)"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "Unitree M107 high-torque joint motors with field-serviceable modular design.",
+     "Force-torque sensing at key joints for whole-body control.",
+     "3D LiDAR + depth cameras + IMU for balance and perception."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "Core joint motors and drive units are self-developed by Unitree.",
+     "Key reducer components sourced from domestic Chinese suppliers including Leaderdrive (Green Harmonic).",
+     "Battery and compute follow consumer-electronics cost discipline — the core of G1's pricing advantage."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Compared with Tesla Optimus and Figure-01, Unitree G1 focuses on cost, agility and research-friendly openness rather than full-size factory automation. It competes with Kepler K2 and EngineAI's smaller models at the budget end of the market."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Unitree Robotics Profile",
+     "Unitree H1 Spec Sheet",
+     "AgiBot A2 Spec Sheet",
+     "Kepler Robotics Profile",
+     "LimX Dynamics Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-unitree-go2",
+  "title": "Unitree Go2 Robot Dog Specs & Pricing | China Robotics Insider",
+  "desc": "Unitree Go2 quadruped robot dog specs, payload, battery, pricing and why it became the world's best-selling robot dog.",
+  "kicker": "Database · Quadruped Product",
+  "h1": "Unitree Go2 Robot Dog",
+  "lede": "Unitree Go2 is the world's best-selling quadruped robot — a low-cost, high-volume proof that Chinese robotics can ship hardware at scale.",
+  "chips": [
+   "Unitree Robotics",
+   "Product"
+  ],
+  "cn": "Unitree Robotics",
+  "subtitle": "Unitree Go2 Robot Dog",
+  "official": "https://www.unitree.com",
+  "img": "../assets/products/unitree-go2.webp",
+  "img_alt": "Unitree Go2 Robot Dog",
+  "fig": "Unitree Go2 Robot Dog — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "The Go2 is Unitree's mass-market quadruped, following the Go1 — the first robot dog to be sold in volume.",
+     "It became a global phenomenon, rented in fleets of 50+ for inspection, education and entertainment.",
+     "The heavier B2 industrial variant targets inspection, patrol and logistics."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Weight",
+        "Approx 15 kg (Go2)"
+       ],
+       [
+        "Payload",
+        "Approx 8-10 kg"
+       ],
+       [
+        "Speed",
+        "Up to ~5 m/s (running)"
+       ],
+       [
+        "Battery",
+        "Swappable, ~1-2 hours typical"
+       ],
+       [
+        "Sensors",
+        "LiDAR + depth cameras + IMU (Pro)"
+       ],
+       [
+        "Release Date",
+        "2023"
+       ],
+       [
+        "Pricing",
+        "Standard from ~US$1,600"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-torque direct-drive style joint modules from Unitree's own line.",
+     "Robust waterproof / dustproof body for outdoor use.",
+     "Optional 4G/5G teleop with app control."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "Unitree self-supplies its joint motors and controllers.",
+     "Battery and structural parts from the consumer electronics supply chain in Zhejiang.",
+     "Volume production is what makes sub-US$2,000 pricing possible."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "The Go2 faces competition from Deep Robotics' Lite3 and cheaper hobbyist quads, but dominates on price-performance. The B2 industrial variant competes with Boston Dynamics Spot at a fraction of the price."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Unitree Robotics Profile",
+     "Unitree G1 Spec Sheet",
+     "Deep Robotics Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-unitree-h1",
+  "title": "Unitree H1 Humanoid Robot Specs & Supply-Chain | China Robotics Insider",
+  "desc": "Unitree H1 full-size humanoid robot specs, joint actuators, sensor suite, release date, pricing, and benchmark against G1 and AgiBot A2.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "Unitree H1 Humanoid Robot",
+  "lede": "Unitree H1 is Unitree's first full-size general-purpose humanoid robot — a high-mobility platform known for record sprint speeds.",
+  "chips": [
+   "Unitree Robotics",
+   "Product"
+  ],
+  "cn": "Unitree Robotics",
+  "subtitle": "Unitree H1 Humanoid Robot",
+  "official": "https://www.unitree.com",
+  "img": "../assets/products/unitree-h1.webp",
+  "img_alt": "Unitree H1 Humanoid Robot",
+  "fig": "Unitree H1 Humanoid Robot — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "Unveiled in 2023, Unitree H1 is a high-mobility humanoid research platform.",
+     "It inherited Unitree's quadruped actuator technology stack, focusing on stable biped walking, push-recovery and whole-body motion control.",
+     "In 2026 the H1 was clocked sprinting at 10 m/s — near human record pace."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [],
+      "rows": [
+       [
+        "Degrees of Freedom",
+        "34 DOF"
+       ],
+       [
+        "Height",
+        "Approx 180 cm"
+       ],
+       [
+        "Weight",
+        "Approx 47 kg"
+       ],
+       [
+        "Walking Speed",
+        "Up to 1.5 m/s (sprint up to 10 m/s reported)"
+       ],
+       [
+        "Release Date",
+        "2023"
+       ],
+       [
+        "Pricing",
+        "High-end research quotation"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-torque self-developed quasi-direct-drive joint actuators.",
+     "Joint-level force-torque sensing for disturbance rejection.",
+     "Depth cameras, IMU and multi-point proprioceptive sensors."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "H1's core joint actuators are fully self-developed by Unitree.",
+     "Harmonic reducers sourced from domestic Chinese suppliers including Leaderdrive (Green Harmonic).",
+     "Onboard compute supports third-party AI acceleration hardware."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Versus Unitree G1: H1 is taller, larger and higher-torque but more expensive; G1 is compact and cost-optimized. Versus AgiBot A2: H1 excels at biped mobility while A2's strength lies in dexterous-hand manipulation."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Unitree Robotics Profile",
+     "Unitree G1 Spec Sheet",
+     "AgiBot A2 Spec Sheet",
+     "Kepler Robotics Profile"
+    ]
+   }
+  ]
+ }
+]

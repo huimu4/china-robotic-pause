@@ -1,0 +1,234 @@
+[
+ {
+  "slug": "product-unitree-g1",
+  "title": "Unitree G1 Humanoid Robot Specs & Supply-Chain | China Robotics Insider",
+  "desc": "Full specifications for Unitree G1 humanoid robot: 23 DOF body, 12-DOF hands, 127 cm / 35 kg, US$16,000-class pricing, sensors and comparison vs Tesla Optimus.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "Unitree G1 Humanoid Robot",
+  "lede": "Unitree G1 is the compact, cost-engineered humanoid that became the world's best-selling humanoid robot — built for research labs, developers and early commercial use.",
+  "chips": [
+   "Unitree Robotics",
+   "Product"
+  ],
+  "cn": "Unitree Robotics",
+  "subtitle": "Unitree G1 Humanoid Robot",
+  "official": "https://www.unitree.com",
+  "img": "../assets/products/unitree-g1.webp",
+  "img_alt": "Unitree G1 Humanoid Robot",
+  "fig": "Unitree G1 Humanoid Robot — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "Unitree G1 is Unitree's mass-oriented humanoid platform, targeting research laboratories, enterprise customers and embodied-AI developers.",
+     "It inherits actuator technology from Unitree's quadruped robots and supports whole-body motion control and dexterous manipulation.",
+     "Positioned as a low-cost alternative to full-size humanoids, G1 is the most-shipped humanoid robot line in the world."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [
+       "Degrees of Freedom",
+       "Height",
+       "Weight",
+       "Walking Speed",
+       "Joints",
+       "Sensors",
+       "Battery",
+       "Release Date",
+       "Pricing"
+      ],
+      "rows": []
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "Unitree M107 high-torque joint motors with field-serviceable modular design.",
+     "Force-torque sensing at key joints for whole-body control.",
+     "3D LiDAR + depth cameras + IMU for balance and perception."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "Core joint motors and drive units are self-developed by Unitree.",
+     "Key reducer components sourced from domestic Chinese suppliers including Leaderdrive (Green Harmonic).",
+     "Battery and compute follow consumer-electronics cost discipline — the core of G1's pricing advantage."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Compared with Tesla Optimus and Figure-01, Unitree G1 focuses on cost, agility and research-friendly openness rather than full-size factory automation. It competes with Kepler K2 and EngineAI's smaller models at the budget end of the market."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Unitree Robotics Profile",
+     "Unitree H1 Spec Sheet",
+     "AgiBot A2 Spec Sheet",
+     "Kepler Robotics Profile",
+     "LimX Dynamics Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-unitree-go2",
+  "title": "Unitree Go2 Robot Dog Specs & Pricing | China Robotics Insider",
+  "desc": "Unitree Go2 quadruped robot dog specs, payload, battery, pricing and why it became the world's best-selling robot dog.",
+  "kicker": "Database · Quadruped Product",
+  "h1": "Unitree Go2 Robot Dog",
+  "lede": "Unitree Go2 is the world's best-selling quadruped robot — a low-cost, high-volume proof that Chinese robotics can ship hardware at scale.",
+  "chips": [
+   "Unitree Robotics",
+   "Product"
+  ],
+  "cn": "Unitree Robotics",
+  "subtitle": "Unitree Go2 Robot Dog",
+  "official": "https://www.unitree.com",
+  "img": "../assets/products/unitree-go2.webp",
+  "img_alt": "Unitree Go2 Robot Dog",
+  "fig": "Unitree Go2 Robot Dog — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "The Go2 is Unitree's mass-market quadruped, following the Go1 — the first robot dog to be sold in volume.",
+     "It became a global phenomenon, rented in fleets of 50+ for inspection, education and entertainment.",
+     "The heavier B2 industrial variant targets inspection, patrol and logistics."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [
+       "Weight",
+       "Payload",
+       "Speed",
+       "Battery",
+       "Sensors",
+       "Release Date",
+       "Pricing"
+      ],
+      "rows": []
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "High-torque direct-drive style joint modules from Unitree's own line.",
+     "Robust waterproof / dustproof body for outdoor use.",
+     "Optional 4G/5G teleop with app control."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "Unitree self-supplies its joint motors and controllers.",
+     "Battery and structural parts from the consumer electronics supply chain in Zhejiang.",
+     "Volume production is what makes sub-US$2,000 pricing possible."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "The Go2 faces competition from Deep Robotics' Lite3 and cheaper hobbyist quads, but dominates on price-performance. The B2 industrial variant competes with Boston Dynamics Spot at a fraction of the price."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "Unitree Robotics Profile",
+     "Unitree G1 Spec Sheet",
+     "Deep Robotics Profile"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "product-agibot-a2",
+  "title": "AgiBot A2 (Yuanzheng) Humanoid Robot Specs & Supply-Chain | China Robotics Insider",
+  "desc": "Full specifications for AgiBot A2 (Yuanzheng) humanoid robot: dexterous hands, actuators, sensors, release date, pricing and comparison vs Unitree G1.",
+  "kicker": "Database · Humanoid Product",
+  "h1": "AgiBot A2 (Yuanzheng) Humanoid Robot",
+  "lede": "AgiBot A2, codenamed Yuanzheng (远征), is the second-generation full-size humanoid from AgiBot with self-developed dexterous hands.",
+  "chips": [
+   "AgiBot (智元)",
+   "Product"
+  ],
+  "cn": "AgiBot (智元)",
+  "subtitle": "AgiBot A2 (Yuanzheng) Humanoid Robot",
+  "official": "https://www.agibot.com",
+  "img": "../assets/products/agibot-a2.webp",
+  "img_alt": "AgiBot A2 (Yuanzheng) Humanoid Robot",
+  "fig": "AgiBot A2 (Yuanzheng) Humanoid Robot — China Robotics Insider product profile",
+  "sections": [
+   {
+    "h2": "Overview",
+    "ul": [
+     "AgiBot A2 is AgiBot's second-generation full-size humanoid platform, targeting industrial inspection, factory logistics and embodied-AI research.",
+     "It is notable for its self-developed dexterous hand with high degrees of freedom, enabling fine manipulation tasks most competing humanoids cannot perform.",
+     "The company, founded by former Huawei genius-scholar Peng Zhihui, shipped ~8,400 humanoids in H1 2026 — the most in the world."
+    ]
+   },
+   {
+    "h2": "Specifications",
+    "tables": [
+     {
+      "headers": [
+       "Degrees of Freedom",
+       "Height",
+       "Weight",
+       "Walking Speed",
+       "Payload",
+       "Battery Life",
+       "Release Date",
+       "Pricing"
+      ],
+      "rows": []
+     }
+    ]
+   },
+   {
+    "h2": "Actuators & Sensors",
+    "ul": [
+     "Self-developed high-torque rotary joint actuators for lower body.",
+     "Integrated linear actuators for upper body and arm joints.",
+     "Self-developed multi-finger dexterous hand with tactile sensing.",
+     "Depth camera + LiDAR + IMU + joint torque sensors."
+    ]
+   },
+   {
+    "h2": "Supply-Chain Analysis",
+    "ul": [
+     "AgiBot vertically integrates key actuators and dexterous-hand production in-house.",
+     "Reducer components sourced from domestic suppliers including Leaderdrive (Green Harmonic).",
+     "Battery packs use domestic lithium-ion cells; compute uses Chinese AI chip solutions."
+    ]
+   },
+   {
+    "h2": "Competitor Comparison",
+    "p": [
+     "Compared with Unitree G1, AgiBot A2 is taller, heavier and carries more DOF — particularly in the hands — making it stronger at manipulation. Versus Tesla Optimus, A2 is already in limited commercial deployment in Chinese factories."
+    ]
+   },
+   {
+    "h2": "Related Reading",
+    "ul": [
+     "AgiBot Profile",
+     "Unitree G1 Spec Sheet",
+     "Kepler Robotics Profile",
+     "Astribot Profile"
+    ]
+   }
+  ]
+ }
+]
