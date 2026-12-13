@@ -1,0 +1,219 @@
+================================================================================
+FILE: china-humanoid-market-vs-us-europe.html
+TITLE: China vs US and Europe in Humanoids: Who Ships in 2026
+DESC: Global humanoid shipments topped 22,000-36,000 units in H1 2026 — 86-97% of them Chinese.
+[h1] China vs. the US & Europe in Humanoid Robots: Who Actually Ships in 2026?
+[p] Two research houses, two ways of counting, one conclusion: in the first half of 2026, 86–97% of the world's humanoid robots were shipped by Chinese companies. Meanwhile the highest-valued Western players — Figure at $39B, Tesla targeting 50,000 Optimus units — are still iterating prototypes and deploying internally. Here are the numbers, both tallying methods, and what to watch.
+[p] Any serious comparison of the humanoid-robot industry in 2026 needs to state its counting method first — shipment tallies, revenue rankings and valuations tell three different stories. This guide lays out both research-house numbers, the five Chinese vendors at the top, the Western challengers by valuation and production plan, and the structural reasons China is shipping volume.
+[h2] The 2026 scoreboard: two tallying methods, one story
+[p] The two most-cited H1 2026 numbers come from Counterpoint Research and Frost & Sullivan, and they disagree on units but not on the winner:
+[th] Source (date)
+[th] Global H1 2026 figure
+[th] Growth
+[th] China's share
+[td] Counterpoint Research (Aug 2026)
+[td] 22,000+ units shipped
+[td] +300% YoY
+[td] Top-5 vendors all Chinese; combined ~86%
+[td] Frost & Sullivan (Sep 29, 2026)
+[td] ~36,000 units sold
+[td] —
+[td] Top-5 revenue slots all Chinese (UBTECH #1)
+[td] Earlier Counterpoint-based reads (Aug 2026)
+[td] ~19,100 units
+[td] +272% YoY
+[td] Chinese makers >97% of shipments; ~85% of buyers in China
+[p] Why do the numbers differ? The tallies use different scopes and dates: Counterpoint counts shipments and its August report captured 19,100 units before a final read of 22,000+; Frost & Sullivan counts sales — including consumer units such as UBTECH's U1 — which pushes the total to ~36,000. What does not change between versions: Chinese vendors hold every slot in the top five, and overseas companies such as Tesla and Figure are classified by Frost & Sullivan as still in prototype-iteration and internal-use stages.
+[h2] China's top five, by the numbers
+[p] Using Counterpoint's shipment tally (the most widely quoted), the H1 2026 global ranking looks like this:
+[th] Vendor
+[th] H1 2026 shipments
+[th] Share
+[th] Context
+[td] AgiBot (智元)
+[td] ~9,700
+[td] >43%
+[td] Overtook Unitree for the first time; 20,000th unit built by Sep 24; 300 robots deployed at Chimelong Spaceship Park
+[td] Unitree (宇树)
+[td] >7,000
+[td] ~31%
+[td] G1 half-size line passed 11,000 cumulative units; STAR Market IPO on Aug 19 peaked at ~¥444.9B market cap; G1+ launched Sep 14 from ¥95,000
+[td] Galbot (银河通用)
+[td] >1,100
+[td] ~5%
+[td] Bipedal ET1 unveiled at WRC 2026; "Galaxy Brain" embodied foundation model
+[td] UBTECH (优必选)
+[td] ~1,000 (thousand-unit level)
+[td] ~4.4%
+[td] By revenue, #1 in Frost & Sullivan's ranking: ¥620M, 16,120+ units sold in H1; 10,000-unit Liuzhou factory running since Sep 12
+[td] Leju Robotics (乐聚)
+[td] ~650
+[td] ~2.9%
+[td] Kuangren (夸父) line, education + research focus
+[p] Two readings of the same table are worth flagging. First, shipment leadership (AgiBot) and revenue leadership (UBTECH) are different companies — AgiBot's lead rests partly on counting wheeled and half-size platforms, a definitional dispute peers have raised. Second, the Chinese list is already diversified by price and form factor: consumer humanoids (UBTECH U1, 13,361 orders), half-size bipeds (Unitree G1), full-size industrial robots (AgiBot Yuanzheng A3 Ultra) and service deployments (Chimelong, 4S shops, hotels). Read the full humanoid race tracker →
+[h2] The US & Europe: high valuations, internal deployments
+[p] The Western field is led by companies that are richer on paper and earlier in volume. Frost & Sullivan explicitly places Tesla and Figure in the prototype-iteration and internal-use phase; their production plans are the counter-argument:
+[th] Company
+[th] Robot
+[th] 2026 status
+[th] Scale / price target
+[td] Figure AI (US)
+[td] Figure 03
+[td] Production at its own BotQ factory; deployed at BMW Manufacturing and Catalyst Brands; ~1 unit/hour (12,000/yr) pace
+[td] $39B private valuation (Series C, Sep 2025); ~$1.7–2.3B raised; NVIDIA, Microsoft, Bezos, Brookfield backing
+[td] Tesla (US)
+[td] Optimus Gen 3
+[td] Mass production began Jan 2026 at Fremont; 50,000-unit 2026 target; external sales from late 2026
+[td] $20,000–30,000 consumer price at scale; Fremont Model S/X lines converting into an Optimus hub targeting 1M units/year
+[td] Agility Robotics (US)
+[td] Digit
+[td] Deployed at Amazon fulfillment and GXO; 1,000+ cumulative units
+[td] Focused on logistics; ~$0.4B raised
+[td] Boston Dynamics (US)
+[td] Atlas (electric)
+[td] 30 years of locomotion research; commercial launch targeted 2026–2028
+[td] $140,000–150,000 unit price; Hyundai manufacturing network
+[td] 1X Technologies (Norway/US)
+[td] NEO
+[td] Home humanoid in pilot; ~$0.6B raised
+[td] Consumer-home positioning; OpenAI-backed
+[p] Add the caveat that matters most: these figures are not symmetrical. Counterpoint's 22,000-unit H1 total includes China's consumer and half-size robots; the West's comparable volume is still measured in the hundreds to low thousands. Tesla's 50,000-unit target for 2026 — if met — would alone exceed China's entire H1 output, and its $20,000 price point would reset the market's cost curve. That is the bet, not the current state.
+[h2] Why China ships and the West prices
+[li] The supply chain is complete and cheap. China already mass-produces the harmonic drives, frameless motors, planetary roller screws, encoders and force sensors a humanoid needs — the same import-substitution that won industrial robots now feeds humanoids. See the full supply-chain map →
+[li] Price is a weapon. Unitree's G1+ starts at ¥95,000 (~$13,400); UBTECH's U1 consumer line spans 11.98万–99万 yuan. Tesla's $20,000–30,000 target is the West's price answer — still unproven at volume.
+[li] Deployment courage. Chinese vendors put robots in live consumer and service settings — theme parks, 4S shops, hotels, convenience stores (AgiBot's A3 Ultra footage) — and iterate on real failure data. Western deployments concentrate on controlled industrial/logistics pilots (BMW, Amazon, GXO).
+[li] Policy stacks money behind volume. National humanoid "mass production" pushes, local government funds and procurement (Beijing, Shanghai, Shenzhen programs) subsidize the scale race; Western funding favors platform bets (Figure's AI stack, Tesla's vertical integration).
+[li] Capital markets differ. Unitree's STAR Market IPO and UBTECH's HKEX listing give Chinese leaders public-market currency; Figure stays private at $39B, and Tesla prices Optimus inside a car company's valuation.
+[h2] What to watch into 2027
+[li] Tesla's 50,000-unit 2026 target and late-2026 external sales — the single most likely event to shift the "China ships, West prices" framing.
+[li] Whether Chinese leaders convert shipments into profit. UBTECH's H1 revenue (+104%) and Unitree's public float are the first real tests; most humanoid volume still sells near or below hardware cost.
+[li] The consumer-humanoid price war. U1 at 11.98万 yuan and G1+ at ¥95,000 are pulling the category toward consumer pricing years earlier than Western roadmaps assumed.
+[li] US import restrictions. The FCC's July 2026 restrictions on Chinese humanoid/quadruped imports cap the overseas channel for AgiBot and Unitree — making Southeast Asia (AgiBot's Malaysia talks) and Europe the contested ground.
+[li] Data moats. Chinese volume deployments generate the teleoperation and embodied-AI training data that foundation-model layers (Galaxy Brain, AgiBot GO-1) are built on — a compounding advantage that valuation alone cannot buy.
+[h2] Frequently asked questions
+[h3] How many humanoid robots shipped globally in H1 2026?
+[p] Research houses disagree on method. Counterpoint Research counts more than 22,000 units shipped globally in H1 2026, up roughly 300% year-on-year. Frost & Sullivan counts sales of about 36,000 units in the same period. Both agree Chinese companies took the overwhelming majority — 86% of the top-five share or 97% of total shipments depending on the tally.
+[h3] Who is the world's largest humanoid maker by shipments?
+[p] AgiBot (Zhiyuan) — about 9,700 units in H1 2026 per Counterpoint, a 43%+ share that overtook Unitree for the first time. Unitree shipped more than 7,000 (~31%), followed by Galbot, UBTECH and Leju.
+[h3] How does Tesla Optimus compare to Chinese humanoids?
+[p] By shipments, Tesla is far behind — Frost & Sullivan classifies Tesla and Figure as still in prototype-iteration and internal-use stages. By ambition, Tesla targets 50,000 Optimus units in 2026 and a $20,000–30,000 consumer price at scale, converting Fremont's Model S/X lines into an Optimus hub targeting 1 million units a year.
+[h3] Is Figure AI bigger than Unitree?
+[p] By valuation, yes: Figure is privately valued at $39 billion after its September 2025 Series C. Unitree peaked at roughly ¥444.9 billion (~$62 billion) on its August 2026 STAR Market debut before pulling back, and reports the higher real-world shipment volume of the two.
+[h3] Why do Chinese companies dominate humanoid shipments?
+[p] A complete domestic supply chain (motors, reducers, roller screws, sensors), a faster cost-down curve (Unitree's G1+ starts at ¥95,000), policy and local-government backing, and a willingness to deploy in consumer and service scenarios — theme parks, 4S shops, hotels — that Western makers are still approaching cautiously.
+[h2] Related reading — the humanoid race & the supply chain
+[h3] The Humanoid Robot Race: Who's Winning, and How
+[p] China's humanoid sector vs. the world — shipments, funding and the race to 10,000-unit scale.
+[h3] The China Humanoid Supply Chain: A Complete Guide
+[p] The 140+ humanoid companies and the components behind the world's fastest robot line.
+[h3] UBTECH UWORLD U1 vs. Tesla Optimus: Consumer Humanoids Face Off
+[p] The ¥119,800 U1 against Tesla's $20,000 price target — the consumer humanoid battle.
+[h3] Unitree G1 vs. Figure 02: A Spec-by-Spec Comparison
+[p] China's half-size volume seller against the US's $39B platform player.
+[h3] China Robotics Market Size 2026
+[p] The official numbers and the fastest-growing segments of the world's #1 robot market.
+[h3] China Humanoid Actuator Suppliers: The Complete List
+[p] Who makes the joints and actuators that give Chinese humanoids their cost edge.
+[h2] Related company profiles
+[h3] Browse the full database
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-service-robotics-market.html
+TITLE: China's Service Robots: 85% of Global Shipments
+DESC: China service robotics market: ~$400M commercial service robots in 2026 (IDC), 85%+ of global robot-vacuum shipments by Chinese brands.
+[h1] China Service Robotics Market 2026: Delivery, Cleaning & the Software Layer Behind 85% of Global Shipments
+[p] China invented nothing in service robotics — iRobot built the first robot vacuum, Starship the first sidewalk delivery robot, SoftBank the first humanoid receptionist — but it now ships more than 85% of global robot-vacuum units, runs the world's largest warehouse AMR fleet, and is scaling Pudu, Geek+ and Gausium across restaurants, malls and hospitals from Berlin to Singapore. The story of China's service-robot dominance is not a hardware story anymore; it is a software story — dispatch, fleet, and cloud brain — and the US and Europe are no longer winning it.
+[p] Ask anyone outside robotics who makes service robots and they will name iRobot (US), Roomba, Starship (Estonia/US), or SoftBank (Japan). Ask anyone inside a Shenzhen electronics mall and they will hand you a Pudu, a Geek+, or a Roborock — all of which now sell better in Berlin and San Francisco than the Western originals. This is the quietest Chinese industrial victory of the 2020s: not the humanoid, not the EV, but the mundane machines that deliver food, mop floors, and vacuum living rooms.
+[h2] The headline numbers
+[p] IDC sizes China's commercial service-robot market at near $400 million in 2026 — delivery, cleaning, hospitality, disinfection and patrolling. The consumer layer is an order of magnitude larger but hard to size cleanly, because robot vacuums sit inside "home appliances." The structural share figure is the one that matters: Chinese brands account for more than 85% of global robot-vacuum shipments, and the same ratio is climbing fast in delivery and commercial cleaning as Pudu and Gausium open overseas subsidiaries.
+[th] Segment
+[th] China 2026 size
+[th] China's global position
+[th] Leading vendors
+[td] Commercial service robots
+[td] ~$400M (IDC, 2026)
+[td] Fastest-growing national market
+[td] Pudu, Geek+, Gausium, Keenon
+[td] Robot vacuums / mops (consumer)
+[td] 85%+ of global shipments
+[td] Category king
+[td] Ecovacs, Roborock, Dreame, Narwal
+[td] Cloud robotics (software layer)
+[td] $449.5M (2025) → $2.84B (2035)
+[td] ~35% of global market
+[td] CloudMinds, Datta, Alibaba/Huawei/Tencent Cloud
+[td] Warehouse AMRs
+[td] World's largest installed base
+[td] #1 by shipments
+[td] Geek+, Quicktron, Hairobotics
+[p] Sources: IDC (2026); Market Research Future (cloud robotics, Aug 2026); company filings. Market definitions differ; figures are directional.
+[h2] Delivery: Pudu and the restaurant war
+[p] Pudu Robotics (普渡) is the company that taught the world what a delivery robot looks like. Its BellaBot and KettyBot — the cat-faced ones — now ferry dishes in restaurants, hotels and hospitals across 60+ countries. Pudu did not invent the delivery robot; it industrialized it: lower price, faster iteration, and a fleet that learns from every restaurant it runs in. The US counterpart, Starship Technologies, operates sidewalk delivery in a handful of US and European cities but remains boutique; Pudu's installed base is orders of magnitude larger.
+[p] The software underneath is the moat. A delivery robot in a restaurant is not a single machine — it is a fleet of ten, each avoiding the same waiters, learning the same tables, and reporting back to a dispatch dashboard. Pudu's fleet OS, like Geek+'s rMs, is the product: the hardware is subsidized to win the deployment, the software is where the recurring revenue lives. This is the same playbook Amazon uses for its logistics robots, but at a price point 30-50% lower.
+[h2] Warehouse AMRs: Geek+ and the quiet logistics takeover
+[p] Geek+ (极智嘉) is the world's largest warehouse AMR maker by shipments — and almost no one outside logistics has heard of it. Its robots move shelves and totes in the warehouses of major retailers across the US, Europe, Japan and Southeast Asia. The Chinese competitors stacked behind it — Quicktron (快仓), Hairobotics (海柔创新) with its box-picking ACR system, and SEER Robotics (仙工智能) — are all scaling the same playbook: build the AMR hardware cheap, sell the fleet-management software as the recurring layer.
+[p] The US rival here is Amazon Robotics (formerly Kiva), which keeps most of its fleet in-house; the European rival is AutoStore (Norway), whose grid-based cube storage is premium-priced. Chinese AMRs undercut both on price and ship faster — a structural advantage that mirrors what Chinese solar and EV makers did to their Western rivals in the 2010s.
+[h2] Consumer vacuums: where China already won
+[p] The robot vacuum is the first consumer robotics category where Chinese brands hold the majority. Ecovacs (科沃斯) started as a vacuum OEM in Suzhou in 1998 and built the Deebot brand; Roborock (石头科技), Xiaomi-backed and founded by Chang Jing, treated a vacuum as a software-hardware problem and listed on the STAR Market in 2020; Dreame (追觅) and Narwal (云鲸) attacked the mop and self-cleaning niche, with Narwal's self-washing mop robots becoming a global hit and its overseas orders reaching hundreds of millions of yuan in 2026. The US category leader iRobot — the company that invented the Roomba — struggled through the 2020s as Chinese brands took share.
+[p] The lesson from the vacuum is the template for everything else: build the supply chain, iterate fast, price aggressively, then take the product global. The vacuum was the first proof; delivery and cleaning are the second; the humanoid may be the third.
+[h2] The software layer: where the next dollar is made
+[p] The fastest-growing part of China's service-robot market is not hardware at all — it is the software layer. Market Research Future sizes the China cloud robotics market at $449.5 million in 2025, growing to $2.84 billion by 2035 (20.2% CAGR), with China at roughly 35% of the global cloud-robotics market. Three pieces make up the stack:
+[li] Fleet dispatch and management — Geek+'s rMs, Pudu's fleet OS, Hairobotics' system. The recurring SaaS layer that warehouses and restaurants pay for monthly.
+[li] Cloud-brain operating systems — CloudMinds' HARIX, Datta's Taisi OS (the ¥3B-seed company Bill Huang launched in August 2026), and the wave of VLA (vision-language-action) models being trained at Galbot, AgiBot and Unitree.
+[li] Public-cloud robotics platforms — Alibaba Cloud, Huawei Cloud and Tencent Cloud all run dedicated robot-inference and simulation services, leveraging the same infrastructure that powers Douyin and Taobao.
+[p] The US still leads in foundation-model research for robotics — Google DeepMind's RT series, Figure's Helix, Tesla's Optimus software stack — but China leads in deployment: a model that runs on 100,000 Pudu robots learns faster than one that runs in a Mountain View lab.
+[h2] China vs. the US and Europe: the scoreboard
+[th] China
+[th] United States
+[th] Europe
+[th] Consumer vacuums
+[td] 85%+ global shipments (Ecovacs, Roborock, Dreame, Narwal)
+[td] iRobot — struggled through 2020s, lost share
+[td] Miele, Vorwerk — premium niche, no global champion
+[th] Delivery robots
+[td] Pudu — 60+ countries, industrialized price point
+[td] Starship — boutique, limited geographies
+[td] Small local pilots, no scale player
+[th] Warehouse AMRs
+[td] Geek+ — world's largest by shipments
+[td] Amazon Robotics — in-house only
+[td] AutoStore (Norway) — premium grid, higher price
+[th] Software / cloud brain
+[td] CloudMinds, Datta, Alibaba/Huawei/Tencent Cloud
+[td] Google DeepMind RT, Figure Helix — model leadership
+[td] ABB/KUKA industrial software, weak consumer layer
+[th] Cost-down curve
+[td] Fastest — supply chain + volume
+[td] High R&D cost, slower iteration
+[td] Premium pricing, limited volume
+[p] Read: China wins hardware and deployment; US wins model research; Europe holds premium industrial but has no consumer service-robot champion.
+[h2] What to watch in 2027
+[li] Pudu and Geek+ overseas revenue mix — both are targeting majority revenue outside China; that is the leading indicator that Chinese service robots have crossed from "cheap imports" to "default choice."
+[li] Narwal's Sebo partnership in Europe — the first major Chinese-vacuum-to-European-brand distribution tie-up, a model others may copy.
+[li] Cloud robotics commercialization — whether CloudMinds' 1,000-unit JD Logistics pilot turns into a real recurring-revenue book, and whether Datta's Taisi OS becomes the "Android of robots" it claims to be.
+[li] The humanoid spillover — the same fleet-dispatch and cloud-brain stack built for service robots is the one humanoids will inherit. China's lead here compounds.
+[h2] Frequently asked questions
+[h3] How big is China's service robotics market?
+[p] IDC puts China's commercial service-robot market near $400 million in 2026, and Chinese brands ship more than 85% of global robot-vacuum units. The consumer layer — robot vacuums, mops and lawn robots — is where China's dominance is most visible; the commercial layer (delivery, cleaning, hospitality) is where Chinese startups like Pudu, Geek+ and Gausium are now scaling abroad.
+[h3] Who are the leading Chinese service robot companies?
+[p] Delivery: Pudu Robotics (普渡); logistics AMRs: Geek+ (极智嘉), the world's largest warehouse AMR maker by shipments; commercial cleaning: Gausium (高仙); consumer: Ecovacs (科沃斯), Roborock (石头科技), Dreame (追觅) and Narwal (云鲸), which together own most of the global robot-vacuum category.
+[h3] What is the China robot software market?
+[p] The software layer sits underneath the hardware: fleet-dispatch platforms (Geek+'s rMs), cloud-brain operating systems (CloudMinds HARIX, Datta Taisi OS), and cloud-robotics platforms on Alibaba Cloud, Huawei Cloud and Tencent Cloud. Market Research Future sizes China's cloud robotics market at $449.5 million in 2025, growing to $2.84 billion by 2035 (20.2% CAGR) — the fastest-growing slice of the service-robot software stack.
+[h3] How does China compare to the US and Europe in service robots?
+[p] The US invented the robot vacuum (iRobot) and still leads in cloud-software platforms, but Chinese brands have taken the hardware: iRobot struggled through the 2020s while Ecovacs, Roborock and Narwal expanded globally. Europe leads in premium industrial automation (ABB, KUKA, Miele) but has no consumer robot-vacuum champion. China combines the demand base, the supply chain and the fastest cost-down curve.
+[h3] Where are Chinese service robots sold abroad?
+[p] Pudu serves restaurants, hotels and hospitals across 60+ countries; Geek+ operates warehouse AMRs for logistics customers in the US, Europe and Japan; Gausium ships commercial cleaning robots to malls and airports in dozens of countries; Narwal signed a strategic partnership with European group Sebo. The pattern is Chinese hardware, local channel partners, and price points 30-50% below Western rivals.
+[h2] Related reading
+[h3] China Robotics Market Size 2026: The Data Behind the World's #1 Robot Market
+[p] RMB 300B+ 2025 revenue, 28% of global demand, and the fastest-growing segments — sized with sources.
+[h3] China's Cloud Robotics: The $14B Bet That Robot Brains Belong in the Cloud
+[p] CloudMinds and Datta Robotics, a ¥412.6B domestic market, and the cloud-vs-on-device AI race.
+[h3] How China Conquered the Global Robot-Vacuum Market
+[p] Ecovacs vs Roborock vs Dreame vs Narwal — the brands behind 85%+ of global shipments.
+[h3] China AMR & AGV Suppliers: The Warehouse Robot Makers Behind Geek+ and Quicktron
+[p] The warehouse-robot stack, from navigation software to the AMR bodies themselves.
+[h3] China's Educational Robot Market: Size, Policy & the Companies Teaching Robots in Schools
+[p] IDC data, policy drivers, and UBTECH, Makeblock, Dobot.
+[h3] Humanoid Robot BOM Cost Breakdown: How China Halved the Bill of Materials
+[p] The same cost-down curve in service robots, now applied to humanoids.
+[h2] Related company profiles

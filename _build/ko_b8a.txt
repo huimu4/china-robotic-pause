@@ -1,0 +1,218 @@
+================================================================================
+FILE: china-robot-exports.html
+TITLE: China Ships 97% of the World's Humanoids: The Export Machine
+DESC: Chinese firms shipped 97% of global humanoid robots in H1 2026 — AgiBot 44%, Unitree 31%. Exports jumped 210% YoY.
+[h1] China Ships 97% of the World's Humanoids: The Export Machine Behind the Robot Boom
+[p] Every credible estimate puts China at the top of the humanoid market — over 84% of 2025 global shipments by Omdia, 97% in H1 2026 by Smart Analytics Global. AgiBot alone shipped about 8,400 units, or 44% of the world total. And the export machine is only accelerating: humanoid robot exports rose 210% year-on-year in Q1 2026.
+[p] In August 2026, US-based researcher Smart Analytics Global put a number on something the industry already felt: Chinese vendors shipped 97% of the world's humanoid robots in the first half of 2026. Shanghai's AgiBot shipped about 8,400 units — 44% of the global total. Hangzhou's Unitree Robotics shipped about 5,900 — 31%. Other research firms, using different measures, still place Chinese firms on top: Omdia counted ~13,000 humanoid units globally in 2025 with China holding 84%+, and the top five mass-production vendors were all Chinese.
+[h2] The shipment ladder, by the numbers
+[th] Vendor
+[td] AgiBot (智元)
+[td] Unitree (宇树)
+[td] UBTECH (优必选)
+[td] Leju (乐聚)
+[td] EngineAI
+[th] 2025 shipments
+[td] 5,100–8,400*
+[td] 4,200–5,900*
+[td] ~1,000
+[td] Top-5
+[td] Top-5
+[th] Global share
+[td] ~39–44%
+[td] ~31–32%
+[td] ~8%
+[td] —
+[td] —
+[th] Overseas revenue
+[td] Target 30%+
+[td] ~44% (2025)
+[td] ~23.7% (RMB 475M)
+[td] 10k+ EU orders
+[td] —
+[th] HQ
+[td] Shanghai
+[td] Hangzhou
+[td] Shenzhen
+[td] Suzhou
+[td] Shenzhen
+[p] *Range reflects self-reported vs. Omdia figures; market-share estimates vary by methodology. AgiBot first overtook Unitree in H1 2026.
+[h2] The export data: robots are leaving China at record pace
+[li] Humanoid exports +210% YoY in Q1 2026 (customs data), with Europe, Southeast Asia and the Middle East the core destinations.
+[li] Industrial robots: China became a net exporter of industrial robots for the first time in 2025; H1 2026 exports reached RMB 6.29B (+18.6% YoY) to 141 countries.
+[li] All robotics categories: robots were exported to 169 countries, with H1 2026 exports of ~RMB 24.85B.
+[li] Share of humanoids sold abroad: roughly 30% of 2025 Chinese humanoid shipments went overseas — North America 30%, Europe 25%, Middle East 20%, East Asia 18%, Southeast Asia 7%.
+[h2] Who is actually selling abroad
+[p] Unitree is the purest export story so far: 2025 revenue of RMB 1.71B with ~44% from overseas; its quadruped robots hold 60-70% of the global market with 30,000+ cumulative units across more than half the world's countries. Its IPO (688836.SH) priced in August 2026 to raise RMB 6.1B — the sector's first big public-market stamp. AgiBot and Robotera are the most export-heavy by share (both ~50% of units overseas); UBTECH reported RMB 475M in overseas revenue (23.7%) and signed a cooperation with Airbus this year; Leju signed 10,000+ European distribution orders with UK and Netherlands channels; DEEP Robotics runs ~18% overseas.
+[h2] From trade shows to factories: the three-stage playbook
+[p] China's robot exporters are moving through a familiar sequence: (1) direct sales of units to global hobbyists, researchers and integrators — the channel that built Unitree's quadruped business and just turbo-charged Hugging Face's Microduck duck (made in Shenzhen, sold worldwide); (2) distribution networks — Leju's European channel deals, UBTECH's Airbus partnership; and (3) local production — the first European humanoid mass-production line built by a Chinese vendor went live in 2026.
+[p] Reality check from the field (as one Chinese industry analysis put it this week): Unitree's quadruped business "collects real money" overseas while its humanoids are still "walking the runway" in Europe — signed distribution is not the same as delivered units. The export machine is real, but its humanoid stage is early.
+[h2] Why China wins this game
+[p] The same flywheel that built China's consumer-electronics export empire now runs for robots: the world's densest component supply chain (motors, reducers, encoders, sensors — all profiled in our humanoid supply chain guide), low manufacturing cost, and hardware iteration speed measured in months, not years. When a $399 duck from Hugging Face needs a factory that can ship 10,000 units in a week, that factory is in Shenzhen — by Seeed Studio. The hardware era of embodied AI is being exported from China first.
+[h2] Frequently asked questions
+[h3] What share of global humanoid robot shipments does China hold?
+[p] Chinese vendors accounted for over 84% of 2025 global humanoid shipments (Omdia), and 97% in H1 2026 (Smart Analytics Global) — AgiBot shipped about 8,400 units (44%) and Unitree about 5,900 (31%).
+[h3] Which Chinese robot companies export the most?
+[p] Unitree leads with 44% overseas revenue share (2025, revenue RMB 1.71B); UBTECH reported RMB 475M overseas (23.7%); AgiBot targets 30%+ overseas. By export share, AgiBot and Robotera both reach about 50%.
+[h3] Where do Chinese humanoid robots sell overseas?
+[p] Of Chinese humanoid robots sold abroad (~30% of 2025 shipments), North America takes 30%, Europe 25%, the Middle East 20%, East Asia 18% and Southeast Asia 7%.
+[h3] Why do Chinese robots dominate global shipments?
+[p] China combines the world's densest component supply chain (motors, reducers, sensors), low manufacturing cost, and fast hardware iteration — the same flywheel that built its consumer electronics export machine, now applied to embodied AI.
+[h2] Related reading
+[h3] The China Humanoid Supply Chain: A Complete Guide
+[p] The pillar guide behind the export machine.
+[h3] The $399 Robot Duck That Broke the Internet Is Made in Shenzhen
+[p] A $2.6M day for a Shenzhen-made open-source robot.
+[h3] China's Humanoid Actuator Suppliers
+[p] The $12B muscle market inside every exported robot.
+[h3] Unitree Go2 vs Xiaomi CyberDog
+[p] The quadruped category Unitree already dominates globally.
+[h2] More analysis
+[h2] Official links
+[li] AgiBot (智元机器人): agibot.com
+[li] Unitree Robotics (宇树科技): unitree.com
+[li] UBTECH Robotics (优必选): ubtech.com
+[li] Leju Robotics (乐聚机器人): lejurobot.com
+[li] DEEP Robotics (云深处): deeprobotics.cn
+[h3] Follow the export machine
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-robot-funding-2026-roundup.html
+TITLE: China Robot Funding 2026: RMB 61B in Four Months
+DESC: 2026 China robot funding roundup: Q1 disclosed 200+ deals / RMB 30B+; Jan-Apr 332 deals / RMB 61.3B, of which humanoid 55 deals / RMB 25.9B; April alone saw 41 humanoid deals (Morgan Stanley). Tashizhihang's RMB 3B+ round, Galbot's RMB 2.5B at RMB 20B valuation, Qianxun's RMB 3B in 30 days, plus the shift to parts, data and chips. With companion/home players like Euler (半年四轮) and CyboPal.
+[h1] China's Robot Funding Heat Map 2026: RMB 61B in Four Months, From Humanoid Giants to Data Farms
+[p] The money arrived before the robots did. In Q1 2026 alone China's robot sector logged 200+ disclosed deals totaling over RMB 30B; by end-April the tally was 332 deals and RMB 61.3B, with humanoid robots taking 55 deals and RMB 25.9B of it — and 41 humanoid-related deals in April alone (Morgan Stanley), as 2026 global humanoid venture funding passed the whole of 2025. Then the money moved up the chain: from humanoid integrators to dexterous hands, joints, chips and — fastest of all — training-data companies. This is the heat map.
+[h2] 1. The numbers: a sector that out-raised the whole of 2025 by April
+[p] Three independent tallies agree the scale. IT Juzi/Chinaventure: Q1 2026 saw over 200 disclosed robot financing events totaling more than RMB 30B — an average of more than two robot companies funded per day. 36Kr: in the first four months, 332 deals and RMB 61.3B, of which humanoid robots took 55 deals and RMB 25.9B. Morgan Stanley (via Sina Finance): 2026 global humanoid venture funding has already surpassed the whole of 2025, with Asia contributing ~46% of capital — and China recorded 41 humanoid-related financing cases in April 2026 alone, versus 16 in April of last year. Q1 humanoid full-chain deals exceeded 100, with the single largest round at RMB 2.5B and 15 deals at RMB 1B or above.
+[h2] 2. The giants: record rounds and the valuation ladder
+[li] Tashizhihang (它石智航) — RMB 3B+ Pre-A, Apr 2026: the largest single round in the sector's history; Hillhouse and Sequoia China led. Huawei/Baidu management pedigree.
+[li] Galbot (银河通用) — RMB 2.5B, Mar 2026: led by National IC Fund III with Sinopec, CITIC, Bank of China, SAIC Financial, SMIC-affiliated and Yizhuang state capital; valuation ~RMB 20B, breaking its own single-round record from Dec 2025.
+[li] Qianxun (千寻智能) — ~RMB 3B in 30 days, Feb+Apr 2026: nearly RMB 2B in Feb (Yunfeng, Ge Weidong's Chaos, Synstellation, TCL, Inovance-chairman family office, Chongqing/SH funds), then RMB 1B in Apr co-led by Shunwei (Lei Jun) and Yunfeng (Jack Ma) — a rare "Lei Jun + Jack Ma" co-lead; valuation crossed RMB 10B; JD-led RMB 600M Pre-A+ in Jul 2025 and a 2026-2029 strategic deal with JD retail.
+[li] Xingdong Era (星动纪元) — RMB 2.5B+ across 2026: US$200M+ in Apr; RMB 1B in Jul led by Chengtong Fund.
+[li] Kunlunhang (昆仑行) — several billion in three rounds, Jun 2026: Gaorong, Hillhouse, CAS Star, Zhongding, Huaye, Sinovation, Xinshin, Jianfa; founded Mar 2026 by ex-Huawei/Alibaba/New Hope and ex-Li Auto executives; world-model-first (KWM).
+[li] HX Intelligent (辉羲智能) — ~RMB 1.7B in two rounds, Oct 2026: Beijing AI Industry Fund led; >RMB 2.5B cumulative equity raised in 2026 for embodied compute chips; earlier backed by Xiaomi-led US$50M seed.
+[h2] 3. The migration: from bodies to hands, chips — and data
+[p] The most instructive signal of the year is where fresh money went after the integrator wave:
+[li] Core parts. Dexterous hands are the chokepoint: Linjiedian (临界点), AgiBot's spun-out hand maker, took rounds in Feb (internet-giant-led, Yunfeng) and May 2026 (Tencent + Baidu entered); Yita Dynamics (伊塔动力) raised a RMB 100M+ seed double in Oct (Matrix, SenseTime, CCB International, Galaxy General, Fourier); joint/hand modules became the new category (Jiben Zhineng's ~US$10M, Zaihong etc.).
+[li] Chips. D-Robotics (地瓜机器人) raised US$120M B1 in Mar with Didi and Meituan-Longzhu among the strategic backers (Horizon Robotics spin-out, 5-560 TOPS edge compute); HX Intelligent's RMB 1.7B targets embodied-compute silicon.
+[li] Data — the hottest lane. On Nov 2, three ~US$100M-class rounds landed on the same day for "no-body" data companies: Jianzhi (简智, US$100M A+), GenRobot (US$100M) and RoboScience (several hundred million RMB) — a structural read that bodies are commoditizing and training data is the scarce asset. The lane also includes Noritar (Noitom lineage, Pre-A+++), Xingyi (Tsinghua-incubated ego data), Lingke (Ling Shen), Maxinsights/Haiyu (US$30M seed) and Womai (data from cleaning platforms).
+[h2] 4. Companion and home: the quiet billion-yuan lane
+[p] Alongside humanoids, the "home and companion" thesis drew real money in 2026:
+[li] Euler (欧拉万象) — founded Mar 2026 by Zhou Shunbo, Huawei's No.1 embodied-AI employee (built Huawei's largest embodied team, led CloudRobo) — raised four rounds in six months (Hillhouse, Wuyuan, CMC Capital, Baidu Ventures, then Oct's RMB 100M+ angel+ with Chengyuanxiang, Xineng, Xizhou International, Topband, Hongyi). Thesis: "raisable" home robots that learn from users; RoboTwin 2.0 SOTA; first home deployments planned Q1 2027.
+[li] CyboPal (细胞壁) — Tsinghua PhD Peng Tianfang's desktop large-screen robot with 6-DoF arm (¥12,799 crowdfunding price); 1,000+ preorders / RMB 10M+ in a month; RMB 100M+ round led by Dongfang Fuhai (Sep), then a strategic round by TCL Industrial and Shenzhen Capital Group (Oct). A new hardware category betting that the desk — not the body — is where the personal agent lives.
+[li] Others: Youliqi (优理奇, hotel wheeled dual-arm; ~RMB 1B cumulative), Lingyan (灵颜, bionic emotional faces for companion robots), cell-level and desktop players (Alibaba's ¥899 QwenNote Eva desktop robot as the floor of the price curve).
+[h2] 5. Who is writing the checks
+[p] The 2026 check-writers form three distinct pools. Internet/platform giants: Tencent and Baidu (Linjiedian), ByteDance (Zibianliang RMB 1B A++, plus Moonshot/Unitree ties), Alibaba & Meituan (Zibianliang, D-Robotics), JD (Qianxun), Xiaomi (D-Robotics, Qianxun early), Huawei's Hubble (Shenshi tactile sensors), Ant (Datong Xiaoda, Physis). Industrial capital: SAIC, TCL, Topband, Tuopu, Inovance-chairman family office (Minghui Zhiyuan), Keli Sensing, Wingtech — buying a position in the next manufacturing cycle. State capital: National IC Fund III, Beijing/Shanghai AI industry funds, Shenzhen Capital, Yizhuang, regional mother funds — the largest pool, and the one most likely to keep funding through a downturn.
+[h2] 6. The exit test: IPOs and the washout
+[p] The sector's liquidity question is moving from the private to the public market. Unitree's SSE STAR Market IPO application (filed Mar 20, 2026, ~RMB 4.2B planned) is the bellwether; 20+ embodied-AI companies have declared listing plans; Shenzhen alone produced four "RMB 10B-valuation unicorns" in 2026 (Zibianliang, Zhiping, Paxi, EngineAI). The counter-signal: MIIT counted 140+ humanoid integrators in 2025, and industry consensus is that the field supports a fraction of that. The next filter — repeat orders, stable uptime, service cost — will separate the 2027 winners; the data lane's Nov spike suggests early positioning for exactly that reckoning.
+[h2] 2026 representative rounds (RMB unless noted)
+[th] Company
+[th] Month
+[th] Round
+[th] Amount
+[th] Notable backers
+[th] Tashizhihang
+[td] Apr
+[td] Pre-A
+[td] 3B+
+[td] Hillhouse, Sequoia China
+[th] Galbot
+[td] Mar
+[td] New
+[td] 2.5B (val. ~20B)
+[td] Natl IC Fund III, Sinopec, SAIC, CITIC
+[th] Qianxun
+[td] Feb+Apr
+[td] 2 rounds
+[td] ~3B in 30 days
+[td] Shunwei, Yunfeng, Chaos, JD, Inovance-FFO
+[th] Xingdong Era
+[td] Apr/Jul
+[td] 2 rounds
+[td] 2.5B+
+[td] Chengtong, Jiangxi/GZ funds
+[th] Kunlunhang
+[td] Jun
+[td] 3 rounds
+[td] several B
+[td] Gaorong, Hillhouse, CAS Star, Sinovation
+[th] HX Intelligent
+[td] Oct
+[td] Pre-B+/B
+[td] ~1.7B
+[td] Beijing AI Fund; earlier Xiaomi seed
+[th] Zibianliang
+[td] Jan
+[td] A++
+[td] 1B
+[td] ByteDance, Sequoia China
+[th] D-Robotics
+[td] Mar
+[td] B1
+[td] US$120M
+[td] Didi, Meituan Longzhu, Synstellation
+[th] Jianzhi / GenRobot / RoboScience
+[td] Nov 2
+[td] A+ / new / new
+[td] ~US$100M each
+[td] Data/robotics infrastructure investors
+[th] Euler
+[td] Mar-Oct
+[td] 4 rounds
+[td] 100M+ (angel+)
+[td] Hillhouse, Wuyuan, CMC, Baidu Ventures, Topband
+[p] Compiled from company disclosures and media reports (SSE/36Kr/Chinaventure/OFweek/Sina/Stcn, 2026). Amounts as disclosed; some rounds undisclosed. April 41-deal figure per Morgan Stanley via media; Q1/Q1-4M tallies per IT Juzi and 36Kr. Data-lane Nov 2 rounds per OFweek/Chinaventure reporting.
+[h2] Frequently asked questions
+[h3] How much did China's robot sector raise in 2026?
+[p] Q1: 200+ deals, RMB 30B+; Jan-Apr: 332 deals, RMB 61.3B (humanoid: 55 deals / RMB 25.9B); April alone: 41 humanoid deals (Morgan Stanley). 2026 global humanoid VC already exceeds the full-year 2025 total, ~46% from Asia.
+[h3] What were the biggest rounds?
+[p] Tashizhihang's RMB 3B+ Pre-A (record); Galbot RMB 2.5B at ~RMB 20B valuation; Qianxun ~RMB 3B in 30 days (Lei Jun + Jack Ma-linked leads); Xingdong Era RMB 2.5B+; Kunlunhang several billion; HX Intelligent ~RMB 1.7B for chips.
+[h3] Where did 2026 funding concentrate beyond humanoid integrators?
+[p] Core parts (hands — Linjiedian; joints — Yita), chips (D-Robotics US$120M, HX RMB 1.7B), and especially data companies — Jianzhi/GenRobot/RoboScience each ~US$100M+ on the same day in Nov; also Noritar, Xingyi, Maxinsights.
+[h3] What are the risks in this funding cycle?
+[p] 140+ humanoid integrators (MIIT) vs a market that supports far fewer — a washout is widely expected. Much volume is pre-revenue; the next filter is repeat orders, uptime and service costs. Unitree's RMB 4.2B STAR IPO filing (Mar 2026) is the sector's liquidity test.
+[p] Related reading: The embodied-AI data-collection business · China's companion robot boom · China's humanoid robot race · Tencent's full-stack embodied play · AgiBot Innovation Day.
+[p] Sources: 36Kr — "The 20 robot companies eating half of embodied-AI funding" (Nov 3, 2026), "October robot funding map" (Oct 29, 2026), "Six Little Dragons IPO race" (May 21, 2026), "Humanoids from actors to workers" (Jun 15, 2026), "Euler: four rounds in half a year" (Oct 20, 2026); Chinaventure — "Global capital bets on China robots" (May 13, 2026); Stcn/Sina Finance — "Qianxun RMB 1B: Lei Jun & Jack Ma co-lead" (Apr 7, 2026), Morgan Stanley humanoid report via Sina (May 26, 2026); CNStock/SSE — "Didi, Meituan pile into robots" (Mar 16, 2026); China Securities Journal/CAICT — "Embodied-AI report 2025" (Apr 11, 2026); OFweek — Euler (Oct 12, 2026), B+ funding tag feed (Nov 4, 2026); Shenzhen-based STAR/other media — CyboPal TCL/SCGC round (Oct 26, 2026) and product coverage; QCC — CyboPal corporate records (Nov 3, 2026).
+================================================================================
+FILE: china-humanoid-robot-policy-fund.html
+TITLE: China's Humanoid Policy and Industry Funds, Explained
+DESC: How Beijing, Shanghai, Shenzhen and other provinces are pouring hundreds of billions into humanoid robots — national funds, local industrial parks and the supply-chain mandates.
+[h1] China's Humanoid Robot Policy & Industry Funds, Explained
+[p] China is not just betting on humanoid robots with private capital — entire provincial governments and national funds are backing the industry. Here is how the policy machine works.
+[p] If you follow humanoid robots, you have seen the funding headlines — hundreds of billions of yuan, national industrial funds, and provincial "humanoid robot industrial parks." This is the breakdown of China's humanoid robot policy machinery: who is funding what, and why the state treats humanoids as a strategic industry.
+[h2] Why the state treats humanoids as strategic
+[li] Humanoids sit at the intersection of AI, robotics, semiconductors and advanced manufacturing — all of which Beijing lists as core strategic industries.
+[li] China wants to own the manufacturing of the "next personal computer" rather than import it.
+[li] Local governments compete fiercely to host humanoid champions, offering land, funds and procurement.
+[h2] The funding stack: national, municipal, provincial
+[th] National level
+[td] Big-fund programs and state-linked vehicles
+[td] Backs strategic AI & robotics firms, chip localization
+[th] Municipal (Beijing, Shanghai, Shenzhen)
+[td] City-level humanoid funds & industrial parks
+[td] Shanghai and Beijing have flagship humanoid innovation centers
+[th] Provincial (Zhejiang, Anhui, Guangdong…)
+[td] Provincial funds + land + subsidies
+[td] Pulls startups to build factories and pilot lines
+[th] SOE & strategic investors
+[td] State-linked capital into private startups
+[td] Alibaba, Tencent, Xiaomi and local SOE funds all participate
+[h2] The industrial-park play
+[p] The most visible policy tool is the humanoid robot industrial park. Cities from Beijing to Shanghai to Shenzhen to Hangzhou have carved out zones with subsidized R&D labs, shared test facilities, supply-chain clusters and guaranteed procurement pilots. The effect is a dense ecosystem where a humanoid startup can source reducers, screws, motors and talent within a few kilometers — which is exactly why China's humanoid supply chain is advancing so fast.
+[h2] What it means for you
+[li] For founders: state funds and park access can be decisive — but they come with reporting, localization and job-creation strings.
+[li] For investors: policy money creates momentum and price support, but also crowding and overcapacity risk in some segments.
+[li] For buyers: government-driven pilot deployments (police, hospitals, factories) are creating early real-world demand that private markets will follow.
+[p] The takeaway: China's humanoid bet is not a single fund — it is a layered system of national, city and provincial money wrapped around industrial parks and supply-chain mandates. That is why Chinese humanoid companies can iterate faster and cheaper than anywhere else: the whole state apparatus is pushing in the same direction.
+[h2] Related reading
+[h3] Inside the Money
+[p] How ¥100bn+ flowed into China's humanoid startups.
+[h3] Unitree Robotics — Profile
+[p] Hangzhou's best-selling humanoid maker.
+[h3] AgiBot — Profile
+[p] Shanghai's Huawei-genius-founded humanoid company.
+[h3] UBTECH — Profile
+[p] China's first listed humanoid company (09880.HK).
+[h2] More analysis
+[h3] See who the money is flowing to
+[p] Humanoid and component company profiles in the database.
