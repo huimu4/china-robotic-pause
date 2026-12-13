@@ -1,0 +1,156 @@
+================================================================================
+FILE: china-winverse-ai-deepseek.html
+TITLE: DeepSeek Leads $40M Seed for Winverse AI's Robot Brain
+DESC: DeepSeek is leading a tens-of-millions-dollar seed round in Winverse AI, founded by ex-Tencent chief scientist Han Hu (Swin Transformer author).
+[h1] Winverse AI: DeepSeek Leads Seed Round for Ex-Tencent Scientist Han Hu's Robot Brain Startup
+[p] DeepSeek has agreed to lead a tens-of-millions-dollar seed round in Winverse AI, a stealth-stage Chinese embodied-AI company founded in 2026 by former Tencent chief scientist Han Hu (胡瀚), Bloomberg and multiple Chinese financial outlets reported on October 12, 2026. Post-money valuation is approximately $400 million, with Meituan's Long-Z Investments also committing. The deal has not yet closed.
+[h2] The deal
+[p] According to Bloomberg, first reported on October 12, 2026 and confirmed by Caixin, Sina Finance, 36Kr, Pingwest and Yicai, DeepSeek has agreed to lead Winverse AI's seed round at a post-money valuation of roughly $400 million. The round size is described as "tens of millions of US dollars" — most likely in the $30-50M range. Meituan's venture arm Long-Z Investments (龙珠资本) has also committed capital. People familiar with the matter cautioned that the deal has not closed and valuation and investor list may still shift.
+[h2] Who is Han Hu?
+[p] Han Hu is not a typical robot startup founder. He is the lead author of the Swin Transformer paper (2021), a landmark in computer vision whose hierarchical transformer architecture reshaped modern perception models. A Tsinghua PhD, he previously worked at Microsoft Research Asia and Baidu, and at Tencent he led the Hunyuan vision-language and embodied foundation model team as chief scientist. He left Tencent in 2026 to found Winverse AI.
+[h2] What does Winverse AI actually build?
+[p] The company is still in stealth mode and has not publicly disclosed a product. The positioning, per Pingwest and 36Kr, is to build robot AI models — the software that lets a humanoid understand spoken instructions, reason about unseen environments, and execute complex multi-step tasks, as opposed to the low-level motion control that robot makers have historically handled in-house. In short, Winverse AI is aiming to be the "brain" layer, not the body.
+[p] One nuance from 36Kr: some investors view Winverse AI less as a full-stack embodied-AI company and more as a model efficiency and training acceleration play — which is exactly DeepSeek's home turf. The bet is that Han Hu, with his CV foundation-model background, can build VLA (vision-language-action) stacks that train and infer cheaply, the same way DeepSeek cut LLM inference costs.
+[h2] Why this matters for the Chinese robotics stack
+[th] Layer
+[th] Who
+[th] What they make
+[td] Robot brain (VLA / foundation model)
+[td] Winverse AI, Galbot, AgiBot internal, Physical Intelligence rivals
+[td] Perception + language + action reasoning
+[td] Reduced hardware
+[td] Unitree, Fourier, UBTech, UBTECH, Walker, etc.
+[td] Humanoid bodies
+[td] Key components
+[td] Leaderdrive, Laifual, Welling, Sanhua, Topstar
+[td] Harmonic reducers, actuators, screws
+[td] LLM backbone
+[td] DeepSeek, Qwen, Hunyuan
+[td] General reasoning
+[p] The DeepSeek bet is a structural signal: rather than competing with OpenAI's Figure AI by building a humanoid itself, DeepSeek founder Liang Wenfeng has reportedly been meeting intensively with embodied-AI founders across China. The strategy is to supply the general-reasoning backbone (DeepSeek LLMs) and back the VLA application layer (Winverse AI) for the whole Chinese humanoid supply base — Unitree, Fourier, UBTech, etc.
+[h2] What to watch
+[li] First product reveal. Winverse AI has not shown any robot demo. Expect a 2027 launch tied to a hardware partner — likely a Chinese humanoid maker rather than a DeepSeek-branded robot.
+[li] DeepSeek's embodied strategy. Liang Wenfeng's reported meetings with multiple embodied founders suggest more investments may follow.
+[li] Talent retention. Han Hu's team is drawn from Tencent Hunyuan, MSRA and Baidu; retention through the stealth phase is the near-term risk.
+[li] Closed round confirmation. The deal has not formally closed as of press time.
+[h2] Frequently asked questions
+[h3] What is Winverse AI?
+[p] Winverse AI is a stealth-stage Chinese embodied-AI startup founded in 2026 by Han Hu (胡瀚), former chief scientist at Tencent for the Hunyuan vision-language and embodied foundation model team. The company builds AI models that let humanoid robots understand spoken instructions and handle complex real-world tasks, rather than only executing pre-programmed motions.
+[h3] Who is funding Winverse AI?
+[p] DeepSeek has agreed to lead Winverse AI's seed round at a valuation of roughly $400 million, according to Bloomberg and Chinese financial media reports on October 12, 2026. Meituan's Long-Z Investments (龙珠资本) has also committed. The round has not yet closed and terms may still change.
+[h3] Who is Han Hu, Winverse AI's founder?
+[p] Han Hu is the author of the Swin Transformer, one of the most influential computer-vision papers of the 2020s, and a Tsinghua PhD who previously worked at Microsoft Research Asia and Baidu. At Tencent he led the vision-language and embodied foundation model team before leaving to found Winverse AI in 2026.
+[h3] Why is DeepSeek investing in robotics?
+[p] The DeepSeek bet is on the robot 'brain' rather than the body. Rather than building its own humanoid hardware, DeepSeek founder Liang Wenfeng is reportedly meeting with embodied-AI founders across China and backing the model-layer companies — like Winverse AI — that will supply the reasoning and VLA (vision-language-action) stacks for Unitree, Fourier, UBTech and other Chinese robot makers. This mirrors how OpenAI backed Figure AI.
+[h3] How does Winverse AI compare to other Chinese embodied AI startups?
+[p] Winverse AI is a software-only 'robot brain' company, positioning it against Pudong-based Galbot, Beijing-based Physical Intelligence (PI) rivals and Tsinghua-founded AgiBot's internal model team. Its $400M seed valuation puts it immediately in the top tier of Chinese embodied-AI startups, on par with 1X and Figure AI's early rounds.
+[h2] Related reading
+[h3] China Harmonic Drive Reducer Suppliers: Leaderdrive vs HDS
+[p] The mechanical side of the same humanoid stack.
+[h3] AgiBot Just Made 20,000 Robots. What Happens Next?
+[p] The Tsinghua-founded humanoid maker that needs brains like Winverse AI's.
+[h3] Is Roborock Chinese? Where Are Roborock Vacuums Made?
+[p] China's consumer robot champion.
+[h3] China Service Robotics Market: Size, Growth & Key Players (2026)
+[p] Market context for embodied AI.
+================================================================================
+FILE: deep-robotics-ipo-prospectus-2026.html
+TITLE: DEEP Robotics' STAR Filing: Dogs Sell, Humanoids Don't
+DESC: Hangzhou's DEEP Robotics (云深处) filed for a STAR Market IPO in May 2026 seeking RMB 2.5B at a ~RMB 13.9B valuation.
+[h1] DEEP Robotics' STAR Market Filing: The Robot Dog Company That Makes Money Everywhere Except Humanoids
+[p] Hangzhou's DEEP Robotics is the only Chinese quadruped maker whose audited numbers have been public twice — once for 2025, when it turned its first profit, and again for H1 2026, when it lost money while revenue doubled. Its prospectus is the clearest view yet of how the robot-dog business actually earns: an 85% grip on power-grid inspection, quadruped revenue shrinking as a share, wheeled-legs rising, and six humanoids sold in six months.
+[h2] 1. Who DEEP Robotics is
+[p] Founded in November 2017 in Hangzhou by Zhu Qiuguo, a Zhejiang University professor, DEEP Robotics built its name on the "Jueying" (绝影) quadruped line and became one of the "six little dragons of Hangzhou" alongside Unitree. Its product ladder now runs four steps: X-series industry quadrupeds (the X20/X30 class), Lite-series quadrupeds for research and commercial service, Lynx M (山猫) wheeled-legged robots, and the DR humanoid series — DR01 in August 2024, DR02 in October 2025.
+[p] Shareholders include JD.com and dozens of new investors who entered in the year before filing; Zhu holds 31.05% of voting rights. The products ship to 45 countries, with operations claimed across 50 countries and 1,200+ industry scenarios. Overseas revenue was roughly 20% in 2025.
+[h2] 2. The profit that appeared and then disappeared
+[p] The 2025 numbers were the sector's proof point: revenue RMB 340M, net profit RMB 28.68M, and an R&D ratio of 31.52% cumulated over three years. That made DEEP one of very few companies anywhere selling legged robots at a profit.
+[p] Six months later the profit was gone. H1 2026 revenue RMB 259M (+117.67%) — the fastest growth in its history — came with a net loss of RMB 8.81M and a recurring loss of RMB 18.60M, a wider gap than the headline figure because non-recurring items flattered the result. The mechanism is visible in the unit prices: the Lynx M's average selling price fell from RMB 197,600 to RMB 187,100, quadruped gross margin softened, and R&D kept climbing — 2025 R&D alone was RMB 84.3M, of which RMB 22.55M went to industry-grade humanoid development, the second-largest project that year.
+[p] This is the shape of the whole Chinese quadruped market in one income statement: volume up, price down, margin compressed, and the next product generation funded out of current gross profit.
+[h2] 3. What actually sells: the revenue mix shift
+[p] The most under-reported part of the filing is the mix. Quadrupeds are no longer the story — they are the base:
+[th] Product line
+[th] 2025 revenue share
+[th] H1 2026 share
+[th] Unit economics
+[th] X-series (industry quadruped)
+[td] ~73% of company revenue
+[td] —
+[td] 2025: 681 units, RMB 196M, RMB 287,500 per unit, gross margin 54.35%
+[th] Lite-series (research / commercial)
+[td] —
+[td] —
+[td] 2025: 1,850 units, RMB 51.3M (~RMB 27,700 per unit)
+[th] Lynx M (wheeled-legged)
+[td] 22.11%
+[td] 34.89% (RMB 90.2M)
+[td] H1 2026: 482 units (vs 377 in all of 2025), ASP RMB 187,100
+[td] <1% (1 unit)
+[td] 1.08% (RMB 2.79M)
+[td] H1 2026: 6 units, ~RMB 465,000 average
+[p] Two readings matter. First, the industry quadruped is the profit engine: 681 units at RMB 287,500 with a 54.35% gross margin is a genuinely good business, and it is the only line in the sector whose margin is disclosed. Second, the growth is coming from wheeled legs, not quadrupeds — 482 units in six months versus 377 in all of 2025, and a revenue share up almost 13 points. Wheeled-legged robots are cheaper to make, far more energy-efficient on flat industrial ground, and much easier to sell into factories and warehouses than stairs-climbing quadrupeds. That is why DEEP's product ladder is bending that way.
+[h2] 4. The moat: 85% of a niche nobody else wants to fight for
+[p] DEEP's defensibility is not brand or price — it is certification, integration and installed base in power inspection. The company has sold 300+ units for power inspection, deployed across 100+ substations operated by State Grid and China Southern Power Grid, including converter stations, wind farms, substations and water-hub tunnels, plus projects overseas. Third-party estimates put its share of that niche above 85% and its share in firefighting above 90%.
+[p] That concentration explains the revenue structure: 79.33% of 2025 revenue came from industrial applications (up from 69.29% in 2023 and 78.09% in 2024), with research/education and commercial service making up the rest. It also explains the customer list: State Grid, China Southern Power Grid, fire brigades — state and state-owned buyers, not developers.
+[p] The trade-off is real. Five largest customers were 43.19% of revenue in 2023, and heavy reliance on grid procurement means the business rises and falls with a single buyer's annual budget — State Grid's inspection-robot tenders are the single most important variable in DEEP's income statement. The company itself flags the need to reduce dependence on integrators and build direct end-customer sales and service capability.
+[h2] 5. The RMB 2.5B raise: mostly for compute cards
+[p] The four projects are unambiguous about where the money goes:
+[th] Project
+[th] Amount
+[th] Share
+[th] Embodied algorithms & models R&D
+[td] RMB 1.169B
+[td] 46.72%
+[th] Robot body & solutions R&D
+[td] RMB 554M
+[td] 22.14%
+[th] Embodied robot base construction
+[td] RMB 552M
+[td] ~22%
+[th] Embodied robot industrialization
+[td] remainder
+[td] —
+[p] The largest single line — RMB 1.169B for algorithms and models — is more than seven times DEEP's entire three-year R&D spend of RMB 155M, and 95%+ of its equipment budget is for compute cards. Read that as a statement of strategy: DEEP believes the next defensible layer is not the body but the VLA-style model trained on its own inspection data, and it intends to buy its way into that layer before rivals do. At 18% new shares, the raise implies a valuation near RMB 13.9B.
+[p] The valuation is the controversy. Chinese financial press calculated DEEP's issue P/E at roughly 3.2x Unitree's — defensible only if the profit is durable, which the H1 2026 loss puts in question.
+[h2] 6. The humanoid problem: six units
+[p] Here the filing is brutal about the narrative gap. DEEP sold one humanoid in all of 2025, then six in H1 2026 for RMB 2.79M (1.08% of revenue). Unitree shipped roughly 7,000 humanoids in the same half. DEEP's own risk section acknowledges the gap in shipment scale versus Unitree-class peers.
+[p] The strategy, though, is not to compete for the general-purpose humanoid market. DR02 was launched in October 2025 as the industry's first IP66-rated all-weather humanoid — dust-tight, resistant to heavy rain and high-pressure jets, operating from -20°C to 55°C, 175–180cm tall, ~78kg, 31 active degrees of freedom. The pitch is weather, not charm: a robot that can patrol a substation in a downpour, work a cold-storage room and then a hot workshop in the same shift. DR02 units ran live traffic-direction tests at Hangzhou's Xixi Wetland and downtown intersections during the National Day holiday, and a DR02-based robot traffic officer worked the 2026 Hangzhou Marathon.
+[p] That is a coherent "industry-grade humanoid" bet — and it is also why the units are expensive (~RMB 465,000 average, with configured units reported near RMB 1.09M to a university buyer) and rare. DEEP is not trying to win the humanoid volume race; it is trying to extend its inspection franchise into places wheels and quadrupeds cannot reach.
+[h2] 7. Risks worth watching
+[li] Price deflation across every line. X-series ASP was RMB 287,500 in 2025; the Lynx M fell below RMB 190,000; the Lite series sells near RMB 27,700. Volume growth is partly bought with price.
+[li] Customer concentration in state procurement. Grid and fire budgets are lumpy and cycled; a slow tender year shows up immediately.
+[li] The profit is one year old. 2025 was the first profitable year; H1 2026 already reversed it. A STAR Market listing on a 3.2x-higher P/E than Unitree needs a second profitable year to hold.
+[li] Review speed. Unitree cleared the STAR Market in 73 days; DEEP has been under inquiry since May 2026, with the exchange pressing on unit prices and humanoid volumes.
+[li] Compute spend risk. A RMB 1.17B algorithm program is a bet that inspection data plus VLA models produce a defensible software layer — if it does not, that capital becomes depreciation.
+[h2] The filing at a glance
+[th] Item
+[th] Figure
+[th] Founded / founder
+[td] Nov 2017, Hangzhou; Zhu Qiuguo (Zhejiang University), 31.05% voting rights
+[th] IPO filing
+[td] Accepted May 18, 2026; sponsor CITIC Construction Investment; updated Sept 28, 2026; status "under inquiry"
+[th] Raise / implied valuation
+[td] RMB 2.503B / ~RMB 13.9B (18% new shares)
+[th] 2024 revenue / net result
+[td] RMB 103M / −RMB 13.3M
+[th] 2025 revenue / net result
+[td] RMB 340M / +RMB 28.68M (first profit)
+[th] H1 2026 revenue / net result
+[td] RMB 259M (+117.67%) / −RMB 8.81M (recurring −RMB 18.60M)
+[td] Quadrupeds 53.21%, Lynx M 34.89%, humanoids 1.08%
+[th] Industrial applications
+[td] 79.33% of 2025 revenue
+[td] 300+ units, 100+ State Grid / China Southern substations, est. >85% niche share
+[th] Footprint
+[td] 45 countries sold, ~20% overseas revenue (2025)
+[p] Figures from the Sept 28, 2026 prospectus update and the Aug 7, 2026 inquiry reply (SSE), plus reporting by 36Kr, Southern Plus, Yicai, Jiemian, Securities Times and Sina Finance. Niche-share figures (>85% power inspection, >90% firefighting) are third-party estimates cited in Chinese press, not company-disclosed. Average humanoid price is derived from disclosed revenue and unit count.
+[h2] Frequently asked questions
+[h3] How much revenue did DEEP Robotics make in 2025 and H1 2026?
+[p] RMB 340M in 2025 (from RMB 103M in 2024) with net profit of RMB 28.68M — its first profitable year. H1 2026 revenue was RMB 259M (+117.67%) with a net loss of RMB 8.81M and a recurring loss of RMB 18.60M.
+[h3] Why profitable in 2025 but loss-making in H1 2026?
+[p] Revenue doubled while average selling prices fell across all lines (Lynx M from RMB 197,600 to RMB 187,100), gross margin softened and R&D stayed high — three-year R&D equals 31.52% of revenue, with RMB 22.55M of 2025's RMB 84.3M going to industry-grade humanoids.
+[h3] What share of revenue comes from quadrupeds?
+[p] 97.94% in 2023, 73.34% in 2025, 53.21% in H1 2026. Lynx M wheeled-legs rose from 22.11% to 34.89%; humanoids were RMB 2.79M (1.08%) on six units.
+[h3] How strong is DEEP in power-grid inspection?
+[p] 300+ units sold for inspection across 100+ State Grid and China Southern substations; third-party estimates put its niche share above 85% and firefighting above 90%. Industrial applications were 79.3% of 2025 revenue.
+[p] Related reading: China's quadruped market map 2026 · AgiBot vs Unitree · Unitree Q3 2026 results · The industrial-robot share battle · 2026 funding heat map.
+[p] Sources: SSE prospectus update (Sept 28, 2026) and inquiry reply (Aug 7, 2026); 36Kr — "DEEP chases STAR Market: H1 revenue RMB 260M, net loss RMB 8.81M, raising RMB 2.5B" (Sept 29, 2026); Southern Plus — "humanoids sold six units in half a year" (Sept 30, 2026); Securities Times — 2025 revenue and profit (May 19, 2026); Yicai — "profitable in 2025, one humanoid sold" (2026); Jiemian — revenue mix 69.29%/78.09%/79.33% (May 24, 2026); Sina Finance — X-series 681 units at RMB 287,500 and 54.35% margin (May 19, 2026), Lynx M price decline (Sept 29, 2026), RMB 13.9B valuation and use of proceeds (Sept 29, 2026), 3.2x Unitree P/E (Oct 8, 2026), 31.05% voting rights (Sept 30, 2026); 36Kr — >85% power-inspection share (Aug 14, 2026); Gelonghui — >90% firefighting share (Aug 10, 2026); DEEP Robotics — DR02 launch (Oct 2025); EET-China — RMB 1.09M humanoid sale to a university (Nov 12, 2026); Global Times — DR02 traffic officer at Hangzhou Marathon (Nov 1, 2026).

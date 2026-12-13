@@ -1,0 +1,154 @@
+================================================================================
+FILE: china-robot-vacuums.html
+TITLE: Robot Vacuums: Ecovacs vs Roborock vs Dreame vs Narwal
+DESC: Compare Chinese robot vacuums in 2026: Ecovacs vs Roborock vs Dreame vs Narwal.
+[h1] Why Chinese Robot Vacuums Rule the World
+[p] Before the humanoid hype, there was a quieter Chinese victory: the robot vacuum. Three brands — Ecovacs, Roborock and Narwal — turned a niche gadget into a category the world buys from China.
+[p] While the world was watching humanoid robots in 2025, a quieter Chinese export was already in millions of homes: the robot vacuum. China is the world's largest market for these machines — and the world's largest exporter of them. It is the clearest proof that Chinese robotics can win a global consumer category, not just an industrial one.
+[h2] The pioneer: Ecovacs
+[p] Suzhou's Ecovacs (科沃斯) started in 1998 as a vacuum-cleaner OEM — a factory making other people's products. Then its founder, Qian Dongqi, a former tool-factory manager, made a bet: that the vacuum could clean by itself. The pivot created the Deebot brand and effectively invented China's robot-vacuum category. Ecovacs listed in 2018, and two decades on it remains one of the world's largest robot-vacuum makers by revenue.
+[h2] The technologist: Roborock
+[p] Beijing's Roborock (石头科技) came from a different world: Xiaomi-backed engineers, led by Chang Jing, who treated a vacuum as a software-hardware integration problem. Its lidar-equipped machines mapped homes room by room, and its engineering culture made it one of the most profitable consumer robotics firms in China. Listed on the STAR Market in 2020, Roborock consistently ranks among the world's top robot-vacuum brands by revenue.
+[h2] The design challenger: Narwal
+[p] Dongguan's Narwal (云鲸) attacked a different pain point: the mop. Its self-cleaning mop robots — robots that wash their own mop pads — became a hit and turned Narwal into a global brand, with overseas orders reaching the hundreds of millions of yuan in 2026 and a strategic partnership with European group Sebo. Founded by Zhang Junbin, an XbotPark protégé, Narwal is now valued above 10 billion yuan.
+[p] Why China wins at robot vacuums: a dense supply chain for motors, batteries and sensors; brutally fast iteration cycles; and a huge home market that generates the data and the scale to make products better — and cheaper — than anyone else can.
+[h2] The pattern beyond vacuums
+[p] The robot-vacuum story is not a one-off. China is repeating the same playbook in commercial cleaning robots — Gausium now mops floors across dozens of countries — and in the humanoid race. Build the supply chain, iterate fast, price aggressively, then take the product global. The vacuum was the first proof; the humanoid may be the next.
+[h2] Related reading
+[h3] Service & Cleaning Companies
+[p] Gausium, Narwal, Roborock and Ecovacs in the full company landscape.
+[h3] How the Ecosystem Was Built
+[p] From the "robot replacement" boom to XbotPark — the history that produced these brands.
+[h3] The Humanoid Robot Race
+[p] The next act of the same playbook — seven companies chasing the world's humanoid market.
+[h3] Company official sites
+[p] Narwal ↗ · Gausium ↗ · Roborock ↗ · Ecovacs ↗
+[h2] More analysis
+[h3] See the machines they build
+[p] From self-cleaning mops to 10 m/s humanoids — explore the full product line-up.
+================================================================================
+FILE: china-surgical-robots-vs-intuitive-davinci.html
+TITLE: China's Surgical Robots vs da Vinci: The $1M Gap
+DESC: MicroPort MedBot Toumai (200+ global orders), Tinavi TiRobot (40% China ortho share) and Jingfeng take on Intuitive da Vinci.
+[h1] China's Surgical Robots vs Intuitive Surgical's da Vinci: Toumai, Tinavi & the Price Gap
+[p] Intuitive Surgical invented robotic surgery and still owns ~60%+ of the global market. But in Chinese hospitals, a pack of domestic challengers — led by MicroPort MedBot's Toumai and Tinavi's TiRobot — is winning tenders at less than half the price. Here is where they match da Vinci, where they still trail, and why the gap matters globally.
+[h2] The two Chinese fronts: laparoscopy and orthopedics
+[p] Chinese surgical robotics competes on two fronts. In laparoscopic (abdominal/pelvic) surgery, the direct da Vinci competitor is MicroPort MedBot's Toumai (图迈) — the first Chinese multi-arm laparoscopic system to win NMPA approval (commercial launch January 2022), which by early 2026 had won 200+ global orders, led Chinese-brand laparoscopic sales, and was adopted by six of China's top-100 hospitals. Jingfeng Medical (精锋医疗) runs a multi-port plus single-port platform with 184.8% revenue growth in 2025, and Cornerstone Robotics offers the Sentire platform. In orthopedics, Tinavi (天智航) — the listed pioneer of Chinese surgical robotics — holds roughly 40% of China's orthopedic-robot market with its TiRobot line.
+[h2] The price gap that changes procurement
+[th] System
+[th] Maker
+[th] Type
+[th] Typical system price
+[th] Position
+[td] da Vinci Xi / SP
+[td] Intuitive Surgical (US)
+[td] Multi-/single-port laparoscopy
+[td] ~$1.5M–$2.5M
+[td] Global leader; deepest clinical evidence
+[td] Toumai 图迈
+[td] MicroPort MedBot (HK-listed)
+[td] Laparoscopic / single-port
+[td] ~$0.4M–$0.6M
+[td] #1 Chinese laparoscopic brand; 200+ orders
+[td] TiRobot / 天玑 AIO
+[td] Tinavi 天智航
+[td] Orthopedic
+[td] ~$0.35M–$0.5M
+[td] ~40% China ortho-robot share
+[td] Jingfeng multi/single-port
+[td] 精锋医疗
+[td] Laparoscopic
+[td] discount vs da Vinci
+[td] 184.8% revenue growth (2025)
+[p] The ~40–60% price difference is decisive in China's tender-driven hospital market, where public procurement increasingly favors domestic equipment and steep tariffs raise the cost of foreign imports. Intuitive still holds ~42% of China's minimally-invasive surgical robot market by some 2025 estimates (~198 da Vinci units across 72 tertiary hospitals), but every new tender is contested.
+[h2] Where da Vinci still wins
+[p] The price gap does not mean parity. Intuitive's moat is not hardware — it is clinical evidence depth (8M+ procedures, a vast instrument ecosystem, surgeon training programs and long-term outcome data) and regulatory penetration worldwide. Chinese systems have shorter track records, a narrower range of specialty instruments, and limited outside-China regulatory clearances. They win on cost and domestic policy; da Vinci wins on proven outcomes and global trust. The realistic near-term trajectory is not takeover but a two-tier market: Chinese systems scale across Chinese and emerging-market hospitals on price; da Vinci defends premium academic and Western markets on evidence.
+[h2] What to watch
+[li] Single-port systems: Toumai's single-port laparoscopic system (NMPA-approved in urology, general surgery and gynecology in 2025) directly matches da Vinci SP's headline feature — watch cadence.
+[li] Overseas clearances: whether MicroPort MedBot and Jingfeng win CE/FDA clearance, which would turn a domestic price story into a global one.
+[li] Procedure volume per system: da Vinci averages ~326 cases/unit/year in China vs ~248 industry average; utilization, not installed base, decides the winner.
+[h2] Frequently asked questions
+[h3] Can Chinese surgical robots compete with da Vinci?
+[p] Yes in tenders and price: MicroPort MedBot's Toumai has won 200+ global orders and leads Chinese-brand laparoscopic sales; Tinavi's TiRobot holds about 40% of China's orthopedic-robot market. They typically cost 40–60% less than da Vinci.
+[h3] How much cheaper is a Chinese surgical robot than da Vinci?
+[p] Chinese multi-arm laparoscopic systems like Toumai cost roughly $400,000–$600,000 and orthopedic robots like TiRobot $350,000–$500,000, versus about $1.5M–$2.5M for a da Vinci system.
+[h3] Does Intuitive still dominate China?
+[p] Intuitive still leads overall (~42% of China's minimally-invasive surgical robot market in 2025, ~198 da Vinci units across 72 tertiary hospitals), but Chinese brands are winning domestic tenders and tariffs favor local procurement.
+[h3] Who are the leading Chinese surgical robot companies?
+[p] MicroPort MedBot (Toumai, HK-listed), Tinavi (TiRobot orthopedic), Jingfeng Medical (multi- and single-port laparoscopic, 184.8% revenue growth in 2025), and Cornerstone Robotics (Sentire).
+[h2] Related reading
+[h3] China's Rehabilitation & Exoskeleton Robots
+[p] The adjacent medical-robot segment.
+[h3] China's Industrial Robots: Complete Guide
+[p] How localization plays out across robotics.
+[h3] Humanoid BOM Cost Breakdown
+[p] Cost localization across the wider robotics BOM.
+[h3] China's Robot Exports
+[p] Whether domestic robots go global.
+[h3] Follow the supply chain
+[p] 115+ company profiles and supplier teardowns.
+================================================================================
+FILE: china-welding-robots-estun-vs-fanuc-yaskawa.html
+TITLE: Estun's 10,000-Robot Quarter vs Fanuc, Yaskawa
+DESC: Estun has led all-brand industrial-robot shipments in China for six straight quarters and shipped 10,000+ units in Q2 2026.
+[h1] China's Welding Robots Beat Fanuc & Yaskawa: Estun's 10,000-Robot Quarter
+[p] For two decades the "four families" — Fanuc, Yaskawa, ABB, KUKA — owned Chinese factory automation. In 2025 a Nanjing welding-robot maker named Estun shipped more units in China than any of them. Here is how that happened, and what it means for welding, EV and general-purpose robotics buyers.
+[h2] The quarter that broke the four-family grip
+[p] The "four families" — Fanuc (Japan), Yaskawa (Japan), ABB (Switzerland) and KUKA (Germany) — defined industrial robotics in China for two decades, and welding was their fortress: automotive lines demanded arc consistency, repeatability and safety certifications that only they seemed to hold. That ended quietly. In 2025 Estun took the top spot among all brands in China, local and foreign, with ~10.6% share and ~25% annual shipment growth. By Q2 2026 it shipped more than 10,000 robots in a single quarter — a first for a Chinese brand — and has now led domestic-brand shipments for eight straight years. Inovance, Siasun and EFORT are close behind.
+[h2] Why welding was the beachhead
+[p] Welding is the right beachhead for a domestic challenger: it is high-volume, repetitive, and less demanding than aerospace or microelectronics precision, yet it rewards deep application engineering. Estun's decisive move was acquiring Cloos, the German arc-welding specialist, giving it world-class welding know-how overnight. It then vertically integrated the rest of the stack — own servo motors, motion controllers and drivers — which let it price a complete welding cell at roughly 60–70% of a Fanuc/Yaskawa equivalent and win the fast-growing EV, photovoltaic, energy-storage and lithium-battery lines that need local service within hours, not weeks.
+[h2] The scoreboard: China market share 2026
+[th] Player
+[th] Origin
+[th] China share (trend)
+[th] Position
+[td] Estun 埃斯顿
+[td] Nanjing
+[td] ~10.6% (rising, #1 all-brand)
+[td] Six-axis, welding, cobots; owns Cloos; own servo/control
+[td] Inovance 汇川
+[td] Shenzhen
+[td] ~8.8% (rising fast)
+[td] SCARA, servo systems
+[td] KUKA (Midea)
+[td] Germany/China
+[td] ~10% (held)
+[td] Localized under Midea ownership since 2016
+[td] Fanuc
+[td] Japan
+[td] ~9% (down from 20%+ peak)
+[td] Once the China leader; ceding volume
+[td] ABB
+[td] Switzerland
+[td] declining
+[td] Sold robotics business to SoftBank (~$5.375B)
+[td] Siasun 新松 / EFORT 埃夫特
+[td] Shenyang / Wuhu
+[td] ~7% / mid single
+[td] AGVs, cobots; welding stations
+[h2] Where the foreigners still win
+[p] The decline is a volume story, not a total-victory story. Fanuc and Yaskawa still lead in the highest-precision niches — luxury automotive body-in-white, semiconductor handling, and the tightest tolerance cells where decades of motion-control IP and global service networks matter. ABB's exit looks like a retreat, but SoftBank's robotics bet (it also owns Boston Dynamics) signals consolidation rather than abandonment. KUKA's Midea ownership makes it, effectively, a Chinese competitor with a German brand. The realistic read: Chinese robots won welding and general handling; foreign brands hold the precision crown, and that split is now the baseline assumption for any automation buyer.
+[h2] What it means for buyers
+[li] Cost: a six-axis Chinese welding robot runs roughly 60–70% of a comparable Fanuc/Yaskawa, and total installed cost is lower still with local engineering.
+[li] Speed: EV/PV/lithium lines iterate fast; local suppliers deliver service, cells and changes in days versus weeks.
+[li] Caveat: for the tightest automotive and semiconductor cells, verify cycle-time accuracy and certification before defaulting to the cheapest option.
+[h2] Frequently asked questions
+[h3] Who is the largest industrial robot maker in China now?
+[p] Estun Automation led all-brand industrial-robot shipments in China in 2025 with about 10.6% share, and in Q2 2026 became the first domestic brand to ship more than 10,000 robots in a single quarter (MIR DATABANK).
+[h3] What happened to Fanuc, Yaskawa, ABB and KUKA in China?
+[p] Fanuc's China share fell from a peak above 20% to around 9%; ABB sold its robotics business to SoftBank for about $5.375B; KUKA, owned by Midea since 2016, keeps roughly 10%. Combined domestic-brand share in China has passed 56%.
+[h3] Are Chinese welding robots as good as Fanuc or Yaskawa?
+[p] For high-volume welding, sheet metal, PV and lithium-battery lines, Estun (which acquired Cloos), EFORT and Siasun match foreign specs at lower cost and faster local service; foreign brands still lead the highest-precision automotive and semiconductor niches.
+[h3] Why did Estun overtake the foreign families?
+[p] Vertical integration (its own servo motors and controls), pricing at roughly 60–70% of foreign robots, local welding-engineering capability, and EV/PV/new-energy demand that rewards fast local support.
+[h2] Related reading
+[h3] Chinese Robot Arms vs ABB & KUKA
+[p] The broader industrial-arm comparison beyond welding.
+[h3] China's Industrial Robots: Complete Guide
+[p] The install base, policy and market structure.
+[h3] China's Cobots vs Universal Robots
+[p] The collaborative-robot flank of the same battle.
+[h3] Humanoid BOM Cost Breakdown
+[p] How the same cost localization plays out in humanoids.
+[h3] Follow the supply chain
+[p] 115+ company profiles and supplier teardowns.
