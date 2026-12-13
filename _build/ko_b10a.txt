@@ -1,0 +1,255 @@
+================================================================================
+FILE: china-educational-robots-market.html
+TITLE: China's Educational Robot Market: Size, Policy, Players
+DESC: China's educational robot market: RMB 1.07B hardware sales in H1 2025 (+12.5%), RMB 3.9B by 2029 (IDC).
+[h1] China's Educational Robot Market: Size, Policy & the Companies Teaching Robots in Schools
+[p] No country buys educational robots like China. Policy puts coding and robotics into K-12 classrooms, after-school chains add recurring demand, and the hardware is made domestically. Here is the market in numbers — and who is selling into it.
+[p] Educational robots are the most policy-sensitive corner of China's robotics market: when Beijing decides classrooms should teach robots, the market follows. That is exactly what has happened since the State Council's 2017 AI plan, and why IDC tracks the segment separately.
+[h2] The market in numbers
+[p] IDC data, compiled with 观研天下, show China's educational-robot hardware sales reached RMB 1.07 billion in H1 2025, up 12.5% year-on-year, and forecast the market to reach RMB 3.93 billion by 2029 as classroom penetration deepens across more provinces. Verified Market Reports sizes China's early-childhood education robot segment at $0.40 billion in 2024, growing to $0.45 billion in 2025 and $1.20 billion by 2033 (~13.8% CAGR). In the software layer — curricula, coding platforms, AI teaching aids — Global Growth Insights gives China $0.18 billion, about 30% of the global education-robot software market, growing at 24%, the fastest of the major markets.
+[th] Metric
+[th] Value
+[th] Source
+[td] Hardware sales, H1 2025
+[td] RMB 1.07B (+12.5% YoY)
+[td] IDC
+[td] Hardware sales, 2029 forecast
+[td] RMB 3.93B
+[td] IDC
+[td] Early-childhood segment
+[td] $0.40B (2024) → $1.20B (2033)
+[td] Verified Market Reports
+[td] Software segment (China share)
+[td] $0.18B · 30% of global · 24% CAGR
+[td] Global Growth Insights
+[td] Global context
+[td] $2.07B (2026) → $4.11B (2031), 14.7% CAGR
+[td] Mordor Intelligence
+[h2] Why China buys: the policy machine
+[p] The demand is not organic — it is engineered, in layers:
+[li] National curriculum: the New Generation AI Development Plan (2017) and follow-on education ministry guidance push AI literacy and programming into primary and secondary schools; robotics is the sanctioned vehicle.
+[li] 素质教育 (quality-oriented education) reforms: after the "double reduction" (双减) policy squeezed exam-prep tutoring, parents and schools redirected budgets to STEM and robotics programs — a documented driver of demand since 2022.
+[li] Competitions and certification: provincial and national robot contests (教育部 white-list competitions) create recurring hardware purchases every season, and many tie to college-admission bonus points.
+[li] Franchise training chains: national after-school robotics networks such as ROBOROBO (乐博乐博) buy kits in bulk and standardize curricula — a repeatable channel for hardware makers.
+[h2] The vendors: UBTECH, Makeblock, Dobot, Abilix
+[th] Company
+[th] Education line
+[th] Positioning
+[td] UBTECH (优必选)
+[td] uKit, Alpha mini, Jimu
+[td] Humanoid-adjacent education robots + AI classes
+[td] Makeblock (童心制物)
+[td] mBot, mTiny, Codey Rocky
+[td] Modular kits for K-12, global export leader
+[td] Dobot (越疆)
+[td] Magician, Nova
+[td] Desk-top robot arms for higher-ed and vocational schools
+[td] Abilix (能力风暴)
+[td] Evolution series
+[td] Competition robotics pioneer, 20+ years in schools
+[p] Makeblock is the strongest export brand (its mBot is used in schools across the US and Europe), while UBTECH bundles its education line with the humanoid story that dominates Chinese headlines. Dobot's arms are the standard for China's vocational-education robotics track, and Abilix remains the competition-culture veteran.
+[h2] China vs. the US and Japan
+[p] China is the largest hardware producer and the biggest single-country software market for educational robots — policy-driven scale no other market can match. Japan leads in high-end humanoid research kits (SoftBank's Pepper legacy, and research platforms), and the US leads in software and coding curricula (LEGO SPIKE, Wonder Workshop, VEX), but neither has the K-12 policy mandate China does. The trade pattern reflects this: China exports hardware kits at scale (Asia-Pacific held 41.2% of global educational-robot demand in 2025, per Emergen Research), while importing premium curricula and platforms.
+[h2] What to watch
+[li] AI-in-education pilots — provincial programs that bundle robots with large language models could re-ignite hardware upgrades in 2027.
+[li] Franchise consolidation — if leading chains standardize on one kit vendor, hardware share will concentrate fast.
+[li] Export growth of modular kits — Makeblock and rivals are the Chinese brands US and EU schools actually meet.
+[h2] Frequently asked questions
+[h3] How big is China's educational robot market?
+[p] IDC: RMB 1.07 billion hardware sales in H1 2025 (+12.5% YoY), projected to reach RMB 3.93 billion by 2029. Verified Market Reports sizes the early-childhood segment at $0.40B (2024) → $1.20B (2033).
+[h3] What is driving educational robot demand in China?
+[p] Government policy: the New Generation AI Development Plan pushes coding and robotics into K-12, quality-oriented-education reforms redirect tutoring budgets to STEM, and white-list robot competitions create recurring hardware demand.
+[h3] Who are the main educational robot companies in China?
+[p] UBTECH (education humanoids), Makeblock (modular K-12 kits), Dobot (desktop arms for vocational schools), Abilix (competition robotics), plus franchise chains like ROBOROBO.
+[h3] How does China compare with the US and Japan in educational robots?
+[p] China is the largest hardware producer and biggest single-country software market; Japan leads in research-grade humanoid kits; the US leads in coding curricula and platforms. China's edge is policy-mandated K-12 scale.
+[h2] Related reading — China's robot markets
+[h3] China Robotics Market Size 2026: The Data Behind the World's #1 Robot Market
+[p] Total market, cloud robotics, clean-room robots and the official MIIT numbers.
+[h3] How China Conquered Industrial Robots
+[p] From import dependence to 13 years as the world's largest market.
+[h3] The Humanoid Robot Race
+[p] China's 140+ humanoid startups and the race to mass production.
+[h3] Chinese Robot Startup Funding
+[p] Where the capital went in 2025–26 and which segments raised the most.
+[h3] How China Conquered the Global Robot-Vacuum Market
+[p] The service-robot segment where Chinese brands ship 85%+ of global volume.
+[h2] Related company profiles
+[h3] Browse the full database
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-embodied-ai-data-collection-business.html
+TITLE: China's Embodied-AI Data Business: ¥500 an Hour
+DESC: China has built 100+ embodied-AI data collection centers turning human teleoperation into robot training data.
+[h1] China's Embodied-AI Data Collection Business: ¥500/Hour Teleop Data, 100+ Training Centers, and a "Buy the Robot, Buy Back the Data" Debate
+[p] Robots don't learn from the internet the way chatbots do — someone has to physically move them, record the motion, and sell the result. China has turned that into an industry: more than 100 data collection centers by mid-2026, market rates of ¥500–1,000 per hour for gold-standard teleoperated data, a ~90% data gap analysts say stands between today's models and a mature embodied brain — and a heated argument over whether part of the industry's revenue is real.
+[h2] Why data became the bottleneck
+[p] Large language models got lucky: centuries of text and billions of web pages gave them roughly 300 trillion tokens of ready-made training material. Robots cannot use any of it. A robot needs multimodal interaction data — task instructions, environmental observations, joint states, force and touch feedback, and execution results — recorded in sequence, in the physical world, through the machine's own body. That data was never systematically captured before, and it cannot be scraped.
+[p] The shortfall is enormous. Guojin Securities estimates a mature embodied foundation model needs tens of millions of hours of quality data (and up to hundreds of millions for general intelligence), while the industry currently has only "hundreds of thousands to one million hours" — a supply gap of about 90%. A CAICT-linked estimate puts it even more concretely: to train 1.1 trillion tokens entirely from real-robot collection would require about 21,200 robots working for a full year to produce million-hour-class effective data. Zheshang Securities calculates that as of early 2026, globally available compliant real physical-interaction data is 20× short of what one general embodied model needs. And the payoff is measurable: overseas research cited by CAICT found that roughly doubling pretraining data scale lifted task success rates by about 1.5×.
+[h2] The four data paths — and what each costs
+[p] The 2026 Embodied Data Development Report (China Information Industry Association, CESI Institute 5, Data Element Society) maps the industry's four main collection routes:
+[th] Path
+[th] How it works
+[th] Market economics
+[th] Weakness
+[th] Teleoperated real robot ("gold standard")
+[td] Operator drives a real robot via master arm, VR/AR or motion capture; vision, joints and force recorded synchronously
+[td] ¥500–1,000/hour; falls to ~¥275/hour of effective data at scale; rig >¥200k per set, robot ¥600–700k; operators produce only 2–3 effective hours/day
+[td] Heavy, expensive, ~67% of arm-limit cycle time, no 24/7 output
+[th] Simulation / synthetic
+[td] Programmatic generation in physics engines with randomization, demo amplification, digital twins
+[td] ~1/100 the cost of real-robot data; highest capacity ceiling, lowest marginal cost
+[td] Sim-to-real gap: 89.4% sim success vs ~12% real-home generalization; leading stacks hold fit error under 5%
+[th] No-robot / portable collection
+[td] Humans hold or wear portable devices; trajectories mapped into robot action space
+[td] ¥100–200/hour; ~10× cheaper than teleop; core kit at ~¥10k
+[td] Hard post-processing: SLAM recovery, drift correction, IK re-targeting; hand precision loss
+[th] Internet video extraction
+[td] Convert heterogeneous data into unified formats (RLDSE) and action spaces
+[td] Cheapest; Open X-Embodiment aggregates 60 sub-datasets, 22 robot embodiments
+[td] Modal compression (often one RGB camera); weakest cross-embodiment reuse; 3–5× processing cost
+[p] Source: Embodied Data Development Report 2026 via The Paper (澎湃新闻); CAICT Embodied Intelligence Training Grounds Research Report (2026) via Jiemian. Per-hour figures are market quotes for commissioned collection.
+[p] Industry analysts frame the structural problem as "three absences": no unified operating system ("pre-OS era"), non-standardized hardware and software (one embodiment, one dataset; cross-embodiment adaptation costs 3–5×), and unconverged technical routes (VLA vs world models vs VLM+control), producing data that is "non-standard, expensive, hard to reuse."
+[h2] Who is building the collection industry
+[p] By June 2026 China had 70+ operating training grounds with 46 more built or planned across 18 provincial regions (CAICT); by August, media tallies counted 106 built and 84 operating. Three clusters lead: the Yangtze Delta (Zhejiang alone has 14), Beijing-Tianjin-Hebei and the Pearl River Delta. The Yangtze Delta cluster — Shanghai's Qilin training ground, Zhiyuan's data factory, Galaxea's Suzhou center, Hangzhou's humanoid pilot base and Hefei's pre-training ground — covers over 70,000 m².
+[li] The "Guodi" national network (10 sites): the Beijing Humanoid Robot Innovation Center leads, anchored by Shanghai's Qilin main training ground with 9 branch grounds (Beijing, Henan, Shenzhen, Hebei, Chongqing, Jilin, Yulin in Shaanxi, Changshu and Wujiang in Jiangsu). Beijing's site runs a ~6,000 m² "training school" with mock homes, supermarkets, industrial assembly, chemistry labs and eldercare wards plus a 200 m² optical motion-capture hall.
+[li] Zhiyuan / AgiBot (9 sites): Pudong-Lingang, Chengdu Pidu, Wuxi, Nanchang, Jiaxing, Chongqing, Zhuhai and Guian. Its Shanghai Pudong factory runs 200+ granular scenario tasks across 3,000+ object categories and open-sourced the AgiBotWorld real-robot datasets. With the Shanghai Academy, live data flywheeling lifted long-horizon sub-step scores ~50% versus supervised fine-tuning.
+[li] UBTECH (5 sites): industrial-grade centers in Liuzhou and Zigong run 500+ robots continuously collecting joint torque and tactile data (~400+ effective hours per robot per year); UBTECH says its real-embodiment dataset totals ~11 million entries, 80%+ from industrial scenarios.
+[li] Paxini (5 sites), Leju (5), Luming (3): Paxini's Tianjin "super factory" spans 12,000 m² with annual output targeted in the hundreds of millions of entries, and in May 2026 it completed a compliant export of embodied data. Twelve more companies — JD, Realman, Galaxea, Xinghai, Lens Technology, Zoomlion, Qunhe, Zero-Order, Qupai, Kaipuyun, UQI and more — each run one site.
+[p] Policy has been pushing alongside capital: eight ministries' "AI + Manufacturing" action plan calls for humanoid pilot bases and training grounds, MIIT and SASAC run a "real-scenario training" initiative, and the National Data Administration convened a work session on October 28 stressing "need-driven supply." China has issued 40+ local policy documents on training grounds between 2024 and June 2026, and the National Data Group was formally established on October 20.
+[h2] Seven business models, one dominant one
+[th] Model
+[th] How money is made
+[th] Reference market pricing
+[th] Custom collection services
+[td] Build scenes and operators to a client's model, embodiment and task spec; charge per valid entry, per hour, per robot hour or per project
+[td] Teleop real-robot data ¥500–1,000/hour; other real-robot data ¥200–500/hour; complex tasks priced per scenario
+[th] Standard dataset licensing
+[td] Produce once, license many; buyout, annual subscription or per-scenario
+[td] General/vertical datasets ¥10k–500k per set; industry-exclusive ¥500k–5M; subscriptions ¥50k–500k/year
+[th] Simulation & synthetic data
+[td] Platform license + scenario customization + per-volume compute + real-robot validation
+[td] Sim platforms ¥100k–1M/year; scenes ¥10k–200k each; synthetic ¥0.01–1/frame or ¥0.5–20/entry
+[th] Annotation & processing
+[td] Labor-intensive per-frame/per-trajectory charging
+[td] 2D boxes ¥0.05–0.5; segmentation ¥0.5–5/frame; 3D point clouds ¥1–20/frame; trajectories ¥5–100/entry; QA +10–30%
+[th] Hardware + SaaS subscription
+[td] Sell/lease rigs, gloves, workstations; SaaS fees and maintenance
+[td] Adapted kits ¥20k–200k; gloves ¥5k–50k; workstations ¥100k–500k; SaaS ¥10k–200k/year
+[th] Scene operation & data flywheel
+[td] Run robots in real factories/warehouses/retail; collect data while serving
+[td] RaaS ¥thousands–tens of thousands per robot/month; revenue/data-sharing 5–30%
+[th] Data evaluation & certification
+[td] Third-party quality, standard-compliance and training-fitness checks
+[td] Still mostly internal; no public market prices yet
+[p] Source: Embodied Data Development Report 2026 via The Paper. Custom collection remains the main revenue model; most suppliers sell one-off projects rather than reusable products.
+[p] Who sells? The report divides the field into data suppliers (Paxini, Lightwheel AI 光轮智能, Luming 鹿明, Lingchu 灵初, Mifei, Noyiterobot), platform traders (JD Cloud's embodied-data trading platform, Baidu Smart Cloud's "data supermarket" — commission models still unformed) and public-service operators (Shijingshan Beijing training center, the national innovation center). On the demand side, leading robot makers mostly self-collect; free open datasets dampen paid demand from model companies; and downstream scene customers are still at trial stage, unsure how to open business data or verify ROI. On the funding side, embodied-data pure-plays are drawing capital — Jianzhi Robot (简智机器人, Gen DAS rigs / Gen Matrix governance / Gen ADP production line) announced a $100M Series A+ on November 2, 2026.
+[h2] The controversy: "buy the robot, buy back the data"
+[p] The fastest-growing model has also become the most contested. A typical arrangement: a local state-owned platform funds and builds a data center, buys robot hardware from a company, and the company then buys the data back — for its own model training or resale. On September 9, Mech-Mind founder Shao Tianlan publicly criticized "well-known, highly valued" embodied-AI companies for using such centers plus related-party deals with local governments, investors and suppliers to manufacture revenue ahead of IPOs.
+[p] Industry responses show a spectrum:
+[li] Defense: Lingyu Intelligent (灵御智能) co-founder & CEO Jin Ge — whose own customers are ~50% data centers, ~30% JD 7FRESH-style real scenes and ~20% research/model firms, with centers+scenes contributing 70–80% of order revenue — calls the loop "order agriculture for data": state platforms hold the heavy assets, companies repurchase at below-market prices, and two-shift operation pays back a center in 8–9 months. He distinguishes it from "brushing orders" (fake revenue on useless data).
+[li] Hard line: Songyan Dynamics founder Jiang Zheyuan says his company took zero data-center orders this year: "If they only buy the robot for collection, that's a real order. If they require you to buy data back, that's not real."
+[li] Investor scrutiny: Shuinmu Capital chairman Tang Jingcao says state data demand has a genuine core (model training, policy incubation), but the key is operations — utilization, external data buyers. Due diligence now checks device uptime, power draw and maintenance records, traces who actually pays, and flags customers related to investors at unfair prices. "Worst case, we exclude that revenue from core valuation."
+[li] Operating standard: the Shijingshan training center says sustainable collection needs three things — real industrial pull with data flowing back into real scenarios, high-dimensional (4D world-model) data assets rather than 2D trajectory clips, and a closed train/validate loop including failure samples.
+[p] Using Shao's L0–L10 robot-readiness ladder, Jin Ge argues long-term-value revenue sits at L8–L10 (real terminal business), while much of today's industry is at L0–L3 demo stage — "the market is pricing mature-stage valuations on pre-L3 reality." Multiple insiders told Securities Daily-affiliated media that centers won't disappear — post-training still needs real-robot data — but they are receding from "protagonist of the valuation story" to "stepping stone of an early industry."
+[h2] What happens next
+[p] Analysts expect the collection segment to keep compounding even as revenue scrutiny tightens. Zheshang Securities models the midstream data-collection market reaching ¥174.1B by 2030 (2026–30 CAGR ~203%), with upstream hardware at ¥15.3B; Guojin Securities argues collection equipment and services are the industry's clearest, most cash-stable business, and recommends suppliers with orders/capacity plus firms that platformize processing and extend into evaluation, post-training and deployment. For reference, the global benchmark Scale AI is valued at $29B.
+[p] China's answer to the data famine is still being built — and argued over. The OECD of this market, if one emerges, will be whoever can make the data flywheel real: robots in real scenes, data back into models, better robots into more scenes. National Data Administration adviser Ouyang Rihui predicts the industry will converge on high-quality interaction data from small samples, a virtual-real hybrid paradigm, and business models bound to scenes that recycle data continuously. For now, the "data infrastructure war" is quiet, provincial, and very large — and it will shape how fast Chinese robots actually learn to work.
+[h2] Frequently asked questions
+[h3] What is an embodied-AI data collection center?
+[p] A facility where operators teleoperate robots (via gamepads, VR or master arms) through mock homes, shops, factories or labs, recording vision, joint angles and force feedback frame by frame to train embodied models. China had 70+ operating centers by June 2026 and 106 built by August.
+[h3] How much does embodied data cost?
+[p] Teleoperated real-robot data: ¥500–1,000/hour, dropping to ~¥275/hour of effective data at scale; portable/no-robot collection ¥100–200/hour; synthetic data ~1/100 the cost of real data. Standard dataset licenses run ¥10k–500k per set, industry-exclusive up to ¥5M.
+[h3] Who are the main collection players?
+[p] The national Guodi network (10 grounds, Shanghai Qilin anchor), Zhiyuan/AgiBot (9), UBTECH and Paxini and Leju (5 each), Luming (3), and 12 companies with one each including JD, Realman, Galaxea, Xinghai, Lens and Zoomlion.
+[h3] Is the 'buy robot, buy back data' model real?
+[p] State platforms do fund centers and buy hardware, and some companies repurchase data — critics call part of this manufactured revenue; defenders say it is legitimate if data is genuinely used and externally valued. Investors now scrub utilization, payments and related-party relationships, and may exclude such revenue from valuations.
+[h3] Why is real robot data scarce?
+[p] Robots need physical multimodal interaction data that was never systematically recorded; analysts estimate a 90% gap versus mature-model needs, with one CAICT-linked estimate of 21,200 robot-years for 1.1 trillion tokens.
+[p] Disclaimer: This article is independent editorial analysis based on CAICT's training-grounds report, the Embodied Data Development Report 2026, Zheshang/Guojin research notes and Chinese press coverage (Securities Daily / 科创板日报, The Paper, Jiemian, Xinhua, 36Kr). Market-size forecasts are broker estimates, not guarantees. Nothing here is investment advice.
+[h2] Related reading
+[h3] AgiBot's Innovation Day 2026: 20,000 Robots and a New "Worken" Metric
+[p] The leading humanoid maker's own collection-and-deployment playbook, including MEgo Glove and open datasets.
+[h3] The China Robot Stock Wave
+[p] How public markets are pricing the embodied-AI buildout.
+[h3] Humanoid Actuator Suppliers in China
+[p] The hardware that the data flies back into.
+[h3] Robot Startup Funding in China
+[p] Where the money went as funding cooled in H2 2026.
+[h2] Sources
+[li] Securities Daily via 36Kr (center truth-investigation, Sept 30 2026): 具身智能数采中心真相调查：估值泡沫还是真实需求？ ↗
+[li] The Paper (Embodied Data Development Report 2026, Oct 26 2026): 产能增长与付费需求节奏不匹配，数据采集商业模式仍在找方向 ↗
+[li] Jiemian via Sina Finance (70+ training grounds, Sept 18 2026): 超70家训练场、千万小时数据：具身智能的"基建时代"来了 ↗
+[li] Securities Daily / 科创板日报 via NetEase (data gap & market size, Nov 2 2026): 数据局座谈会要求摸清"用数需求"，物理AI爆发前数采环节或先行 ↗
+[li] Xinhua ("training school" at the national innovation center): "特训学堂"为具身智能加注"数据燃料" ↗
+[li] Xinhua (Lightwheel AI on data infrastructure): 光轮智能夯实物理AI基础设施 ↗
+[li] UBTECH (data center solution & company profile): 优必选具身智能数据采集解决方案 ↗
+[h3] Follow China's embodied-AI buildout
+[p] We are tracking the data, the models and the money behind Chinese robotics.
+================================================================================
+FILE: china-exoskeleton-robots.html
+TITLE: China's Exoskeleton Market: 26,000 Units in 2025
+DESC: IDC's first China exoskeleton report: ¥1.6B market, 26,000 units shipped in 2025 — medical rehab holds value, consumer assist sells volume.
+[h1] China's Exoskeleton Robots: 26,000 Units in 2025 — the Wearable Robot Market About to Explode
+[p] In August 2026 IDC released its first China exoskeleton market report: 2025 revenue exceeded ¥1.6B on about 26,000 units shipped. Medical rehabilitation holds the value; consumer assist sells the volume. Now long-term care insurance is opening the reimbursement door — and analysts project 41% growth in 2026.
+[p] On August 4, 2026, IDC published its first-ever China exoskeleton market share report, turning a niche hardware category into a counted industry: 2025 revenue over ¥1.6B, shipments about 26,000 units. Medical rehabilitation dominated market value — roughly ¥1.42B and 3,200 units — while consumer-assist products contributed more than 70% of all units shipped. A "wearable robot" market that was a lab curiosity five years ago now has real volume, real companies and — crucially — a reimbursement channel opening.
+[h2] The market, in two numbers
+[th] Segment
+[td] Medical rehab
+[td] Consumer assist
+[td] Industrial
+[td] Military/special
+[th] 2025 value share
+[td] ~53-68%
+[td] ~17%
+[td] ~22-25%
+[td] ~5-10%
+[th] 2025 units
+[td] ~3,200
+[td] ~19,000 (70%+)
+[td] scaling
+[td] early commercial
+[th] Gross margin
+[td] 65-75%
+[td] —
+[td] 35-50%
+[td] —
+[th] Lead players
+[td] UlsRobotics, Fourier, Kangdao
+[td] Hypershell, Kinqtec
+[td] Haier AI, industrial OEMs
+[td] SOE suppliers
+[p] Sources: IDC China Exoskeleton Market Share 2025 (Aug 2026); LeadLeo/Toubao segment estimates. Total-market estimates range ¥1.6B (IDC) to ¥4.2B (broader definition).
+[h2] Consumer: Hypershell owns the category
+[p] Hypershell (极壳科技) is the world's top-selling consumer exoskeleton brand, shipped to 70+ countries, with Everest summit assists and Qinghai-Tibet glacier research on its resume. Its new Halo full-leg exoskeleton — 2.6kg, four motors with 1,490W peak output, AI gait prediction (HyperIntuition 2.0), 20km range from a 370g battery, carbon-fiber and titanium frame — debuted domestically at the 2026 Bund Summit this week (early-bird ¥15,999). It is the clearest sign the category is moving from "gadget" to "outdoor gear."
+[h2] Medical: the money and the moats
+[p] Rehabilitation exoskeletons are the profit engine. UlsRobotics (程天科技) raised a nine-figure Series B+ led by ABC Capital in March 2026, and pushed a three-technology fusion — non-invasive EEG interface, spinal-cord electrical stimulation and a lower-limb exoskeleton — through trials at Tongji Hospital, with a Wuhan Zhongnan Hospital patient driving her exoskeleton by brain signal in May. Fourier Intelligence (already profiled in our elderly-care analysis) landed a ten-million-yuan rehabilitation contract at Malaysia's PERKESO center — Southeast Asia's largest rehab facility — in June. Kangdao Medical puts brain-computer-interface lower-limb exoskeletons in 100+ hospitals. A China News Service story this month tracked a consumer buying two exoskeletons (¥14,000 and ¥7,700) for his mother — the first mass retail signals.
+[h2] Industrial and the insurance trigger
+[p] Industrial assist exoskeletons (lifting, logistics, manufacturing) are scaling with players like Haier's AI exoskeleton, which opened its first Shanghai store in March and expanded through August. The biggest near-term catalyst, though, is policy: long-term care insurance (长护险) is beginning to cover exoskeletons — industry analysts call it the opening of a "ten-billion-yuan rehabilitation robot market." Combined with the 14th Five-Year bio-economy plan's support for intelligent rehab equipment, the reimbursement door changes everything: hospitals and care chains no longer need to justify the capex themselves.
+[h2] Why China wins this market too
+[p] Exoskeletons are actuator-dense machines — exactly where China's supply chain is deepest. The frameless motors, planetary roller screws and integrated actuators powering humanoids are the same components driving exoskeleton cost down. Add aging demographics (see our elderly-care piece: 320 million seniors), and the world's biggest rehabilitation + consumer walking market is being built with Chinese motors, Chinese frames and Chinese price curves.
+[h2] Frequently asked questions
+[h3] How big is China's exoskeleton robot market?
+[p] China's exoskeleton market exceeded ¥1.6B (RMB 16亿元) with about 26,000 units shipped in 2025, according to IDC's first China exoskeleton report (Aug 2026). Medical rehabilitation holds the majority of market value (~¥1.42B, ~3,200 units), while consumer assist contributes over 70% of unit volume.
+[h3] Who leads China's exoskeleton market?
+[p] Hypershell (极壳) leads consumer exoskeletons — the world's top consumer-exoskeleton seller, shipped to 70+ countries. UlsRobotics (程天科技) and Fourier Intelligence lead medical rehabilitation; Kinqtec (肯綮) covers 50+ countries overseas.
+[h3] What do exoskeletons actually do today?
+[p] Three live use cases: medical rehabilitation (spinal-cord injury, stroke, post-surgery gait training), consumer assist (hiking, climbing, scenic-area rentals, elderly mobility) and industrial support (lifting and carrying in factories and logistics).
+[h3] Why is the exoskeleton market about to accelerate?
+[p] Three drivers: (1) long-term care insurance (长护险) is beginning to cover exoskeletons, opening a huge reimbursement channel; (2) policy support under the 14th Five-Year bio-economy plan; (3) China's motor and actuator supply chain is cutting costs — the same components that power humanoids.
+[h2] Related reading
+[h3] China's Frameless Torque Motor Suppliers
+[p] The ring motors that drive exoskeleton joints.
+[h3] China's Humanoid Robots for Elderly Care
+[p] 237 nursing chains, ¥420M — the care market exoskeletons plug into.
+[h3] The China Humanoid Supply Chain: A Complete Guide
+[p] The component base shared with every wearable robot.
+[h3] China's Humanoid Actuator Suppliers
+[p] The $12B muscle market behind powered joints.
+[h2] More analysis
+[h2] Official links
+[li] Hypershell (极壳科技): hypershell.tech
+[li] UlsRobotics (程天科技): ulsrobotics.com
+[li] Fourier Intelligence (傅利叶): fftai.com
+[h3] Follow the wearable wave
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
