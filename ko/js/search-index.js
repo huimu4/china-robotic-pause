@@ -1,6 +1,6 @@
 /* China Robotics Insider - 한국어 검색 인덱스 */
 window.SEARCH_INDEX = [
-  {"u": "database/companies-directory.html", "t": "중국 로봇 기업 프로필 32곳 | China Robotics Insider", "cat": "기업 프로필", "k": "", "d": "휴머노이드·사족보행, 산업용·협동로봇, 가정용 로봇, 부품·공급망까지 중국 로봇 기업 32곳의 설립 배경과 실적, 공급망 위치를 정리했습니다."},
+  {"u": "database/companies-directory.html", "t": "중국 로봇 기업 프로필 287곳 | China Robotics Insider", "cat": "기업 프로필", "k": "", "d": "휴머노이드·사족보행, 산업용·협동로봇, 가정용 로봇, 부품·공급망까지 중국 로봇 기업 287곳의 프로필과 제품·고객 정보를 한국어로 정리했습니다."},
   {"u": "database/company-58-intelligence.html", "t": "58 Intelligence(五八智能) — 사족보행·휴머노이드 로봇 | China Robotics Insider", "cat": "기업 카드", "k": "", "d": "58인텔리전스(五八智能)는 항저우에 본사를 두고 사족보행 검사 로봇과 휴머노이드 플랫폼을 개발합니다. 산업 현장과 공공 공간의 순찰·검사 수요를 겨냥합니다."},
   {"u": "database/company-ace-robotics.html", "t": "ACE Robotics(大晓机器人) — 구현체 지능 | China Robotics Insider", "cat": "기업 카드", "k": "", "d": "에이스 로보틱스(大晓机器人)는 상하이 기반 기업으로, 구현체 지능 플랫폼과 휴머노이드 베이스를 개발해 연구기관과 산업 자동화 고객에게 공급합니다."},
   {"u": "database/company-agibot.html", "t": "아지봇: 2026년 상반기 휴머노이드 8,400대 출하 1위 | China Robotics Insider", "cat": "구현체 AI", "k": "", "d": "아지봇의 창업자 펑즈후이, 원정 A2·A3 휴머노이드, 2025년 매출 10억 위안, 기업가치 200억 위안, 홍콩 IPO 추진까지 정리."},
