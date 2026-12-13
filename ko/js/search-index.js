@@ -290,7 +290,7 @@ window.SEARCH_INDEX = [
   {"u": "database/company-zk-lingxi.html", "t": "ZK Lingxi(中科灵犀) — 정교한 손·차륜형 휴머노이드 | China Robotics Insider", "cat": "기업 카드", "k": "", "d": "중커링시(中科灵犀)는 중국과학원 허페이 연구소를 배경으로 정교한 손과 차륜형 휴머노이드 플랫폼을 개발해 연구·산업 조작에 공급합니다."},
   {"u": "database/company-zoomlion.html", "t": "Zoomlion(中联重科) — 건설 로봇 | China Robotics Insider", "cat": "기업 카드", "k": "", "d": "중롄중커(中联重科, 000157.SZ)는 창사 상장 건설기계 대기업으로, 건설 로봇과 스마트 크레인, 무인 현장 장비에 투자하고 있습니다."},
   {"u": "database/company-zw-motion.html", "t": "ZW Motion (Zhaowei)(兆威机电) — 마이크로 기어·정교한 손 | China Robotics Insider", "cat": "기업 카드", "k": "", "d": "ZW 모션(兆威机电)은 소비자 전자·자동차용 마이크로 유성 기어박스와 정밀 구동으로 성장한 선전 기업으로, 이를 바탕으로 다지·고자유도 로봇 손을 개발했습니다."},
-  {"u": "database/index.html", "t": "중국 로봇 데이터베이스: 기업 32곳·제품 11종 | China Robotics Insider", "cat": "데이터베이스", "k": "", "d": "중국 휴머노이드·사족보행, 산업용·협동로봇, 가정용 로봇, 부품 공급망을 기업 프로필과 제품 제원으로 정리한 한국어 데이터베이스."},
+  {"u": "database/index.html", "t": "중국 로봇 데이터베이스: 기업 287곳·제품 11종 | China Robotics Insider", "cat": "데이터베이스", "k": "", "d": "중국 휴머노이드·사족보행, 산업용·협동로봇, 가정용 로봇, 부품 공급망을 기업 프로필과 제품 제원으로 정리한 한국어 데이터베이스."},
   {"u": "database/product-agibot-a2.html", "t": "아지봇 A2(원정) 휴머노이드: 44자유도 제원 | China Robotics Insider", "cat": "휴머노이드 제품", "k": "", "d": "아지봇 A2 휴머노이드의 44자유도, 170cm·55kg, 자체 개발 정교한 손, 액추에이터 구성과 경쟁 비교."},
   {"u": "database/product-astribot-s1.html", "t": "아스트리봇 S1: 말단 10m/s 양팔 로봇 제원 | China Robotics Insider", "cat": "조작 로봇 제품", "k": "", "d": "아스트리봇 S1 양팔 조작 로봇의 말단 속도 10m/s, 50자유도 이상, 텐센트 로보틱스 X 출신 팀, 센서 구성."},
   {"u": "database/product-ecovacs-deebot.html", "t": "에코백스 디봇: 2006년 첫 대중형 로봇청소기 | China Robotics Insider", "cat": "가정용 제품", "k": "", "d": "에코백스 디봇의 라이다·3D 구조광 내비게이션, 자동 세척 물걸레, AI 회피, 2006년 첫 제품과 쑤저우 공급망."},
