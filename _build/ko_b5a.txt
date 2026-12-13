@@ -1,0 +1,141 @@
+================================================================================
+FILE: china-cobots-vs-universal-robots.html
+TITLE: Chinese Cobots vs Universal Robots: JAKA, AUBO, Dobot
+DESC: How Chinese cobots (JAKA, AUBO, Dobot, Elite) compare to Universal Robots — specs, price, software, payload and reach.
+[h1] Chinese Cobots vs Universal Robots: JAKA, AUBO, Dobot Take the Volume
+[p] Universal Robots invented the cobot category and still defines its software. But Chinese makers now match its specs at 40-70% lower prices and hold ~85% of China's domestic market. Who wins for your line?
+[p] Universal Robots (UR), the Danish company that invented the collaborative robot category in 2008, has shipped more than 100,000 cobots and its UR+ ecosystem is still the default integrator choice in Western factories. But on the world's largest cobot market — China — Chinese brands now hold roughly 85% of domestic shipments, and JAKA, AUBO, Dobot and Elite are aggressively exporting on price. Here is the side-by-side comparison buyers actually ask for.
+[h2] The comparison table
+[th] Dimension
+[td] Chinese cobots (JAKA, AUBO, Dobot, Elite)
+[td] Universal Robots (UR)
+[th] Payload range
+[td] 3–20 kg (AUBO i16, Dobot CR20)
+[td] 3–35 kg (new g-Series up to 35 kg, 1750 mm reach)
+[th] Repeatability
+[td] ±0.02–0.05 mm (Dobot CR, AUBO i3/i5)
+[td] ±0.02–0.1 mm (g-Series, IP65 all models)
+[th] Reach
+[td] 625–1350 mm
+[td] up to 1750 mm
+[th] Typical price, 5-kg class
+[td] US$9k–25k (UFACTORY 850: $8,999; AUBO i5: ~$20k)
+[td] UR5e: ~$35k–45k
+[th] Price gap
+[td] Chinese cobots typically 40–70% cheaper than equivalent UR
+[th] Ecosystem
+[td] ROS, drag-teach, app libraries growing fast
+[td] PolyScope + UR+: 300+ certified third-party accessories, gold standard
+[th] China market share
+[td] ~85% (JAKA, AUBO, Dobot, Elite)
+[td] ~5–8%, premium niche
+[th] Global shipments
+[td] Fastest-growing by volume; exports to SEA/EE/Mexico
+[td] 100,000+ cumulative units, leader in Western OEMs
+[h2] 1. Specs: parity in the volume classes
+[p] The gap buyers worried about five years ago is gone in the 3–10 kg class. AUBO's i5 (5 kg payload, 886.5 mm reach, ±0.03 mm repeatability, 24 kg arm weight) is a direct UR5e equivalent. Dobot's CR series hits ±0.02 mm repeatability with built-in vision and force. JAKA's all-cable-integrated arms (Zu series) and the new K-1 humanoid-adjacent cobot (single-arm 3 kg, 760 mm reach) target the same assembly/packaging tasks.
+[p] UR still wins at the very top: its new g-Series goes to 35 kg payload and 1750 mm reach, with IP65 enclosed joints across the range. Chinese makers are catching up (AUBO i16, Dobot CR20 at 16–20 kg) but do not yet offer a production-proven 35-kg class.
+[h2] 2. Price: the Chinese weapon
+[p] Same-class, Chinese cobots land at 40–70% below UR list prices. UFACTORY's xArm/850 (5 kg, 850 mm) is US$8,999 — about a quarter of a UR5e. AUBO i5 lists around US$20,000–25,000 against UR5e's ~$35,000–45,000. For a small job shop buying 5–10 cobots, that is the difference between a no-payback-worry deployment and a two-year approval cycle.
+[h2] 3. Software: PolyScope still wins, but not by a mile
+[p] This is UR's remaining moat. PolyScope is the most mature cobot OS: 300+ certified UR+ accessories (grippers, vision kits, weld packages), a teach-pendant UX that production workers learn in an hour, and a global integrator community that has deployed UR in every country. For a Western multinational replicating a cell across 12 plants, that matters.
+[p] Chinese makers have closed the gap: JAKA and AUBO offer drag-teach, graphical block programming, built-in vision and ROS interfaces, and Dobot ships application libraries for welding, screw-driving and palletizing. Where Chinese software loses is global certified accessory interoperability and decades of fleet-management maturity — not the day-one user experience.
+[h2] 4. Market share: the 85% crossover at home
+[p] UR invented cobots, but China's home market is now 85% Chinese. JAKA (Ju Jia Zhi Neng), AUBO, Dobot and Elite (Yi Li Te) dominate electronics assembly, packaging, welding and education. The growth vector is export: Chinese cobots are winning Southeast Asian electronics contract manufacturers, Mexican nearshoring plants and Eastern European tier-suppliers on TCO (total cost of ownership), with lead times measured in weeks.
+[p] The takeaway: for small-batch assembly, packaging, education and mid-size factories in China, Southeast Asia or emerging markets, a Chinese cobot (JAKA, AUBO, Dobot) now delivers 80–90% of UR's capability at 40–70% of the price, with faster local support. For Western OEM main lines, globally replicated cells, or when your integrator fleet is already UR-certified, the PolyScope/UR+ premium is still worth paying. To compare specific models, browse our company database for JAKA, AUBO and Dobot.
+[h2] Related reading
+[h3] Chinese Robot Arms vs ABB & KUKA
+[p] China's 55% share takeover — the same story, on traditional 6-axis arms.
+[h3] JAKA Robotics — Company Profile
+[p] Shanghai-based all-integrated cobot maker, now launching humanoids.
+[h3] AUBO — Company Profile
+[p] Beijing cobot maker with i3–i16 range, 3–20 kg payloads.
+[h3] China's Industrial Robots — Overview
+[p] The full picture of the world's largest robot market.
+================================================================================
+FILE: china-coreless-motor-suppliers.html
+TITLE: China's Coreless Motor Suppliers: Inside the Hand
+DESC: Coreless motors drive every finger of a dexterous hand. We map China's suppliers — MOONS', Zhaowei, Leadshine — breaking Maxon's grip and cutting prices 67%.
+[h1] China's Coreless Motor Suppliers: The Heart of the Dexterous Hand
+[p] Every finger of a dexterous hand runs on a coreless motor. For decades Switzerland's Maxon and Germany's FAULHABER owned the market. China is breaking in — with MOONS', Zhaowei and Leadshine leading.
+[p] A dexterous hand is only as good as the motors inside it. Coreless motors — ironless-rotor motors that are tiny, fast and backlash-free — drive every finger. Tesla's Optimus uses about 12 of them per hand for 11 degrees of freedom, and a full humanoid carries 32-40 coreless motors in its two hands. For decades this niche belonged to Switzerland's Maxon, Germany's FAULHABER and Japan's Orbray. China is now the challenger.
+[h2] Why coreless motors are so hard
+[p] The difficulty is the winding. With no iron core, the copper coil must be wound in precise patterns — straight, diagonal or saddle-wound — by machines few companies have mastered. A low rotor inertia means fast response; no cogging means smooth force control. That combination is exactly what a robot finger needs, and exactly what is hard to mass-produce at 10mm scale.
+[h2] The Chinese lineup
+[th] Company
+[td] MOONS' (鸣志电器)
+[td] Zhaowei (兆威机电)
+[td] Leadshine (雷赛智能)
+[th] Role
+[td] China's #1 coreless motor maker, ~35% share
+[td] Full-stack dexterous-hand + micro-drive
+[td] Coreless + DH-series hands
+[th] 2026 signal
+[td] Tesla Optimus hand supplier; 127k sets to UBTECH, 89k to CloudMinds in 2025
+[td] ZWHAND B20 (20 DOF) into Xiaomi & AgiBot
+[td] DH hands (21 DOF) with customer orders
+[th] Edge
+[td] Cost ~1/4 of Maxon; global top-3
+[td] In-joint drive, 17/20-DOF in volume
+[td] Motion-control platform
+[h3] MOONS' — the clear leader
+[p] Shanghai-based MOONS' is China's absolute coreless-motor champion, holding roughly 35% domestic share (28.4% in one research estimate). Its deep ties run through UBTECH and CloudMinds — 127,000 and 89,000 sets delivered in 2025 respectively, ~63% of its humanoid business — with custom dual-module redundant control. More importantly, it is a core supplier for Tesla's Optimus dexterous hand, with Vietnam capacity built for a North American customer widely believed to be Tesla.
+[h3] Zhaowei and Leadshine
+[p] Zhaowei (兆威机电) is the A-share "full-stack" dexterous-hand player, with a deep moat in micro transmission. Its 17/20-DOF finger drives are in volume, and its ZWHAND B20 (20 active DOF) has entered sampling with Xiaomi and AgiBot. Leadshine (雷赛智能) pairs coreless motors with its own DH-series hands (21 DOF) that have won orders from multiple humanoid makers.
+[h3] The price-breakers
+[p] Alongside them, Topband, Kegu and Weiguang have pushed unit prices down to around RMB 1,500 (~$210) — a 67% cut — by scaling production. That is the same pattern seen across Chinese robotics components: an overseas monopoly turned into a Chinese commodity, which is precisely what makes the million-unit humanoid era possible.
+[h2] What to watch
+[li] Tesla's hand — if Optimus scales its hand, MOONS' is the best-positioned Chinese supplier.
+[li] Integration — encoder + driver + coreless in one 10mm module (see Micronix-style designs) is the next battleground.
+[li] Hand makers — Inspire, Linkerbot and PaXini buy these motors; see our dexterous-hand supplier map.
+[h2] Related reading
+[h3] MOONS' — Profile
+[p] China's coreless-motor champion and Tesla Optimus supplier.
+[h3] Leadshine — Profile
+[p] Motion-control platform with DH-series dexterous hands.
+[h3] China's Dexterous Hand Suppliers
+[p] The hands these motors power — Inspire, Linkerbot, PaXini.
+[h3] PaXini — Profile
+[p] Tactile sensing and dexterous hands from a Chinese specialist.
+[h2] More analysis
+[h3] Follow the supply chain
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-encoder-suppliers.html
+TITLE: China's Encoder Suppliers: The Eyes of Every Joint
+DESC: Rotary encoders tell every robot joint where it is. Heidenhain ruled for decades; now Inovance, HCFA and Yuheng are closing in — here's who leads.
+[h1] China's Encoder Suppliers: The Eyes of Every Joint
+[p] Every joint in a humanoid needs to know its exact angle, thousands of times a second. That readout comes from an encoder — a component Heidenhain ruled for decades. Now Chinese suppliers are closing the gap, one bit at a time.
+[p] An encoder converts the rotation of a joint into a digital angle. Without it, a robot arm has no idea where it is — no precision motion, no safe interaction. A single humanoid can carry dozens of them, in every revolute joint and linear actuator.
+[h2] Two technologies, one bottleneck
+[p] Optical encoders are the precision benchmark, but their glass code discs require sub-micron lithography — the same machinery family as semiconductor manufacturing. Germany's Heidenhain has held this for decades. Magnetic encoders trade a little precision for far cheaper, more robust designs, which is exactly where Chinese suppliers attacked.
+[h2] Who leads in China
+[th] Company
+[td] Inovance (汇川)
+[td] HCFA (禾川)
+[td] Yuheng (禹衡)
+[th] Role
+[td] #1 servo maker & robot encoder leader (~18.6%)
+[td] Miniature magnetic specialist (~11.4%)
+[td] Optical encoder pioneer, 18-bit in mass
+[th] Signal
+[td] Optimus China servo supplier; 1.24M encoder units in 2025
+[td] 12mm MAG12/22, 17-23 bit, 54 per humanoid
+[td] Breaking Heidenhain's code-disc barrier; 23-bit in R&D
+[p] Inovance shipped 1.24 million robot encoders in 2025 (+22.8% YoY) and became an early Optimus China servo supplier. HCFA packs a 12mm magnetic encoder with 17-23 bit resolution and ±0.005° repeatability — up to 54 units per humanoid, used in UBTECH and Xiaomi joints. Yuheng Optical (under Aopu Photonics) is the strongest domestic optical player: 18-bit code discs in mass production, 23-bit still in R&D — the last wall.
+[h2] The wildcard: GaN encoder chips
+[p] In 2026 CT-Unite released China's first gallium-nitride magnetic encoder chip (CT-21X) purpose-built for humanoid joints, using GaN 2DEG physics to cut latency and power. If specialized encoder silicon takes off, the cost curve flips the way it did for other Chinese components.
+[h2] The takeaway
+[p] Domestic absolute encoders passed 4.5 million units shipped in 2026, ~58% of China's demand. Servo leaders are vertically integrating, and every bit of precision they claw from Heidenhain is a bit of humanoid cost that comes down.
+[h2] Related reading
+[h3] China's Humanoid Actuator Suppliers
+[p] Encoders sit inside every actuator — see the full picture.
+[h3] China's Coreless Motor Suppliers
+[p] Motors plus encoders equals a working joint.
+[h3] China's RV Reducer Suppliers
+[p] The heavy-load joint partner to the encoder.
+[h3] China's Harmonic Drive Suppliers
+[p] Harmonic + encoder = the standard humanoid joint.
+[h2] More analysis
+[h3] Explore the supply chain
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.

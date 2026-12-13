@@ -1,0 +1,89 @@
+================================================================================
+FILE: china-force-tactile-sensor-suppliers.html
+TITLE: China's Force and Tactile Sensor Suppliers, Mapped
+DESC: Touch sensors were China's #4 'bottleneck' tech in 2018 — 90% imported at $14k each. Now 100% domestic and $28.
+[h1] China's Force & Tactile Sensor Suppliers: Giving Robots the Sense of Touch
+[p] In 2018 touch sensors were China's #4 "bottleneck" technology — 90% imported at over $14,000 each. Eight years later they are 100% domestic and prices start at $28. Here is who leads.
+[p] Force and touch are the senses a robot needs before it can safely shake hands, pour a cup or massage a person. In 2018, touch sensors sat at #4 on China's official list of 35 "bottleneck" technologies — over 90% imported, with a single unit costing more than $14,000. By 2026 the same class of product is 100% domestically made and priced from ~$28, and Chinese firms now dominate the market.
+[h2] Two families, one supply chain
+[p] Force/torque sensors (six-axis) measure push and twist at wrists, ankles and feet — the "how hard" of motion control. Tactile sensors are thin, flexible skins for fingertips, palms and feet — the "where and how much" of contact. Together they are the essential hardware for humanoid mass deployment, a point underlined at the 2026 World Humanoid Robot Games, where force sensing became a judging standard.
+[h2] Six-axis force leaders
+[th] Company
+[td] Blue Dot (蓝点触控)
+[td] Kunwei (坤维科技)
+[td] Sunrise (宇立仪器)
+[th] Role
+[td] #1 in humanoid six-axis force (~73% share, 2025 H1-3)
+[td] #1 in China smart-robot force sensing (~53%)
+[td] #1 domestic brand in full market (~15.6%)
+[th] Edge
+[td] Ships with AgiBot, Xiaomi, XPeng, UBTECH new models
+[td] HRS wrist/ankle series, 10mm thin; games' exclusive force partner
+[td] Auto-crash-test tech, ISO17025 lab
+[p] Xinjingcheng (鑫精诚) pushes miniaturization with 6.5mm and 9.5mm fingertip sensors, while Stark Sensor (星汇) challenges the 6mm barrier. What was a foreign monopoly five years ago is now a domestic fight over millimeters.
+[h2] Tactile leaders
+[p] PaXini (帕西尼) is the flagship story. Founded in Shenzhen by Xu Jincheng, a Waseda PhD, it went from first commercial high-precision array tactile sensor to a B-round valued above RMB 10 billion (~$1.4B). It now ships the world's first foot-sole tactile sensor (PX-FOOTRIX), a self-developed 6D tactile chip (GEN4 FUSE), and the TORA-ONE humanoid with DexH hands — claiming the #1 global share in flexible tactile sensing. Hanwei/New Degree (汉威/能斯达) is the A-share's only flexible-tactile mass-production platform, and with Zhuoyide launched the world's first capacitive full-body e-skin. Tashan (他山) is backed by Joyson Electronics' orders and an NVIDIA ecosystem tie.
+[h2] From bottleneck to global lead
+[p] State funding of ~RMB 3 billion since the 14th Five-Year Plan, plus engineers returning from abroad, flipped the sector. Chinese six-axis force makers now exceed 80% of domestic share, and tactile pricing fell from six figures to double digits. The same arc — "foreign monopoly turned Chinese commodity" — now applies to touch, the last major sense.
+[h2] What to watch
+[li] Fingertip miniaturization — 6mm-class six-axis sensors unlock the dexterous hand.
+[li] E-skin — full-body capacitive skins (Hanwei×Zhuoyide) could make robots feel "warm."
+[li] Standard-setting — force sensing becoming a competition judging standard in China's robot games.
+[h2] Related reading
+[h3] PaXini — Profile
+[p] The tactile-sensing unicorn and its DexH hands.
+[h3] Hanwei — Profile
+[p] The A-share flexible-tactile mass-production platform.
+[h3] China's Dexterous Hand Suppliers
+[p] The hands these sensors give the sense of touch.
+[h3] China's Coreless Motor Suppliers
+[p] The motors driving every finger alongside these sensors.
+[h2] More analysis
+[h3] Explore the supply chain
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-harmonic-drive-suppliers.html
+TITLE: China Harmonic Drive Suppliers: Top List for 2026
+DESC: The complete guide to China's harmonic reducer manufacturers — Leaderdrive, Laifual, Haozhi and more — who supplies whom, and how they stack up against Japanese rivals.
+[h1] China's Harmonic Drive Manufacturers, Ranked
+[p] Harmonic reducers are the joints of every robot arm. China spent a decade localizing them — here is the supplier list that now powers the world's fastest-growing humanoid industry.
+[p] A harmonic reducer is the tiny gearbox that gives a robot joint its smooth, precise motion — and for years China imported nearly all of them from Japan's Harmonic Drive Systems. That era is over. This is the 2026 list of China's harmonic drive manufacturers, who they supply, and who is winning.
+[h2] The leader: Leaderdrive (Green Harmonic)
+[p] Guangzhou's Leaderdrive (绿的谐波, 688017.SH) is China's largest harmonic reducer maker and the closest domestic match to Japan's Harmonic Drive. It ships millions of reducers a year into industrial robots, collaborative arms and now humanoid joints. If a Chinese humanoid has a harmonic joint, there is a good chance Leaderdrive made it.
+[h2] The challenger: Laifual Drive
+[p] Shaoxing's Laifual Drive (来福谐波) is the main domestic challenger, competing on price and supply security. It has expanded from bare reducers into integrated actuator modules — motor + reducer + encoder in one package — which is exactly what humanoid builders want to bolt straight into a joint.
+[h2] The specialists and incumbents
+[li] <strong>Haozhi Mechanical (昊志机电):</strong> Guangzhou maker of harmonic reducers and precision spindles, strong in both robots and CNC.
+[li] <strong>Double-Ring (双环传动):</strong> the RV-reducer leader, pivoting part of its capacity into harmonic and roller-screw lines for humanoids.
+[li] <strong>Qinchuan (秦川机床):</strong> the machine-tool elder that makes RV reducers with its own gear-cutting machines.
+[li] <strong>Zhongda Leader (中大力德):</strong> Ningbo precision-gearbox maker strong in planetary and RV reducers.
+[h2] Japan vs China: the cost gap
+[th] Market leader
+[td] Harmonic Drive Systems (Japan)
+[td] Leaderdrive (China)
+[th] Position
+[td] Global incumbent, premium brand
+[td] Domestic leader, price + scale
+[th] Relative cost
+[td] Premium pricing
+[td] Roughly 30–50% cheaper typical
+[th] Lead time
+[td] Longer, allocation risk
+[td] Faster domestic supply
+[th] Humanoid role
+[td] Still used in premium joints
+[td] Default choice for Chinese builders
+[p] Why it matters: humanoids need dozens of precision joints per unit. China's ability to supply those joints domestically — from Leaderdrive's harmonic reducers to Double-Ring's screws — is the single biggest structural advantage in the humanoid cost war. Anyone sourcing parts for a Chinese humanoid should be talking to these names.
+[p] The takeaway: China has gone from importing every precision reducer to exporting the supply chain. For procurement teams and investors, Leaderdrive is the anchor, Laifual the agile challenger, and the incumbents (Double-Ring, Qinchuan, Zhongda) are the deep bench.
+[h2] Related reading
+[h3] Leaderdrive (Green Harmonic) — Profile
+[p] China's leading harmonic reducer maker, listed as 688017.SH.
+[h3] Laifual Drive — Profile
+[p] Shaoxing harmonic reducer challenger and integrated actuator maker.
+[h3] Haozhi Mechanical — Profile
+[p] Harmonic reducers and precision spindles from Guangzhou.
+[h3] Double-Ring — Profile
+[p] RV reducer leader, also building roller screws for humanoids.
+[h2] More analysis
+[h3] Explore every supplier in the database
+[p] Full profiles on China's reducer, screw, motor and sensor makers.
