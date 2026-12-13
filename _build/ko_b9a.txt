@@ -1,0 +1,192 @@
+================================================================================
+FILE: unitree-g1-specs.html
+TITLE: Unitree G1 Specs: Height, Weight, DOF, Battery, Price
+DESC: Every Unitree G1 spec you need — height, weight, degrees of freedom, hand dexterity, battery and price — plus how it stacks up against Tesla Optimus.
+[h1] Unitree G1 Humanoid Specs, Fully Broken Down
+[p] The Unitree G1 is the world's most-shipped humanoid robot. Here is every spec that matters — and why it changes the economics of the humanoid industry.
+[p] If you search for "Unitree G1 specs" you are probably trying to answer one question: can a $16,000-ish humanoid actually do useful work? The short answer — that is precisely why the G1 is the best-selling humanoid robot on the planet. This is the full breakdown.
+[h2] Unitree G1 core specifications
+[th] Height
+[td] Approx. 127 cm (4 ft 2 in)
+[th] Weight
+[td] Approx. 35 kg (77 lb)
+[th] Degrees of freedom
+[td] 23 in the body (plus hand DOF)
+[th] Walking speed
+[td] Up to ~2 m/s
+[th] Hands
+[td] Three-finger dexterous hands, 12 DOF total
+[th] Joints
+[td] Unitree M107 joint motors with high torque density
+[th] Battery
+[td] Swappable battery, ~2-hour typical operation
+[th] Sensors
+[td] 3D LiDAR, depth cameras, IMU
+[th] Price
+[td] From ~US$16,000 (education/reference config); lower entry in China
+[p] The headline number is the price. The G1 is dramatically cheaper than any comparably capable full humanoid, which is what let Unitree turn a lab curiosity into a product that ships by the thousands.
+[h2] Where the G1 wins
+[li] Cost engineering: Unitree learned how to build quadruped robot dogs at scale (the Go2 is the world's best-selling robot dog) and applied the same supply-chain discipline to a full humanoid.
+[li] Hand dexterity: 12-DOF hands make the G1 able to grab, pour, fold and manipulate objects — the core tasks that decide whether a humanoid is useful or a showpiece.
+[li] Modular joints: the M107 joint motors are field-serviceable, which matters for anyone running G1s in labs or demos all day.
+[h2] G1 vs Tesla Optimus, at a glance
+[th] Size
+[td] G1 ~127 cm / ~35 kg
+[td] Optimus ~173 cm / ~57 kg
+[th] Focus
+[td] Cost, agility, education & R&D
+[td] Full-size factory & household work
+[th] Hands
+[td] Three-finger, 12 DOF
+[td] Five-finger, human-like
+[th] Price
+[td] ~US$16,000 class
+[td] Targeted far higher, not yet fixed
+[th] Deployment
+[td] Thousands shipped
+[td] Pilot production
+[th] Software
+[td] Unitree SDK + AI ecosystem
+[td] Tesla FSD-derived neural nets
+[p] The honest read: Optimus is aiming at the full-size, factory-ready end of the market, while the G1 is winning the volume game today. If the humanoid industry's "iPhone moment" is about getting to millions of units, the G1 is showing the pricing path — and China's supply chain is what makes that price possible.
+[h2] Key facts to remember
+[li] Unitree G1 weighs about 35 kg and stands about 127 cm — small, fast and cheap.
+[li] 23 body DOF plus 12-DOF three-finger hands handle real manipulation tasks.
+[li] The G1 is the flagship of Unitree's push to make humanoids a consumer-and-lab-scale product.
+[p] The takeaway: the G1 matters less as a single robot and more as proof that humanoids can be built at consumer-electronics prices. For engineers and investors tracking the humanoid race, the G1's spec sheet is the baseline every Chinese rival — AgiBot, Kepler, EngineAI — is now competing against.
+[h2] Related reading
+[h3] Unitree G1 — Product Page
+[p] Full G1 product profile with specs, actuators and supply chain.
+[h3] Unitree Robotics — Company Profile
+[p] The Hangzhou company behind the G1, Go2 and H1.
+[h3] Unitree G1 vs Kepler K2
+[p] How the world's best-selling humanoid compares to Shanghai's industrial challenger.
+[h3] Kepler Robotics — Company Profile
+[p] The K2 full-size humanoid targeting industrial deployment.
+[h2] More analysis
+[h3] Compare against rivals in the database
+[p] Spec sheets for Unitree, AgiBot, Kepler and dozens more Chinese humanoid and component makers.
+================================================================================
+FILE: unitree-go2-specs.html
+TITLE: Unitree Go2 Specs: The $1,600 Robot Dog, Broken Down
+DESC: Every Unitree Go2 spec that matters — size, weight, 12 DOF, 45 N·m joints, 4D LiDAR L2, speed, payload, battery, price and all model variants explained for 2026.
+[h1] Unitree Go2 Specs: The $1,600 Robot Dog Fully Broken Down
+[p] The Go2 is the world's best-selling robot dog — and it starts at around US$1,600. Here is every spec that matters and what the money actually buys.
+[p] Searching for "Unitree Go2 specs" usually means one thing: you want to know if a ~US$1,600 robot dog is genuinely useful or just a toy. It is the same question everyone asks about the Go2, and the answer is in the details. This is the full breakdown.
+[h2] The price story
+[p] The Go2 launched in 2023 and immediately reset the quadruped market. At a starting price of about US$1,600 (¥9,997 in China), it undercut every serious competitor and became the best-selling robot dog in the world. The Go2 Pro, with a controller and better features, runs around US$2,800 — still dramatically cheaper than the industrial-grade units of the previous generation.
+[h2] Core specs
+[th] Size (standing)
+[td] 70 × 31 × 40 cm
+[th] Weight (with battery)
+[td] ~15 kg
+[th] Degrees of freedom
+[td] 12
+[th] Max joint torque
+[td] ~45 N·m (Pro / X / EDU)
+[th] Max running speed
+[td] Up to ~5 m/s
+[th] Payload
+[td] 7–8 kg standard (up to 12 kg on EDU)
+[th] Battery
+[td] 8,000 mAh @ 28.8 V; ~2–4 h runtime (15,000 mAh long-range optional)
+[th] LIDAR
+[td] Unitree 4D LIDAR L2 — 360° × 96°, min detection 0.05 m
+[th] Compute
+[td] 8-core high-performance CPU
+[th] Connectivity
+[td] Wi-Fi 6, Bluetooth, 4G
+[th] Price
+[td] From ~US$1,600 (Go2 Pro ~US$2,800)
+[h2] The sensors that make it different
+[p] The headline hardware is the self-developed 4D LIDAR L2 — a hemispherical, ultra-wide-angle sensor covering 360° × 96° with a minimum detection distance of just 0.05 m. That combination lets the Go2 map tight indoor spaces and rugged outdoor terrain without blind spots, and it is what enables the "all-terrain" autonomy the Go2 is known for. On top of the LIDAR sit HD wide-angle cameras and an 8-core CPU running the navigation and AI stack.
+[h2] What it can actually do
+[li] Mobility: front flips, handstand walking, stair-free rough terrain, ~40° climbing, ~16 cm obstacle clearance.
+[li] "Riot mode" (暴走模式): unlocks the joint motors for aggressive speed and agility.
+[li] GPT interaction: voice control, understands intent, answers questions, follows and accompanies (ISS 2.0 intelligent follow).
+[li] Payload & tools: carries cameras, speakers or sensors; EDU version supports heavier payloads and deeper secondary development.
+[li] RTT 2.0 video: 1280×720 first-person view over Wi-Fi 6.
+[h2] Model variants
+[p] The Go2 family splits roughly into Go2 Air (entry), Go2 Pro (best-seller, ~45 N·m joints, better payload), Go2 EDU (education/research, 8-core CPU, max payload ~12 kg) and Go2-W (wheeled version on 7-inch pneumatic tyres for flat-floor efficiency). Prices stretch from about US$1,600 to over US$20,000 for the full EDU and industrial configs.
+[h2] Honest take
+[p] The Go2 is not a research-grade platform and not a toy — it sits exactly in the sweet spot China excels at: 80% of the capability at 20% of the price, with a software ecosystem that keeps improving over the air. For developers, educators and integrators it is the default entry into legged robotics; for heavy industrial work you step up to the B2 or industrial quadruped lines.
+[h2] Related reading
+[h3] Unitree Robotics — Profile
+[p] Hangzhou's cost-engineering humanoid and quadruped maker.
+[h3] Unitree G1 Specs, Fully Broken Down
+[p] The $16k humanoid that changed the game — every spec.
+[h3] AgiBot A2 vs Unitree G1
+[p] How Unitree's compact humanoid stacks up against the full-size flagship.
+[h3] Deep Robotics — Profile
+[p] Hangzhou's other quadruped maker, from rescue to industry.
+[h2] More analysis
+[h3] See the full quadruped & humanoid lineup
+[p] Unitree, Deep Robotics, Yobotics and 100+ more Chinese robotics profiles in the database.
+================================================================================
+FILE: unitree-h2-vs-atlas.html
+TITLE: Unitree H2 vs Atlas: $29.9K vs $420K Humanoid
+DESC: Unitree sells its full-size H2 humanoid for $29,900. Boston Dynamics' Atlas is not for sale — and industry estimates put it near $420,000.
+[h1] Unitree H2 vs Atlas: China's $29.9K vs America's $420K Humanoid
+[p] Unitree sells a full-size humanoid for $29,900. Boston Dynamics will not sell you an Atlas at any price — and when industry analysts price one, they land near $420,000. The same machine category, separated by a 14x gap. Here is what the gap buys, and what it does not.
+[p] Open Unitree's website and you can order the H2 — a 1.82 m, 70 kg, 31-DoF full-size humanoid — for $29,900. Tax and shipping excluded, warranty included, order now. Open Boston Dynamics' site and you will find the electric Atlas as a research and pilot machine: no price, no store, no sales contact. When analysts estimate what an Atlas-class humanoid would cost to build and sell, the number that keeps coming back is around $420,000 — roughly 14 times the H2.
+[p] This is the cleanest price story in robotics since our Go2 vs Spot and G1 vs Figure 02 comparisons — a Chinese company selling a product, against an American company selling a research program. Here is the head-to-head, dimension by dimension.
+[h2] The head-to-head, in numbers
+[th] Metric
+[td] Unitree H2 (China)
+[td] Boston Dynamics Atlas (USA)
+[th] Price
+[td] $29,900 on Unitree's site (EDU: contact sales)
+[td] Not for sale — industry estimate ~$420,000 (14x)
+[th] Size / weight
+[td] 1820 × 456 × 218 mm · ~70 kg
+[td] ~1.9 m · heavy-duty build
+[th] Degrees of freedom
+[td] 31 (leg 6 / arm 7 / waist 3 / head 2)
+[td] 56
+[th] Joint torque
+[td] Arm 120 N·m · Leg 360 N·m (peak)
+[td] Not published (full-body dynamic class)
+[th] Payload
+[td] Rated ~7 kg · peak ~15 kg
+[td] Repeated 30 kg · peak 50 kg
+[th] Battery life
+[td] ~3 h (15 Ah / 0.972 kWh)
+[td] ~4 h
+[th] Onboard AI compute
+[td] Intel Core i5 + optional Jetson AGX Thor (2,070 TOPS)
+[td] Hyundai + Google DeepMind AI stack
+[th] Buyability
+[td] Catalog product, SDK2, OTA, EDU variant, 8–12 month warranty
+[td] Research/pilot only — no commercial sale
+[th] Deployment proof
+[td] Industrial/service pilots, global reseller network
+[td] Hyundai Georgia plant pilot planned for 2028
+[p] The table captures the real split: Atlas is stronger, more articulated and backed by DeepMind-scale AI — but it is a flagship that cannot be bought. The H2 is a product that ships. Now the five dimensions that matter if you are actually in the market.
+[h2] 1. Price and accessibility: the 14x gap
+[p] Unitree's own product page lists the H2 at $29,900; the H2 EDU (with secondary-development support and optional dexterous hands) is quote-only. European resellers like OpenELAB list the H2 at €47,399 including VAT, and a Norwegian distributor at NOK 656,250 excluding VAT — premium markups, but still a shoppable price in every market.
+[p] Boston Dynamics has never quoted an Atlas price. Third-party analyses of the electric Atlas program — published by robotics reviewers and teardown specialists — consistently estimate an Atlas-class humanoid at $150,000 to $250,000 at product price, and up to ~$420,000 for an early-program machine. Either way you slice it, the delta to the H2 is an order of magnitude. That is the entire story of the Chinese pricing model: sell at scale, price like hardware, not like a moonshot.
+[h2] 2. Hardware: strength vs affordability
+[p] The H2 is no toy: aerospace-grade aluminum and titanium alloy, industrial crossed-roller bearings, low-inertia PMSM motors, 120 N·m peak arm torque and 360 N·m peak leg torque — the same class of leg torque that made the H1 famous, in a cleaner 31-DoF body. Rated arm payload is ~7 kg (peak ~15 kg), battery life is about 3 hours on a 0.972 kWh quick-release pack, and everything is air-cooled for 24/7 lab duty.
+[p] Atlas is a different weight class. The electric Atlas shown at CES 2026 has 56 degrees of freedom, repeatedly lifts 30 kg (50 kg peak), runs ~4 hours, and performs the parkour-grade dynamic motions Boston Dynamics is known for. On raw strength and articulation, Atlas wins outright — but it wins on a machine no company can purchase. For a buyer, the H2's numbers are the ones that exist in a price list.
+[h2] 3. AI and onboard compute: Thor vs DeepMind
+[p] Unitree positions the H2 as an embodied-AI platform: the base unit runs an Intel Core i5 for platform functions, and the H2 EDU accepts a Jetson AGX Thor module at 2,070 TOPS. The new H2 PLUS ships with a Jetson T5000 (2,070 TFLOPS FP4), dual five-finger tactile hands with 22 active DoF each, and 75 total body-and-hand DoF — built to run NVIDIA Isaac GR00T foundation models out of the box.
+[p] Atlas pairs with Google DeepMind, with Hyundai industrial expertise behind it — arguably the strongest AI partnership in humanoid robotics today. If your goal is frontier whole-body policy research at any cost, Atlas's stack is the benchmark. If your goal is to run real embodied models on a robot you own, the H2 is the platform you can actually deploy this quarter.
+[h2] 4. Production and deployment proof
+[p] Unitree's H2 builds on the company's volume playbook: H1 ran on China's 2025 Spring Festival Gala stage, the G1 has shipped in five figures, and the H2 now flows through a global reseller network with a documented warranty (8 months standard, 12 months EDU). The H2 is not a concept — it is a stocked SKU.
+[p] Atlas's deployment timeline is a 2028 Hyundai Georgia automotive plant pilot, with Hyundai and DeepMind positioning it for factory tasks that today's fixed automation cannot do. That is a milestone for the industry — and a reminder that the American flagship is years from being a purchasable product, while the Chinese one is on a shelf.
+[h2] 5. Business model: product vs program
+[p] The H2's economics are simple: manufacture, list, ship, iterate via OTA — a hardware business with a consumer-electronics rhythm. Unitree is effectively building a distribution channel for humanoids the way it did for robot dogs (see our Go2 vs Spot analysis of the $1,600 vs $74,500 dog market).
+[p] Atlas is an R&D flagship inside a larger Hyundai mobility bet. The robot's value to Boston Dynamics is strategic — capability proof, talent, and a beachhead for future commercial products — not unit economics. Neither model is wrong; they are simply different answers to the same question: how do you put a humanoid in the world?
+[p] The takeaway: if you need a full-size humanoid to own, develop on or show — buy the H2 at $29,900, and use the ~$390,000 you saved on compute, hands and a deployment team. Treat the $420K Atlas figure as the true benchmark for what frontier humanoids cost when a vendor finally prices one; it tells you how much headroom China's pricing model still has. For the broader race, see The Humanoid Robot Race and the Unitree company profile.
+[h2] Related reading
+[h3] Unitree G1 vs Figure 02
+[p] China's $13.5K robot vs America's $130K bet — the same gap one rung down.
+[h3] Unitree Go2 vs Spot
+[p] $1,600 vs $74,500: how Unitree's pricing model took over four-legged robotics.
+[h3] Unitree — Company Profile
+[p] The full history and product line of China's humanoid price disruptor.
+[h3] The Humanoid Robot Race
+[p] Where China, the US and Europe stand in the race to commercial humanoids.
+[h2] More analysis
+[h3] Find the right humanoid in the database
+[p] Spec sheets for Unitree, Fourier, UBTECH, AgiBot and 90+ more Chinese robot and component makers.
