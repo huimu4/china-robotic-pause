@@ -1,0 +1,81 @@
+================================================================================
+FILE: china-industrial-robots.html
+TITLE: How Chinese Robot Brands Beat the Big Four at Home
+DESC: In 2025, Chinese brands overtook foreign brands in China's industrial-robot market for the first time.
+[h1] China's Industrial Robot Takeover
+[p] For years, the robot arms on Chinese factory floors said ABB, FANUC, Yaskawa and KUKA. In 2025, for the first time, they said Estun, Inovance and SIASUN. Here's how the home team won.
+[p] In 2025, a milestone passed with almost no fanfare outside China: domestic brands overtook foreign brands in China's industrial-robot market for the first time. The country that once bought its robot arms from the "big four" — ABB, FANUC, Yaskawa and KUKA — now builds more of them itself.
+[p] It matters more than it sounds. China has been the world's largest industrial-robot market for 11 straight years, and it buys roughly half of the world's industrial robots. Whoever wins this market shapes global factory automation.
+[h2] The new No. 1: Estun
+[p] Nanjing's Estun (埃斯顿) shipped roughly 33,400 industrial robots in 2025, about a 10.6% share — the first time a Chinese brand topped the domestic market, overtaking the foreign "big four." Estun's advantage is vertical integration: it builds more than 80% of its own content, including the servo drives and controllers that are the robot's nervous system. That gives it a cost and a response-time edge that bolt-on assemblers cannot match.
+[h2] The motion-control giant: Inovance
+[p] Shenzhen's Inovance (汇川技术) took a different path. It is China's largest motion-control and drive company — born out of Huawei's electrics team — and it leveraged its massive installed base of servo motors and PLCs to move up into complete robot arms. Today it holds roughly 9–12% of the domestic industrial-robot market, strongest in SCARA robots used in electronics assembly.
+[h2] The elder statesman: SIASUN
+[p] Shenyang's SIASUN (新松) is China's first robotics company, founded in 2000 and named after Jiang Xinsong, the "Father of Chinese Robotics." It spans industrial arms, mobile robots and, increasingly, humanoid research platforms. If Estun is the new challenger, SIASUN is the institutional memory of the industry.
+[p] Why the home team won: three forces lined up. First, the supply chain — China builds the motors, reducers and controllers locally. Second, speed — Chinese vendors iterate and customise faster than foreign incumbents. Third, demand — the EV battery and solar manufacturing boom created an army of buyers who wanted service, price and speed, not legacy brand names.
+[h2] What it means
+[p] The industrial-robot takeover matters for two reasons. It gives China's robotics industry a profitable, real-revenue base to fund its more speculative bets — like humanoids. And it signals a broader shift: in factory automation, the centre of gravity has moved east. The "world's factory" no longer just buys the machines; it makes them.
+[h2] Related reading
+[h3] Industrial Robot Companies
+[p] Estun, Inovance and SIASUN — profiles, facts and market data.
+[h3] From Follower to Front-Runner
+[p] The four-decade history behind the takeover — from 1980 to the humanoid era.
+[h3] Inside the Money
+[p] How the capital behind China's robotics boom actually flows.
+[h3] Company official sites
+[p] Estun ↗ · SIASUN ↗ · Inovance ↗ · Mech-Mind ↗ · Topstar ↗
+[h2] More analysis
+[h3] See the arms that won
+[p] Estun industrial arms, Mech-Mind vision systems and more — explore the full product line-up.
+================================================================================
+FILE: china-educational-robots.html
+TITLE: China's $1.16B Educational Robot Industry
+DESC: China's educational robots market is $244M today and heading to $1.16B by 2035.
+[h1] China's Educational Robots: The $1.16B Market Teaching a Nation to Code
+[p] Before they build factories, they build mBots. Educational robots are China's quietest export — and the pipeline that will supply the next decade of robotics engineers.
+[h2] Frequently asked questions
+[h3] Who is China's biggest educational robot maker?
+[p] UBTECH, with about a 23% share of the market — through its Jimu building-block robots, uKit/UGOT STEM kits and the Yanshee humanoid for AI classrooms.
+[h3] What does the Chinese government require for programming education?
+[p] The Ministry of Education's 2025-2030 AI education blueprint requires programming education in every compulsory-education school by 2026.
+[h3] Are Chinese educational robots exported?
+[p] Yes — China effectively makes the world's STEM robot kits. Makeblock's mBot, for example, ships to 140+ countries at price points that undercut Western rivals.
+[p] China's educational robots market is valued around US$244 million in 2025 and projected to reach US$1.16 billion by 2035 — a 16.9% CAGR driven by a very literal policy: the Ministry of Education's 2025-2030 AI education blueprint requires programming education in every compulsory-education school by 2026. The broader programmable-robot market in China is forecast at RMB 15.3 billion in 2026, growing ~19% a year.
+[h2] The players, ranked
+[th] Company
+[td] UBTECH (优必选)
+[td] Makeblock (童心制物)
+[td] DJI Education
+[th] Role
+[td] ~23% share, largest
+[td] ~8.5%, pioneer
+[td] RoboMaster leagues
+[th] Flagship
+[td] uKit/UGOT, Yanshee
+[td] mBot series
+[td] RoboMaster S1
+[p] UBTECH is China's largest educational robot maker with roughly a 23% market share — Jimu building-block robots, the uKit/UGOT STEM kits and the Yanshee humanoid for AI classrooms. Notably, its education line is being overtaken internally by humanoids: in H1 2026 humanoids reached 46.5% of revenue, with the education segment still contributing meaningful school-channel sales. Makeblock (~8.5%) is the STEM pioneer, its mBot built on Arduino-compatible hardware with Scratch-based mBlock software — now a staple from Chinese classrooms to the export catalogs of 140+ countries. DJI Education runs the famous RoboMaster university league and the RoboMaster S1 tank-robot kits, feeding China's elite engineering competition pipeline.
+[h2] The rest of the field
+[li] Robosen (乐森) — programmable transforming robots (official Optimus Prime units) for hobbyists.
+[li] Abilix (能力风暴) and WhalesBot (鲸鱼机器人) — long-standing classroom brands.
+[li] Hiwonder (幻尔) — a top exporter; educational robots ship from ~US$80 to US$1,800.
+[li] Leju (乐聚) — brings humanoids into AI-education campuses.
+[li] Agibot (智元) — a new angle: disassemblable humanoids for vocational training, 5,100 units shipped in 2025.
+[h2] Why it matters for the industry
+[p] Educational robots are China's talent pipeline — the same companies that train kindergarteners on mBots will hire from a generation that learned to code by building robots. And the economics are global: China makes essentially all of the world's STEM robot kits, at price points that undercut Western rivals. When the next wave of Chinese robotics founders emerges in the late 2030s, many will trace their first line of code to one of these classrooms.
+[h2] What to watch
+[li] AI-humanoid classrooms — Yanshee-style robots moving from demos to national AI-education curricula.
+[li] Vocational pivot — Agibot's disassemblable training humanoids signal where the money is moving.
+[li] Export moat — Chinese kits remain the value benchmark for the global STEM market.
+[h2] Related reading
+[h3] UBTECH — Profile
+[p] China's humanoid and educational robot giant.
+[h3] Leju Robotics — Profile
+[p] Humanoids moving into AI-education campuses.
+[h3] China's Robot Vacuums
+[p] The consumer robotics market China already owns.
+[h3] The Humanoid Robot Race
+[p] Where China's next generation of robots is headed.
+[h2] More analysis
+[h3] Explore the industry
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.

@@ -1,0 +1,247 @@
+================================================================================
+FILE: agibot-innovation-day-2026.html
+TITLE: AgiBot's 20,000 Robots and ¥2B Half-Year Revenue
+DESC: AgiBot (智元) says it has produced 20,000 robots, booked ~¥2B H1 revenue and claims 43% of the global humanoid market.
+[h1] AgiBot's Innovation Day 2026: 20,000 Robots, ¥2B Half-Year Revenue, and a New "Worken" Metric for the Deployment Era
+[p] On October 29, at the Shanghai Expo Center, AgiBot (智元机器人) held its Innovation Day 2026 and declared itself the world's most-produced general humanoid maker — 20,000 robots off the line, nearly ¥2B of first-half revenue. The bigger story is the scoreboard it is trying to change: instead of "how many robots shipped," AgiBot wants the industry measured in Worken — the effective intelligent work hours robots actually deliver on site.
+[h2] The numbers AgiBot put on the table
+[th] Metric
+[th] Company-disclosed figure
+[th] Context
+[th] Cumulative robots produced
+[td] 20,000 general AI robots
+[td] 20,000th unit off the line in September 2026
+[th] H1 2026 revenue
+[td] ≈ ¥2 billion
+[td] One of the highest-revenue general humanoid makers
+[th] H1 2026 shipments
+[td] ≈ 9,700 robots
+[td] ~48% of the year-to-date production figure
+[th] Global humanoid market share
+[td] 43% (claimed)
+[td] Company statement; not independently verified
+[th] Worken formula
+[td] Active robots × autonomous hours × output efficiency
+[td] Proposed industry metric for deployed output
+[p] All figures as stated by AgiBot at Innovation Day 2026 (Oct 29, Shanghai) and reported by Chinese media including National Business Daily. None are audited; treat market-share claims as marketing figures pending third-party data.
+[h2] Worken: changing what the industry counts
+[p] Peng Zhihui, AgiBot's co-founder, president and CTO — the former Huawei "genius" engineer known to hundreds of millions as the Bilibili robotics creator Zhi Hui Jun — opened the framing shift: "Token measures how much a machine thinks; Worken measures how much it acts." The proposed formula:
+[p] Worken = Number of active robots × Autonomous working hours × Output efficiency ratio
+[li] Active robots — machines actually performing tasks, not units in inventory or on a line.
+[li] Autonomous work hours — time working independently, not simply powered on.
+[li] Output efficiency ratio — acceptable task output vs a reference benchmark (e.g., a trained human worker).
+[p] AgiBot illustrated Worken with real deployments: Longcheer production-line loading/unloading — 2,956.8 Worken (8 robots, 52h, 0.7×); Guangzhou Metro security-screening guidance — 14,400 Worken (120 robots, 24h, 0.5×); Zhuhai Chimelong entertainment — 480 Worken (300 robots, 18h, 0.6×); ASD retail shopping guidance — 10,269 Worken (90 robots). Two fleets of equal size can differ hugely in useful output — that is the point.
+[p] The metric is a proposal, not a standard — AgiBot itself says task-specific benchmarks must be refined with operating data, and meaningful comparison depends on how "acceptable output" is defined per task. It also reframes the business model: Peng says billing need not be either/or — companies can sell hardware, or sell service, "like PaaS and SaaS in software." The framework appears in the 2026 Embodied Intelligence Industry Innovation Report compiled by China Economic Information Service and the CAICT-affiliated Shanghai Industrial Innovation Center.
+[h2] AHA3: one architecture for movement, interaction and tasks
+[p] The hardware story was the AHA3 (third-generation AgiBot Humanoid Architecture), which AgiBot says is the first to integrate locomotion, interaction and task-execution intelligence into a single control architecture — motor-drive, integrated computing, Wi-Fi 6/5G connectivity. Supporting announcements:
+[li] Subcutaneous (joint-embedded) liquid cooling for sustained operation.
+[li] IP67-rated joints for industrial environments.
+[li] A new manipulation family: OmniHand 3 Lite, OmniHand 3, OmniHand 3 Ultra and the OmniPicker 3 tactile gripper.
+[li] AGILE, its motion-intelligence framework, updated with a self-evolving agent that adapts to deployment-site layouts and conditions.
+[li] MEgo Glove (Air/Ultra): wearable data-collection gloves — Ultra adds 3D fingertip and palm force and torque — to turn human demonstrations into embodied training data.
+[p] For manufacturing and logistics, AgiBot launched G2 Max: 21 degrees of freedom, dual-arm handling up to 40 kg, working height 0.1–2.5 m.
+[h2] Models: GO-3 Preview and WITA-Omni 1.0
+[p] GO-3 Preview is the third-generation embodied foundation model, built on a framework AgiBot calls WRAM (World Reasoning Action Model) that connects task reasoning, outcome prediction and action selection. AgiBot reports first-place results on RoboDojo, RoboTwin and RoboColiseum (first place in RoboDojo task success rate and process score), and plans to open source GO-3 by the end of 2026.
+[p] WITA-Omni 1.0 targets the interaction layer: an omni-modal end-to-end model combining visual perception, speech, real-time full-duplex dialogue, facial expressions and physical actions, supporting 100+ languages and 29 dialects. AgiBot says it currently ranks first on embodied-interaction benchmarks including Daily-Omni. As with GO-3, these are company-reported results, not independently verified.
+[p] Both were framed against the open question Peng and co-president Yao Maoqing fielded: will general LLMs eventually "降维打击" embodied models? Their answer is layered — general models may raise long-horizon planning (System 2), but real-time motor control at 100–1,000 Hz, integration, deployment engineering and task-specific data remain deeply coupled to the robot body. Yao's line: "Embodied models can't just be trained; they have to be worked into existence" (具身模型不能光靠"训"出来，更要靠"干"出来).
+[h2] Lingqu OS 1.0: the open-source bet
+[p] Alongside the models, AgiBot formally released Lingqu OS 1.0 (Link-U), its embodied-AI operating system, with selected partners trialing version 1.0 and full open source planned by the end of 2026. It is also working with the OpenAtom Foundation to build a Chinese humanoid-robot open-source community. The strategy mirrors the AI-model playbook: publish the base, win the ecosystem, monetize hardware and services above it.
+[h2] Why the deployment shift matters now
+[p] Innovation Day sat on uncomfortable industry data. AgiBot cited a CAICT-linked report that a large share of humanoid robots run fewer than 10 days per month, with entertainment performance and science-education data collection accounting for over 60% of shipments and smart manufacturing only 13%. Meanwhile, primary-market funding cooled sharply in H2 2026 after more than 300 rounds and nearly ¥100B in H1.
+[p] AgiBot's own Chimelong deployment shows the operating reality: 300+ robots across 100+ locations initially needed a near 1:1 robot-to-engineer ratio. Senior VP Wang Chuang says that has improved to 3:1, with a year-end target of 10:1 and 20:1 next year — which he frames as "5% of my headcount budget," a level customers can stomach.
+[p] Peng's closing framing is the thesis to remember: "Getting 10,000 humanoids off the line is a manufacturing victory; getting 10,000 humanoids to actually hold jobs is the physical-AI victory." And Yao set the industry's milestone: "At least 10,000 robots working steadily in Chinese factories is the turning point that matters." Whether Worken becomes the industry's standard scoreboard — or just AgiBot's marketing — will be tested by exactly that number.
+[h2] Frequently asked questions
+[h3] What did AgiBot announce at Innovation Day 2026?
+[p] On October 29 in Shanghai, AgiBot said it had produced 20,000 general AI robots cumulatively, with roughly ¥2B of first-half 2026 revenue, and claimed 43% of the global humanoid robot market (company-reported). It unveiled the Worken metric, the AHA3 architecture, GO-3 Preview, WITA-Omni 1.0, new dexterous hands and Lingqu OS 1.0 with a year-end open-source plan.
+[h3] What is Worken?
+[p] Worken is AgiBot's proposed productivity metric: Worken = active robots × autonomous working hours × output efficiency ratio. Peng Zhihui: "Token measures how much a machine thinks; Worken measures how much it acts." It shifts the industry scoreboard from units shipped to useful work delivered.
+[h3] How big is AgiBot's business?
+[p] AgiBot says it produced 20,000 general AI robots cumulatively (20,000th in September), shipped about 9,700 robots in H1 2026 and booked nearly ¥2B of H1 revenue, claiming 43% of the global humanoid market. All company-disclosed, not audited.
+[h3] What are GO-3 Preview and WITA-Omni 1.0?
+[p] GO-3 Preview is AgiBot's third-generation embodied foundation model built on a WRAM framework; it reports first place on RoboDojo, RoboTwin and RoboColiseum and plans year-end open source. WITA-Omni 1.0 is an omni-modal interaction model supporting 100+ languages and 29 dialects.
+[h3] What is the 'deployment era' shift?
+[p] China's embodied-AI industry is moving from counting robots produced to counting robots working steadily in factories, warehouses and shops. A CAICT-linked report cited by AgiBot says many humanoids run fewer than 10 days a month, with entertainment and data collection over 60% of shipments and manufacturing only 13%.
+[p] Disclaimer: This article is independent editorial analysis based on AgiBot's public event materials and Chinese press coverage. Production, revenue and market-share figures are company-disclosed and have not been independently verified or audited; nothing here is investment advice.
+[h2] Related reading
+[h3] Unitree Q3 2026 Earnings: Revenue Accelerates to +70%, but Profit Dipped as R&D Triples
+[p] The rival leader's first post-IPO report — same week, same R&D-vs-profit tradeoff.
+[h3] The China Robot Stock Wave
+[p] How public markets are pricing the humanoid buildout.
+[h3] Humanoid Actuator Suppliers in China
+[p] The component supply chain behind 20,000-robot production runs.
+[h3] Robot Startup Funding in China
+[p] Where the money went as funding cooled in H2 2026.
+[h2] Sources
+[li] Humanoids Daily event write-up: AGIBOT Introduces Worken, New AI Models and G2 Max ↗
+[li] National Business Daily (每经): 2万台AI机器人下线后的新考题：智元推出Worken度量衡 ↗
+[li] 财经网 via Toutiao: 对话彭志辉：物理AI从"开发态"迈向"部署态" ↗
+[li] 上观新闻 via Toutiao: 智元发布Worken及多款具身新品 ↗
+[li] Global Times (Unitree/AgiBot revenue roundup): Humanoid robot firms including AgiBot report rapid revenue growth ↗
+[li] China Daily (Guinness record): Humanoid robots dance into world record in Jinan ↗
+[h3] Follow China's embodied-AI buildout
+[p] We are tracking every major launch, funding round and earnings release in China's robot industry.
+================================================================================
+FILE: agibot-a2-vs-unitree-g1.html
+TITLE: AgiBot A2 vs Unitree G1: Service vs Budget R&D
+DESC: AgiBot A2 vs Unitree G1 — China's two best-known humanoids go head to head. We compare specs, price, positioning and which one fits your use case in 2026.
+[h1] AgiBot A2 vs Unitree G1: The Two Best-Known Chinese Humanoids, Compared
+[p] One is China's most-shipped compact humanoid; the other is the full-size flagship chasing commercial scale. Here is the honest A2 vs G1 comparison for 2026.
+[p] Searching for "AgiBot A2 vs Unitree G1" means you have moved past the humanoid hype and are actually comparing machines. Good. These are the two best-known names in Chinese humanoids — and they sit on opposite ends of the market.
+[h2] The fundamental difference
+[p] The A2 and the G1 are not really rivals in the same lane. Unitree's G1 is a ~127 cm, ~35 kg, US$16,000-class compact humanoid engineered for volume — the most-shipped humanoid on the planet. AgiBot's A2 is a full-size 169 cm, ~69 kg flagship aimed at commercial deployment — marketing, guidance, retail, logistics and assembly pilots. One wins on price and reach; the other wins on human scale and service capability.
+[h2] Head-to-head
+[th] Company
+[td] AgiBot (Shanghai)
+[td] Unitree (Hangzhou)
+[th] Robot
+[td] Yuanzheng A2
+[td] G1
+[th] Height / weight
+[td] 169 cm / ~69 kg
+[td] ~127 cm / ~35 kg
+[th] Degrees of freedom
+[td] 40+ (body, plus hand DOF)
+[td] 23 body + 12 hand
+[th] AI compute
+[td] ~200 TOPS platform
+[td] Unitree AI ecosystem / SDK
+[th] Hands
+[td] Dexterous, vision-guided finger sensing
+[td] Three-finger, 12 DOF
+[th] Battery / runtime
+[td] 700 Wh, ~2 h, hot-swap
+[td] Swappable, ~2 h
+[th] Primary market
+[td] Commercial service, guidance, industrial pilots
+[td] R&D, education, demos, volume sales
+[th] Price
+[td] Not listed (flagship, commercial)
+[td] From ~US$16,000
+[th] Strategy
+[td] Commercial scale + embodied-AI brain
+[td] Cost + volume
+[h2] Why the A2 matters
+[p] AgiBot was founded in 2023 by Huawei's former "Genius Youth" engineer Peng Zhihui (稚晖君), and it raised money at astonishing speed. The A2 is the machine that turned that attention into a product line. It holds a Guinness record for continuous walking (106 km in three days), has run over 360 fault-free hours in deployments, and is certified for sale in China, the US and Europe. It is one of the first Chinese humanoids positioned explicitly as a commercial service robot, not a research platform.
+[h2] Why the G1 matters
+[p] The G1 is the opposite bet: make a humanoid cheap enough to ship by the thousands. Its M107 joints, 12-DOF hands and sub-US$20,000 price turned a lab curiosity into the reference hardware for the entire Chinese ecosystem. If you want a humanoid in your lab today, the G1 is the default; that is its superpower.
+[h2] Which one should you pick?
+[li] Choose the G1 if: you are a researcher, educator, integrator or demo buyer who wants a capable humanoid now, at the lowest entry price, with the biggest support ecosystem.
+[li] Choose the A2 if: you are deploying for a real commercial service — marketing, retail, hospitality, logistics or assembly — where full-size human presence and a stronger embodied-AI brain matter more than unit cost.
+[li] Or neither yet: for heavy manipulation, the middle ground (Fourier GR series, Kepler K2) may fit better than either.
+[h2] The honest take
+[p] These two companies are racing in different weight classes, and both are winning their own race. Unitree is proving humanoids can be cheap; AgiBot is proving they can be commercially deployed at full human scale. Watch the crossover point: the day a full-size, service-grade humanoid approaches G1 pricing is the day this comparison stops being academic.
+[h2] Related reading
+[h3] AgiBot — Profile
+[p] Shanghai's embodied-AI flagship and its A2 humanoid line.
+[h3] Unitree Robotics — Profile
+[p] Hangzhou's cost-engineering humanoid and quadruped maker.
+[h3] Unitree G1 Specs, Fully Broken Down
+[p] Every G1 spec — height, weight, DOF, battery, price.
+[h3] Unitree G1 vs Kepler K2
+[p] The budget humanoid vs the industrial full-size challenger.
+[h2] More analysis
+[h3] See both companies side by side
+[p] AgiBot, Unitree and 100+ more Chinese robotics profiles in the database.
+================================================================================
+FILE: agibot-vs-unitree-humanoid-showdown.html
+TITLE: AgiBot vs Unitree: China's Two Humanoid Giants
+DESC: AgiBot shipped ~9,700 humanoids in H1 2026 (43% global share, Counterpoint) on ~RMB 2B half-year revenue; Unitree shipped ~7,000 (31%) on RMB 1.152B and posted RMB 1.817B for 9M. One sells platforms to labs, the other sells deployment hours to factories, malls and theme parks. A head-to-head on shipments, revenue, pricing, models and risk — with the three research houses' conflicting numbers explained.
+[h1] AgiBot vs Unitree: The Two Chinese Humanoid Giants, Compared
+[p] They are the two companies the rest of the world means when it says "Chinese humanoid." But they are not the same business. Unitree sells robot platforms — cheap, fast, and mostly to universities. AgiBot sells deployed work hours — to theme parks, retail chains and factories. In H1 2026 AgiBot out-shipped and out-earned Unitree for the first time; Unitree is the one with a public listing and the price war. Here is the head-to-head, with the three research houses' numbers reconciled.
+[h2] 1. Two companies, two theories of the humanoid
+[p] Unitree (Hangzhou, 2016, founder Wang Xingxing) began with quadrupeds and turned cost discipline into a global franchise. Its humanoid logic is a platform logic: make the body cheap and open enough that researchers, developers and integrators build on it. The G1 at RMB 99,000 in 2024 and the R1 dual-arm at RMB 26,900 in 2026 are the clearest expression — average humanoid selling price fell from RMB 593,400 in 2023 to RMB 166,400 in 2025, and then the R1 broke the floor again.
+[p] AgiBot (Shanghai, founded 2023 by Deng Taihua and Peng Zhihui) began from the other end: a full-stack AI company that treats the robot as a delivery vehicle for models. Its answer to "what is a humanoid for?" is not "a research platform" but a deployment state (部署态): a robot clocking paid hours in a real venue, measured by its own Worken metric (active robots × autonomous hours × output efficiency).
+[h2] 2. The numbers: why three research houses disagree
+[p] This is the part most English coverage gets wrong. For the same H1 2026, three credible trackers publish three different leaderboards, because they define the market differently:
+[th] Tracker
+[th] H1 2026 global units
+[th] Leader
+[th] Unitree
+[th] Scope note
+[th] Counterpoint
+[td] ~22,000 (+~300%)
+[td] AgiBot ~9,700 (43%)
+[td] ~7,000 (31%)
+[td] Humanoid-form robots; top five = AgiBot, Unitree, Galbot 5%, UBTECH 4.4%, Leju 2.9% (86% combined)
+[th] IDC
+[td] ~25,000 (+432%)
+[td] AgiBot 8,600+ (35% global, 45%+ China)
+[td] not disclosed
+[td] Includes China 19,000 units (~78% of world)
+[th] Frost & Sullivan
+[td] 36,000 units / US$540M
+[td] UBTECH by humanoid-product revenue (RMB 620M = 16.5%)
+[td] Units 4,900; revenue RMB 580M (15.3%)
+[td] Ranked by humanoid-unit sales revenue, not company revenue; AgiBot RMB 610M (16.1%)
+[p] Read together, the picture is consistent on the direction and inconsistent on the level: AgiBot leads unit shipments in the two shipment-based trackers, while UBTECH leads revenue in the revenue-based one, because UBTECH sells a higher mix of large, expensive full-size units. Unitree sits third on that revenue table (RMB 580M, 15.3%) but remains the price-setter. One caveat matters here: Frost & Sullivan counts humanoid-unit sales revenue, not company revenue — AgiBot's RMB 610M is the humanoid-hardware slice of a half-year total near RMB 2B that also includes quadrupeds, components and deployment services. Notably, all five top slots on that table are Chinese — a fact that no amount of methodology difference changes.
+[h2] 3. Revenue and profit: the gap that matters
+[p] AgiBot: close to RMB 2 billion in H1 2026 — the highest of any general-purpose AI robot company and above Unitree's RMB 1.152B and UBTECH's RMB 1.269B. Its revenue path is steep: RMB 300,000 (2023) → RMB 60M (2024) → RMB 1.05B (2025) → ~RMB 4.5B expected for 2026. It had produced 20,000+ humanoids cumulatively by end-September 2026.
+[p] Unitree: 2025 revenue RMB 1.699B (+332.6%), split humanoid RMB 868M (51.8%), quadruped RMB 698M (41.6%), components RMB 104M. For 9M 2026: revenue RMB 1.817B (+55.7%), net profit attributable RMB 387M (+270.5%), but recurring (non-GAAP) profit RMB 349M (−18.8%) — the divergence is the story: R&D rose to RMB 263M (+191.5%, 14.47% of revenue) as the company pushed into world models and VLA. Q3 alone: revenue RMB 665M (+69.9%), net profit RMB 113M (−17.4%).
+[p] The difference in customer mix explains the margin gap. Unitree's 2025 1-9M humanoid revenue was 73.6% research/education, 17.4% commercial-consumer, 9.0% industry — labs pay for capability, not for uptime. AgiBot's revenue leans on deployment contracts where the customer buys a service level, which carries service cost but also repeat-order potential.
+[h2] 4. Product lines: what you can actually buy
+[th] Unitree
+[th] AgiBot
+[th] Humanoid line
+[td] H1 (full-size), G1 (RMB 99k), H2 / H2-X (heavy-duty; H2-X price not announced), R1 (RMB 26.9k dual-arm), G2
+[td] Expedition A2/A3 (full-size), Lingxi X2 (half-size), Genie G2 (wheeled work), Kuat D1 (quadruped)
+[th] Entry price
+[td] From ~RMB 26,900 (R1)
+[td] Enterprise/quote-based; retail deployments priced as service
+[th] Core stack
+[td] UnifoLM-WMA-0 (world model, open-sourced Sept 2025), UnifoLM-VLA-0 (Jan 2026); self-developed joint modules, dexterous hands, arms
+[td] AHA3 architecture, GO-3 Preview (open-source planned), WITA-Omni 1.0 (100+ languages), Lingqu OS; Worken evaluation
+[th] Flagship deployment
+[td] CCTV Spring Festival Gala (16 H1 units, 2025); global research install base
+[td] 300+ robots at Chimelong Spaceship Park (7 scenarios, 8h/day); 100 "silicon guides" at Aishida stores; G2 QC line at Longcheer Nanchang (17,625 tasks, 99.99%)
+[h2] 5. Capital: listed vs pre-listing
+[p] Unitree completed the sector's landmark IPO: STAR Market listing on Aug 19, 2026 at RMB 150.80/share, raising about RMB 4.2B on a ~RMB 61B valuation at issue. The first day closed at RMB 845, lifting the market cap to ~RMB 341.8B and topping out near RMB 444.9B intraday before settling around RMB 236.6B by late August — a valuation that prices 2027-2030 delivery, not 2026 earnings.
+[p] AgiBot has filed to list in Hong Kong. If it completes, the two will be directly comparable on public financials for the first time — the sector's real test. DeepSeek's RMB 140M strategic placement into Unitree (AI models, compute, general robots cooperation) adds a strategic layer to Unitree's "brain" ambitions that its financials do not yet show.
+[h2] 6. Risks: different, both real
+[p] Unitree's risk is structural: its revenue base is research buyers who are price-sensitive and not repeat buyers of the same unit. If the education/competition budget cycle slows, so does the platform story; and its listed valuation leaves no room for a miss. Price cuts (RMB 593k → 166k → 26.9k average/entry) compress gross margin exactly when R&D must rise.
+[p] AgiBot's risk is execution: deployment revenue is lumpy, service-heavy and hard to audit; the 99.99% success claim is vendor-reported on a single project; and theme-park and retail "deployments" must convert into repeatable industrial contracts to justify a Hong Kong listing. It also carries the sector-wide overhang: MIIT counted 140+ humanoid integrators in 2025, and at least 20 Chinese robot companies ran into distress in the past 19 months (Datar, Yinghe, Shenlan, Canshu and others).
+[p] The honest conclusion: they are not competing for the same customer. Unitree wins if the world buys robot platforms; AgiBot wins if the world buys robot hours. H1 2026 gave the first evidence that the second model can out-earn the first — and the next four quarters, with both companies' numbers public, will tell whether that holds.
+[h2] Head-to-head, H1 2026
+[th] Metric
+[th] AgiBot
+[th] Unitree
+[th] Units shipped (Counterpoint)
+[td] ~9,700 (43%)
+[td] ~7,000 (31%)
+[th] Units shipped (F&S)
+[td] 7,850
+[td] 4,900
+[th] H1 revenue
+[td] ~RMB 2.0B
+[td] RMB 1.152B
+[th] Latest full-period revenue
+[td] 2025: RMB 1.05B
+[td] 9M 2026: RMB 1.817B (+55.7%)
+[th] Profitability signal
+[td] Not disclosed; deployment contracts
+[td] 9M net profit RMB 387M; recurring −18.8%
+[th] Customer mix
+[td] Deployment contracts (parks, retail, factories)
+[td] 73.6% research/education (2025 1-9M)
+[th] Entry price
+[td] Quote-based
+[td] RMB 26,900 (R1)
+[th] Capital status
+[td] Hong Kong listing filed
+[td] STAR Market listed (Aug 2026)
+[p] Sources: Counterpoint Research (Sept 2026), IDC (Oct 2026), Frost & Sullivan via Shenzhen Economic Daily (Oct 2026), AgiBot Innovation Day disclosures (Oct 29, 2026), Unitree Q3 2026 filing (Oct 28, 2026). Numbers as published; definitions differ by tracker.
+[h2] Frequently asked questions
+[h3] Which company shipped more humanoids in H1 2026?
+[p] AgiBot — Counterpoint: ~9,700 (43%) vs Unitree ~7,000 (31%); IDC also ranks AgiBot No.1 above 8,600 units. Frost & Sullivan's unit ranking puts UBTECH first (16,123), AgiBot 7,850, Unitree 4,900.
+[h3] Which made more revenue in H1 2026?
+[p] AgiBot: ~RMB 2.0B vs Unitree RMB 1.152B and UBTECH RMB 1.269B. Unitree's 9M revenue was RMB 1.817B, Q3 RMB 665M (+69.9%).
+[h3] How do their business models differ?
+[p] Unitree sells hardware platforms (73.6% research/education revenue; G1 RMB 99k, R1 RMB 26.9k). AgiBot sells deployment hours (300+ robots at Chimelong, 100 retail guides, G2 at 99.99% task success on one line).
+[h3] Who is better positioned for 2027?
+[p] Depends on which model the market rewards: Unitree has public-market capital and the lowest prices but a lab-heavy customer base; AgiBot has deployment revenue and a pending HK listing but unproven margins. Both face a 140+ integrator field expected to consolidate.
+[p] Related reading: AgiBot Innovation Day 2026 · Unitree Q3 2026 earnings · China's humanoid robot race · The 2026 funding heat map · The quadruped market beyond Unitree.
+[p] Sources: AgiBot official — IDC H1 2026 report release (Oct 8, 2026); Sohu/Shenzhen Economic Daily — Frost & Sullivan global humanoid report (Oct 9, 2026); Sina Finance — Unitree Q3 2026 results and Counterpoint H1 figures (Oct 29, 2026); ZOL — AgiBot RMB 2B H1 revenue/Innovation Day (Oct 29, 2026); TMT Post — humanoid elimination round (Aug 29, 2026); STCN — Unitree STAR Market listing (Aug 19, 2026).
+================================================================================
+FILE: china-agibot-vs-unitree.html
+TITLE: Moved: AgiBot vs Unitree
+DESC: 
+[p] This page has moved to https://www.robotichina.com/agibot-vs-unitree-humanoid-showdown.html.

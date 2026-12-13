@@ -1,0 +1,239 @@
+================================================================================
+FILE: china-3d-vision-suppliers-vs-realsense-photoneo.html
+TITLE: China's 3D Vision Suppliers vs RealSense, Photoneo
+DESC: How Orbbec (>70% China service-robot 3D vision share, inside AgiBot/Unitree/UBTech) and Mech-Mind (29,000+ industrial deployments, HKEX-listed) compare with Intel RealSense and Photoneo on structured-light 3D cameras for robots.
+[h1] China's 3D Robot Vision Suppliers vs Intel RealSense & Photoneo: The Camera Inside Every Humanoid
+[p] While the actuator debate grabs headlines, a quieter land grab is settled: Chinese companies now make the eyes of most Chinese robots. Orbbec owns the service-robot and humanoid depth camera; Mech-Mind owns industrial eye-brain-hand cells. Here is how they stack up against Intel RealSense and Slovakia's Photoneo.
+[h2] Two markets, two Chinese leaders
+[p] "3D vision for robots" covers two very different jobs. A wheeled or humanoid robot needs small, low-power RGB-D cameras for real-time navigation, obstacle avoidance and close manipulation — the role Intel RealSense popularized. A factory robot arm needs a high-accuracy, often fixed structured-light scanner plus grasp-planning software for bin picking, loading and inspection — the role Photoneo and Cognex occupy. China produced a category leader for each: Orbbec in embedded depth, Mech-Mind in industrial guidance.
+[h2] Orbbec — the de facto Chinese RealSense
+[p] Orbbec (奥比中光, SSE STAR: 688322, pursuing a Hong Kong listing in 2026) is Asia's first mass producer of consumer-grade 3D sensor modules with its own depth-ASIP chips and close to 2,000 patents. The numbers explain its position: over 70% share of China's service-robot 3D vision market, more than 5,000 global customers, and its Gemini-series depth cameras are a standard perception option across the world's top-shipping humanoid makers — AgiBot, Unitree, UBTech and Leju. In Q1 2026 its domestic robot revenue tripled year-on-year and humanoid orders doubled sequentially, with lead times cut from ~40 to ~20 days.
+[p] The product line spans the Gemini 335/338/435 family (active structured light and active stereo, GigE/PoE industrial variants), a customizable 3D DLP camera reaching ~0.07 mm VDI/VDE accuracy and 0.05 mm Z-repeatability at 0.5 m, and robot-free data-collection hardware for physical-AI training. It is deeply integrated into NVIDIA Isaac/Jetson (the Gemini 435Le runs on Jetson AGX Orin), Windows, macOS, ROS and AMD ROCm — a deliberate RealSense-compatible ecosystem play, backed by dual manufacturing in China and Vietnam.
+[h2] Mech-Mind — the industrial eye-brain-hand stack
+[p] Mech-Mind (梅卡曼德), founded in Beijing by Shao Tianlan and listed on the HKEX in September 2026 as the "first embodied-intelligence eye-brain-hand stock," sells the Mech-Eye structured-light 3D camera together with Mech-Vision, Mech-DLK and Mech-Viz software and complete robot cells for bin picking, machine tending, depalletizing and inspection. By its IPO filing it had deployed over 29,000 systems and served 100+ Fortune 500 companies — CATL, BYD, Foxconn, Midea, Mitsubishi Heavy Industries, FAW and Tsingtao among them — across automotive, logistics, new energy, appliances and semiconductors. It raised over RMB 2B across 11 rounds (IDG, Sequoia, Meituan, Coatue, Intel Capital) before listing, and 78–86% of recent revenue came from existing customers — a sign of sticky, land-and-expand deployments.
+[h2] Head-to-head: Orbbec / Mech-Mind vs RealSense / Photoneo
+[th] Dimension
+[th] Orbbec (CN)
+[th] Intel RealSense (US)
+[th] Mech-Mind (CN)
+[th] Photoneo (SK)
+[td] Primary use
+[td] Embedded RGB-D, mobile/humanoid robots
+[td] Embedded RGB-D, prototyping
+[td] Industrial robot guidance cells
+[td] High-precision industrial 3D
+[td] Technology
+[td] Structured light / active stereo, own depth chip
+[td] Active stereo / stereo + IR
+[td] Structured-light Mech-Eye + full software stack
+[td] Patented parallel structured light (MotionCam-3D)
+[td] Signature spec
+[td] Gemini family; DLP ~0.07 mm at 0.5 m
+[td] D400/D455 class, developer ecosystem
+[td] 29,000+ deployments; 100+ Fortune 500
+[td] Dynamic-scene capture, sunlight-robust PhoXi
+[td] Business status
+[td] Public (SSE), HK listing pursued; scaling
+[td] Repeatedly restructured/scaled back
+[td] HKEX-listed Sep 2026
+[td] Private, premium niche leader
+[td] Edge
+[td] Price, supply, humanoid design-ins, chip
+[td] Brand, SDK familiarity in the West
+[td] Complete eye-brain-hand, local service, cost
+[td] Accuracy & dynamic-scene technology
+[h2] Why the gap opened
+[li] The RealSense vacuum. Intel repeatedly reorganized and scaled back its RealSense group, leaving OEMs nervous about roadmap continuity — an opening Orbbec explicitly filled with pin-compatible, SDK-familiar hardware and aggressive platform integration.
+[li] Design-in density. When four of the world's highest-volume humanoid programs (AgiBot, Unitree, UBTech, Leju) all qualify a Chinese camera, the component becomes a de facto standard through volume and field data, not just spec sheets.
+[li] Software, not just sensors. Mech-Mind sells outcomes — a working bin-picking cell — which bundles the camera with vision software, deep-learning tools and robot motion planning. Photoneo sells best-in-class sensors and software too, but at European price points and with a narrower deployment base in Asia.
+[li] Cost and local service. As across the actuator stack, Chinese 3D vision typically lands at 30–60% below Western equivalents with local integration support — decisive for the thousands of Chinese factories automating on thin margins.
+[h2] Where Western vendors still lead
+[p] Photoneo's parallel structured light remains the benchmark for high-quality 3D capture of moving scenes (where sequential structured light blurs), and its PhoXi line is rated for direct sunlight. Cognex and Keyence dominate the highest-end inspection and Western automotive accounts. The honest split: Chinese vendors lead on embedded depth, price, software breadth and deployment scale in Asia; European/American vendors still define the precision frontier and hold entrenched certification positions in Western automotive and aerospace.
+[h2] What to watch
+[li] Orbbec's humanoid ramp — whether Gemini design-ins convert into multi-year per-robot content as AgiBot/Unitree scale to tens of thousands of units.
+[li] Mech-Mind post-IPO — whether the eye-brain-hand model expands from factories into logistics and humanoid manipulation data.
+[li] Vision-language-action convergence — depth cameras are becoming data-collection front ends for VLA model training (Orbbec's robot-free kits), tying perception vendors directly to the embodied-AI stack.
+[h2] Frequently asked questions
+[h3] Who makes the 3D cameras inside Chinese humanoid robots?
+[p] Orbbec is the dominant supplier: its Gemini-series depth cameras are a standard perception option across AgiBot, Unitree, UBTech and Leju, and it holds over 70% of China's service-robot 3D vision market.
+[h3] Is Orbbec an alternative to Intel RealSense?
+[p] Yes. Orbbec's Gemini RGB-D and structured-light cameras directly target the RealSense form factor and SDK, with broad cross-platform support (NVIDIA Isaac/Jetson, Windows, macOS, ROS), while Intel has repeatedly scaled RealSense back.
+[h3] How does Mech-Mind compare with Photoneo?
+[p] Both sell high-accuracy structured-light 3D cameras plus robot-guidance software. Photoneo leads on patented parallel structured light for dynamic scenes; Mech-Mind competes on a full eye-brain-hand stack, price and 29,000+ deployments including 100+ Fortune 500 customers.
+[h3] What 3D vision technology do humanoid robots use?
+[p] Most combine active structured-light or active-stereo RGB-D cameras for close-range perception with optional LiDAR for mapping and an IMU; industrial arms use fixed or wrist-mounted high-precision structured-light scanners.
+[h2] Related reading — perception & the BOM
+[h3] China's LiDAR Suppliers
+[p] Hesai and RoboSense vs Velodyne — the mapping layer above the cameras.
+[h3] China's Force & Tactile Sensor Suppliers
+[p] Kunwei, Paxini and the sensing inside hands and ankles.
+[h3] Humanoid Robot BOM Cost Breakdown
+[p] Where sensors and cameras sit in the $20,000 bill of materials.
+[h3] Hesai vs Velodyne
+[p] A head-to-head in depth-sensing hardware.
+[h2] Official links
+[li] Orbbec (奥比中光): orbbec.com
+[li] Mech-Mind Robotics (梅卡曼德): mech-mind.com
+[li] Photoneo: photoneo.com
+[li] Intel RealSense: intelrealsense.com
+[h3] Follow the supply chain
+[p] 115+ company profiles, product pages and supplier teardowns for China's robotics ecosystem.
+================================================================================
+FILE: china-ai-companion-robots.html
+TITLE: China's Companion Robots: Robot Pets, Plush, Androids
+DESC: A tour of China's 2026 companion-robot product wave: Loona robot pets, ZTE's iMoochi, Xinyan's Bubbo 1, MagicAtom's MagicDog, UBTECH's U1 androids, In2Mate's full-size Jiaban, the emotion-economy data, shared tech stack and the risks.
+[h1] China's Companion Robot Boom: Robot Pets, Hairy Companions and "Relationship" Androids
+[p] In 2026 the loneliness economy turned into a hardware business. China now fields the world's widest companion-robot product spectrum — from a ¥3,000-class robot pet to a 183 cm "companion" android with 88 degrees of freedom — backed by emotion-AI models, end-side privacy chips and the world's most complete robot supply chain.
+[h2] 1. Why 2026 became the inflection year
+[p] Companion robots are being pulled by a demographic wave that is now officially a public-health issue. The OECD's 2025 Social Connection & Loneliness report found ~19% of people in 30 member countries lived alone in 2022 (up from 15% a decade earlier), with 31% of the over-65s living alone; people living alone were 3.9 times likelier than co-residents to report feeling lonely most or all of the time. The WHO has listed loneliness as a global public-health threat, comparing chronic loneliness to smoking 15 cigarettes a day.
+[p] The economics followed. In China, iiMedia's emotion-economy tracking puts the market at RMB 2.7 trillion in 2025, heading past RMB 4.5 trillion by 2029. Japan's one-person households exceed 38% (the "muen shakai" era), South Korea's 34%+, and the UK created a Minister for Loneliness in 2018. The pattern across markets: once single-person households pass ~30%, companionship products flip from novelty to durable goods.
+[p] On the supply side, 2025 is now treated as the year embodied AI left the lab, and 2026 as the small-batch delivery window. IDC put 2025 global humanoid-robot shipments at ~18,000 units, up ~508% year-on-year. Venture money is following: 2026 humanoid VC has already broken 2025's full-year record (Asia ~46% of the global total); China recorded 41 discrete humanoid funding rounds in April 2026 vs 16 a year earlier. Underneath, China's robot supply chain has pushed domestic reducer/joint-module localization to ~70% with ~40% cost reduction — the cost base that makes a "RMB 10,000-class" consumer robot conceivable.
+[h2] 2. The product spectrum: five tiers of innovation
+[h3] 2.1 Desktop robot pets — the affordable export tier
+[p] Loona Inc. (formerly KEYi Technology / 可以科技, founded 2014) is the consumer-robotics pioneer of the wave and its most successful exporter. Its Loona Petbot is a wheeled robot pet with a 2.4-inch LCD face that renders emotions, a 720p camera, a 3D time-of-flight sensor, a 4-microphone array and 1,000+ programmed movements — face recognition, voice commands and home navigation in a palm-friendly body. It lists around SGD 689 (Singapore store), and the line now includes a "Space Edition" and Loona DeskMate, an iPhone-powered desk robot. The company reframed itself in 2026 as "Loona Inc." — by your side, not at your command.
+[h3] 2.2 Furry and plush emotional companions
+[p] The fastest-growing niche is soft-bodied companions built around emotion, not motion.
+[li] Xinyan Group's Bubbo 1 (巴布) — a 65 cm plush robot that premiered at WRC 2026 in Beijing, marketed as "proactive-intelligence" family companionship with full-scene experience stations.
+[li] ZTE-Nubia's iMoochi — shown at MWC Barcelona (March 2026), an AI pet with circular OLED eyes that simulate emotion, a fur-like touch-sensitive body (sensors on head, back, nose and limbs) that reacts to stroking and cradling, an on-device AI chip for natural-language processing, voiceprint recognition to distinguish its owner, and five selectable personalities (Hopami, Mimiu, Cyn…). Chinese media frame it as a product for the lonely.
+[li] Mind With Heart Robotics (深圳无芯科技) — its emotion-AI panda An An (安安) won a CES 2026 award and joined the company's IFA 2026 Europe push (with Duncan 邓肯) targeting the European companionship market.
+[h3] 2.3 Quadruped mascots
+[p] MagicAtom's MagicDog (魔法原子, AWE 2026) is the consumer spin of the Spring Festival Gala's robot panda: claimed as the world's first "head-body linked" quadruped, blending audio, vision and touch interaction with head-and-tail movement for emotional expressiveness — the booth's "crowd favorite" at AWE 2026.
+[h3] 2.4 Full-size "relationship" androids — the highest-stakes tier
+[li] UBTECH's UWorld U1 series (launched June 30, 2026) — full-size hyper-bionic androids in male (183 cm / 42 kg) and female (168 cm / 35.2 kg) versions, both with 88 degrees of freedom, an "upbringing-style" emotion model, encrypted memory and customizable appearance. Media report a 10,000-unit order book. (See our U1 vs Optimus deep-dive.)
+[li] Yizhizai's Eva.i (苏妍) — Shenzhen startup targeting 35-55-year-old users with a "counselor-like, accomplished" persona researched from social-media engagement data; raised HK$1.26M from 129 backers on Kickstarter (1.6x a HK$780K goal) in 60 days, first overseas deliveries expected October 2026, ~400 seed users in private groups. Design details include cameras hidden in glasses/necklace accessories (not the eyes), and cheek skin that warms to 42°C to simulate shyness. Three further personas (CEO-type, idol-trainee, tan-skinned zoology student) are in development.
+[li] Zhuoyide's Moya (卓益得) — Shanghai, aimed at elderly-care companionship and premium reception; a softer, rounder face by design (deliberately avoiding "internet-celebrity aesthetics"), full-body tendon-driven actuation for slender limbs and smooth motion at only ~30 kg for safe close-range contact.
+[li] In2Mate's Jiaban (影子科技佳伴) — backed by HKUST professor Zhang Fumin; a full-size companion at a "RMB 30,000-class" price, with 16+ DOF micro-motor joints, on-device LLM voice (<800 ms response), cross-session long-term memory with a five-state emotion state machine, and self-developed mass-producible silicone skin holding ~36°C surface temperature.
+[li] Shouxing × "Against the Storm" (首形科技 × 逆水寒) — IP collaboration turning a game character into a full-size bionic robot for exhibitions, showing the IP-licensing route.
+[h3] 2.5 Child-growth and all-terrain companions
+[p] Chaoji Qiuqiu (超级球球), shown at CES Asia 2026, is an AI companion for children's emotional growth, character building and mental-health support, attracting distributors from Singapore, Korea, Japan, Germany, the UK and the Middle East. Separately, DOBOT LUMO (越疆鹿萌) launched August 5 as a claimed "first embodied all-terrain humanoid" — multi-modal emotion perception, 3D spatial understanding and proactive action with long-term self-evolution, aimed explicitly at the "RMB 100-billion-class companionship market." And OneRobotics (卧安机器人, Shenzhen) sells a platform play — a "one brain, many forms" OneModel across home service, health and emotional companionship — into 90+ countries with 500万+ households served.
+[h2] 3. The shared tech stack under the fur and skin
+[p] Strip away the aesthetics and 2026's companion products converge on the same pillars:
+[li] VLA end-to-end models — from Google RT-2 and Physical Intelligence π0 to Chinese flagship models, mapping vision, language and action into one latent space so robots act from instructions instead of canned motion libraries.
+[li] Emotion models — optimising emotional recognition, empathy, emotion state machines, long-term memory and personality consistency ("answering correctly" is the generalist benchmark; "feeling right" is the companion benchmark).
+[li] The four pillars of companionship hardware — motion, interaction, memory and touch, all four of which remain scarce in consumer products; In2Mate's Jiaban is a rare full-size integration.
+[li] Crossing the uncanny valley — via multi-modal coherence (vision+audio+touch+temperature at consistent quality) and "lifelikeness": Wulun Keji's bionic head robot An Ni cut lip-sync latency from 200-300 ms to under 50 ms with denser head actuators and Mandarin-specific mouth models.
+[li] Data flywheels and end-side privacy — companionship data is exclusive to devices that actually live in homes (uncrawlable, unbuyable, unlab-brewable), so winners defend it with on-device architecture: a "brain SoC + motion MCU + TEE secure zone" sandwich that writes privacy into the circuit board rather than the terms of service.
+[h2] 4. Business models: from selling hardware to operating companionship
+[p] The early money is a mix of crowdfunding (Eva.i's Kickstarter), pre-order batches (U1's reported 10,000 orders; In2Mate's limited pre-sale), exports (Loona, Mind With Heart's Europe push, OneRobotics' 90+ countries) and IP licensing (Shouxing × Against the Storm). The frontier model is the "hardware delivery + data operations" dual engine — a C-end home product validates emotion value while B-end institutions (elder-care homes, hotels, showrooms) provide cash flow and scale, and each delivery feeds the model that makes the next product more companionable. In2Mate structures this as four interlocking moats: engineering/supply chain → exclusive companionship data → companion model → end-side privacy architecture.
+[h2] 5. Risks and the open questions
+[p] For every product in the boom, there is a counterweight. China Newsweek's June 2026 investigation titled its cover story "Bionic companions, or expensive dolls?" — a fair summary of the gap between marketing and shipped reality:
+[li] Delivery and QC — supply-chain ramp, part yield and whole-unit consistency can produce stiff motion, rigid expressions and short battery life; delayed delivery invites refund disputes. "When the tech is immature, what you bought may be a doll that moves."
+[li] Physical safety — full-size bodies with many servo motors carry collision and pinch hazards; some prototypes lack complete 3C certification.
+[li] Privacy and likeness — camera placement, memory data handling (what is collected, what syncs to cloud, user visibility/deletion, breach accountability), and the risk of unauthorised facial replication as appearance customisation opens.
+[li] Emotional dependency — a permanently compliant partner can train users out of real relationships: "the lonelier, the more dependent on the machine." Designers now argue for bounded companionship: products should promote connection to the real world, and must not target minors for romantic-style attachment.
+[li] Missing regulation — no dedicated framework yet exists for embodied emotional robots: intimacy ethics, data supervision, vulnerable-user protection, modification/refit risk, market admission and testing standards are all unsettled.
+[h2] 6. Who will define the track
+[p] The consensus among Chinese analysts is that the companies most likely to define the next decade are Chinese — not because of the AI models but because companionship hardware is an engineering-and-supply-chain problem (silicone, joints, thermal management, skin materials, integrated at consumer cost), and China owns that stack. The realistic timeline is 3-5 years to maturity: small-batch validation in high-tolerance niches first (elder-care, premium reception), then diffusion into the mass consumer market. The bet, as Zhang Fumin put it, is modest and precise: technology cannot cure loneliness, but it can ease it.
+[h2] Companion robot product snapshot (2026)
+[th] Tier
+[th] Product / maker
+[th] Key specs
+[th] Price / status
+[th] Desktop pet
+[td] Loona Petbot (KEYi/Loona Inc.)
+[td] 2.4" LCD emotion face, 720p cam, 3D ToF, 4-mic, 1,000+ moves
+[td] ~SGD 689; retail
+[th] Furry companion
+[td] Bubbo 1 (Xinyan)
+[td] 65 cm plush, proactive-intelligence AI
+[td] WRC 2026 debut
+[th] Furry companion
+[td] iMoochi (ZTE-Nubia)
+[td] OLED emotion eyes, touch sensors, on-device AI, 5 personalities
+[td] MWC 2026 showcase
+[th] Quadruped
+[td] MagicDog (MagicAtom)
+[td] Head-body linked quadruped, audio-vision-touch
+[td] AWE 2026 debut
+[th] Full-size android
+[td] UWorld U1 (UBTECH)
+[td] 183/168 cm, 42/35.2 kg, 88 DOF, upbringing emotion model
+[td] Launched Jun 30; ~10k orders reported
+[th] Full-size android
+[td] Eva.i (Yizhizai)
+[td] Persona-driven, warming skin (42°C cheeks), accessory cameras
+[td] Kickstarter HK$1.26M; delivery from Oct 2026
+[th] Full-size android
+[td] Moya (Zhuoyide)
+[td] Tendon-driven, ~30 kg, elderly-care/reception
+[td] Just launched
+[th] Full-size android
+[td] Jiaban (In2Mate)
+[td] 16+ DOF, on-device LLM (<800 ms), 5-state emotion, 36°C skin
+[td] RMB 30,000-class; pre-sale
+[th] Child companion
+[td] Chaoji Qiuqiu
+[td] Emotional growth / mental-health companion
+[td] CES Asia 2026
+[th] All-terrain
+[td] DOBOT LUMO (Dobot)
+[td] Embodied all-terrain humanoid, multi-modal emotion perception
+[td] Launched Aug 5, 2026
+[h2] Frequently asked questions
+[h3] Which Chinese companies make companion robots?
+[p] The field spans four tiers: desktop robot pets (Loona/KEYi Tech), furry emotional companions (Xinyan's Bubbo 1, Mind With Heart's An An, ZTE-Nubia's iMoochi), quadruped mascots (MagicAtom's MagicDog) and full-size companion androids (UBTECH's UWorld U1, Yizhizai's Eva.i, Zhuoyide's Moya, In2Mate's Jiaban, Shouxing's IP robot).
+[h3] How much do Chinese companion robots cost?
+[p] Loona's robot pet lists around SGD 689 (~US$520). In2Mate's full-size Jiaban is priced at a "RMB 30,000-class" level. High-end bionic androids (U1, Eva.i, Moya) sit far above that and are mostly pre-order/limited-delivery products.
+[h3] Why is 2026 considered the inflection year?
+[p] Loneliness is now a recognised public-health issue (OECD single-person households ~19%; WHO compares chronic loneliness to smoking 15 cigarettes/day). China's emotion economy reached RMB 2.7T in 2025 (iiMedia), IDC put 2025 global humanoid shipments at ~18,000 units (+508% YoY), and April 2026 alone saw 41 Chinese humanoid funding rounds (vs 16 a year earlier).
+[h3] What are the risks?
+[p] Delivery/QC ("a moving doll"), physical safety (3C certification), privacy (cameras, memory data, likeness rights), emotional dependency and social withdrawal, gender stereotyping, and a still-missing regulatory framework. Leading designers argue for "bounded companionship" — no minors, no replacement of real human connection.
+[p] Related reading: UBTECH's UWorld U1 vs Tesla Optimus · Humanoid robots in elderly care · China's embodied-AI data collection business (the VLA/data flywheel behind these products).
+[p] Sources: China Newsweek via ce.cn (June 29, 2026); Jiemian News (Aug 21, 2026); China Daily — WRC 2026 Bubbo 1 (Aug 20), Dobot LUMO (Aug 5), CES Asia Chaoji Qiuqiu (Jun 10); China Daily English — iMoochi AI-pet feature (Oct 8); KEYi/Loona official site & product pages; Guangming Online — MagicAtom AWE 2026 (Mar 12); Sina Finance — Mind With Heart IFA 2026 (Sep 7); OneRobotics official site; Xinhua — AI consumption holiday feature (Oct 6). Market figures as reported by the cited outlets; product specs as disclosed by makers. Prices in original listing currency.
+================================================================================
+FILE: china-amr-agv-suppliers.html
+TITLE: China's AMR and AGV Suppliers vs Locus, MiR, GreyOrange
+DESC: Chinese AMR/AGV suppliers Geek+, Quicktron, Seer Robotics, VisionNav and Hikrobot compared with Locus Robotics, MiR and GreyOrange.
+[h1] China AMR & AGV Suppliers: Geek+, Quicktron, Seer, VisionNav vs Locus, MiR, GreyOrange
+[p] Chinese warehouse robotics vendors now match Western AMR leaders on payload, speed and SLAM navigation - at 30-60% lower prices. Here is how the field actually compares for buyers.
+[p] The short answer: If you are buying autonomous mobile robots (AMRs) or automated guided vehicles (AGVs) for a warehouse, Geek+, Quicktron, Seer Robotics and VisionNav now offer hardware comparable to Locus Robotics, MiR and GreyOrange, at roughly half the unit price. The remaining gap is WMS middleware, global service and integration maturity - not robot performance.
+[p] Warehouse automation is one of the categories where Chinese vendors have moved fastest from "cheap alternative" to "default option". Domestic e-commerce and 3PL demand during Double 11 and 618 forced vendors like Geek+ and Quicktron to scale at a pace Western peers did not have to match. The result: a deep, export-ready stack spanning shelf-to-person pods, multi-level shuttles, pallet forklifts and case picking.
+[h2] The Chinese field, by product segment
+[p] The Chinese AMR market is not a single product. It splits into four segments, and different vendors lead each one.
+[li] Shelf-to-person (robot pod to workstation): Geek+ is the global volume leader, operating more than 30,000 pods across Asia and entering European 3PLs. It competes directly with Amazon's Kiva-style system and with AutoStore.
+[li] High-density multi-level shuttles: Quicktron and Hikrobot build four-directional shuttle cells for totes and cartons, priced roughly 40-50% below AutoStore or Dematic cells for the same footprint.
+[li] Unmanned forklifts and pallet AMRs: Seer Robotics (laser SLAM forklifts, 1-2 t payload) and VisionNav (vision-guided pallet and reach trucks) target the jack-of-all-trades pallet-movement market where MiR has historically been strong.
+[li] Visual and multi-sensor AMRs: Hikrobot and Syrius combine 2D/3D vision with SLAM for mixed-case picking and dynamic obstacle avoidance in chaotic e-commerce returns zones.
+[h2] Side-by-side: Chinese vs Western AMR specs
+[th] Dimension
+[th] Chinese vendors (Geek+, Seer, VisionNav, Hikrobot)
+[th] Western (Locus, MiR, GreyOrange)
+[td] Payload range
+[td] 100 kg - 1.5 t (AMRs); up to 2 t on forklift AMRs
+[td] 100 kg - 1.3 t (MiR250 to MiR1350); Locus focuses on piece picking up to ~15 kg
+[td] Navigation
+[td] Natural-feature laser SLAM + vision; QR-code/tape fallback
+[td] Natural-feature SLAM (MiR, Locus); vision on GreyOrange pick towers
+[td] Typical unit price
+[td] US$25k-45k per AMR; shuttle cells ~40-50% below AutoStore
+[td] US$50k-80k per AMR; Locus sold as robot-as-a-service (~US$4-7/hour)
+[td] Deployment time
+[td] 2-6 weeks for pilot fleets of 10-50 units
+[td] 8-16 weeks, often with integration partner
+[td] WMS / fleet software
+[td] Functional but Chinese-OS-centric; English fleet managers improving
+[td] Mature middleware; deep pre-built connectors to Manhattan, Blue Yonder, SAP EWM
+[td] Global service footprint
+[td] Rising in SE Asia, Middle East, Europe; weaker in North America
+[td] Strong in US/EU/UK; established integrator networks
+[h2] Where Chinese vendors already win
+[p] Price and throughput per square meter. Quicktron four-way shuttle cells reach 60-70% more storage density than carton flow rack at a lower capex per tote, which is why Japanese and Korean 3PLs have started specifying them for ambient and cold-chain buildings. Geek+ pod fleets also deliver higher picks-per-hour per operator than person-to-piece manual zones, at a fraction of a Kiva retrofit.
+[p] Forklift AMRs for unstructured sites. Seer and VisionNav target exactly the use case Western forklift OEMs (Toyota, Linde, Crown) have moved slowly on: retrofitting existing buildings without tape, QR stickers or structural changes. Their natural-navigation units drive around human-driven forklifts, pallets and pedestrians in mixed-use bays.
+[h2] Where the West still leads
+[p] Middleware and integration. Locus's Vector fleet and MiR's Fleet Insights plug into the warehouse stack Western 3PLs already run. Chinese vendors are good at the robot layer, but putting a fleet into a Manhattan or Blue Yoner WMS, with labor scheduling and slotting, still usually requires a local integrator. That integration cost can erase 20-30% of the unit-price saving in a first deployment.
+[p] Service and compliance in North America. Chinese vendors still have smaller on-the-ground North America service networks and less familiarity with OSHA, NFPA and local fire marshal requirements for mixed human/robot zones. For large US enterprises, this is the real procurement risk - not whether the robot can drive.
+[h2] What buyers should do
+[p] If you run a warehouse in China, SE Asia, the Middle East or Eastern Europe, default to a Chinese vendor. The hardware is proven, the price is unbeatable and pilots are fast. If you are a large US/EU 3PL or retailer, use a Chinese vendor as price benchmark and a Western vendor as integration partner - or, increasingly, ask a local systems integrator to deploy a Chinese fleet with Western middleware, which is how several mid-sized 3PLs have already cut their automation capex by 35-50%.
+[h2] Related reading
+[h3] China's Chip Fabs Run on Robots
+[p] AMHS, wafer handling and the four layers of fab automation.
+[h3] Same Tools, 11% More Wafers
+[p] Why embodied AI is an operations story, not a lithography one.
+[h3] Seer Robotics profile
+[p] Laser SLAM forklift AMRs and industrial mobile robots from Suzhou.
+[h3] VisionNav profile
+[p] Vision-guided unmanned forklifts for mixed warehouse environments.
+[h3] Geek+ profile
+[p] Shelf-to-person pod systems and the world's largest AMR fleet.
+[h3] Chinese reducer suppliers
+[p] The component stack behind every Chinese mobile robot.

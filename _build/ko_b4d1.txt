@@ -1,0 +1,114 @@
+================================================================================
+FILE: china-dexterous-hand-suppliers.html
+TITLE: China's Dexterous Hand Suppliers: Who Makes the Hands
+DESC: The biggest shift in humanoid robotics is in the hands. We profile China's leading dexterous hand makers — Inspire Robots, Linkerbot, PaXini — and the supply chain powering them.
+[h1] China's Dexterous Hand Suppliers: Who Makes the Hands on Your Humanoid
+[p] Five-finger hands with hundreds of tactile points used to be a lab dream. China now makes them by the tens of thousands. Meet the suppliers driving the change.
+[p] The most underrated shift in humanoid robotics in 2026 is not in the legs, the batteries or the AI — it is in the hands. A five-finger hand with a dozen-plus degrees of freedom and embedded tactile sensing was a research project for decades. Today, Chinese suppliers ship them by the tens of thousands. Here is who makes them.
+[h2] Why hands became the bottleneck
+[p] Legs and balance have been largely solved by the leading humanoid makers. The hand is harder: every finger needs micro actuators, planetary roller screws, force control and — increasingly — tactile sensing arrays, all in a package that survives millions of cycles. For years this pushed cost into the tens of thousands of dollars per hand and kept volumes near zero. Chinese suppliers broke the cost curve, and the humanoid boom did the rest.
+[h2] The specialist makers
+[h3] Inspire Robots (因时机器人) — the pioneer at scale
+[p] Beijing-based and founded in 2016, Inspire Robots made China's first commercially mass-produced five-finger dexterous hand in 2020 and has the deepest catalogue: 20+ models across the RH5E, RH56F1, E2, DFX and B series, built around in-house micro linear servo actuators. It delivered ~2,000 hands in 2024 and ~10,000 in 2025, with a stated target of 50,000-100,000 for 2026. Its hands power Agility Robotics, NEURA and a roster of universities from Tsinghua to UCL.
+[h3] Linkerbot (灵心巧手) — the volume machine
+[p] Linkerbot, a Beijing startup barely a few years old, is scaling faster than anyone: ~5,000 hands per month across five factories, and 10,000 cumulative units shipped by December 2025. It raised roughly US$150 million starting in April 2025 at a valuation near ¥20 billion, and supplies Unitree and AgiBot among others. It is the only maker mass-producing over 1,000 high-DOF hands a month.
+[h3] PaXini (帕西尼) — the tactile frontier
+[p] Shenzhen's PaXini comes from the sensing side: it built the world's first 6D Hall-array tactile sensor and applies it in the DexH13 hand — 16 DOF, ~1,140 tactile units, ~3,420 signal channels and an 8 MP hand-eye camera per hand. Backed by BYD and JD.com, it is reportedly exploring a Hong Kong IPO at a ~¥10 billion valuation. For anyone who thinks touch is the next battlefield in dexterous manipulation, PaXini is the company to watch.
+[h2] The in-house option
+[p] Not every hand comes from a supplier. Unitree and AgiBot each shipped over 5,000 hands in 2025 — Unitree's 12-DOF three-finger grips on the G1, AgiBot's vision-guided finger sensing on the A2 — and several full-stack humanoid makers treat hands as core IP rather than a commodity. The economics will decide how long that lasts: if specialist suppliers keep halving cost each year, even the integrated makers will buy rather than build.
+[h2] The supply chain underneath
+[li] Micro linear servo actuators — the "muscles" inside each finger (Inspire's home turf).
+[li] Planetary roller screws — converting rotary motion into precise finger push (see our PRS supplier guide).
+[li] Harmonic drives — for the compact rotary joints (see our harmonic supplier guide).
+[li] Tactile sensor arrays — the emerging battleground, led by PaXini and other sensing startups.
+[h2] The race to mass production
+[p] 2026 is the year the hand went from bottleneck to scale. Combine Inspire's 10,000-unit year, Linkerbot's 5,000-per-month output and the integrated makers' in-house lines, and China is on track for well over 100,000 dexterous hands a year — more than the rest of the world combined. That scale is what finally makes the "hands race" a supply-chain story rather than a research story.
+[h2] What to watch
+[li] Price per hand — if specialist suppliers push a capable 12-16 DOF hand toward the US$1,000-2,000 range, adoption explodes.
+[li] Tactile integration — the shift from "hands with joints" to "hands that feel" (PaXini's bet).
+[li] 2026 shipment targets — Inspire's 50,000-100,000 goal is the clearest demand signal in the market.
+[h2] Related reading
+[h3] Inspire Robots — Profile
+[p] Beijing's micro actuator and dexterous hand pioneer.
+[h3] Linkerbot — Profile
+[p] The volume machine mass-producing dexterous hands.
+[h3] PaXini — Profile
+[p] Shenzhen's tactile sensing and dexterous hand maker.
+[h3] China's Harmonic Drive Suppliers
+[p] The reducers inside every robot joint, ranked.
+[h2] More analysis
+[h3] Explore the companies building the hands
+[p] Profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-humanoid-elderly-care.html
+TITLE: China's Elderly-Care Humanoids: 237 Chains, ¥420M
+DESC: UBTECH's Walker X is deployed in 237 nursing-home chains with ¥420M care revenue (+89% YoY).
+[h1] China's Humanoid Robots for Elderly Care: 237 Chains, ¥420M Revenue, and 320 Million Seniors
+[p] China has about 320 million people aged 60 and above. The humanoid industry is now aiming at them: UBTECH reports Walker X deployed across 237 nursing-home chains with ¥420M (RMB 4.2B in 2025 care revenue, +89.1% YoY). Fourier, Leju and a new wave of care-focused startups are racing to be the third "caregiver" in the room.
+[p] When China's "Two Sessions" in March 2026 argued that humanoid robots must move "from performing to doing real work," the clearest real work was not in a factory. In a care home in Chengdu, Leju's Kuafu humanoid plays tai-chi coach, tells stories and chats with residents. In Hubei's Rongjun Hospital, Guanggu Dongzhi's Lumen U1 logs blood pressure and blood sugar during nurse rounds. And at the head of the pack, UBTECH says its Walker X biped platform is deployed across 237 nursing-home chains, with 2025 care revenue of ¥420M — up 89.1% year on year.
+[h2] The market: 320 million seniors and counting
+[p] China's population aged 60+ is around 320 million — larger than the US population. Caregiving labor is scarce and aging itself; nursing-home chains are cash-strapped and understaffed. That combination makes China the world's largest laboratory for care robotics, pushed by national policy ("silver economy" programs) and pulled by a genuine labor gap. The question is no longer whether humanoids enter care — it is which tasks they can actually own first.
+[h2] The players, by deployment
+[th] Company
+[td] UBTECH (优必选)
+[td] Fourier (傅利叶)
+[td] Leju (乐聚)
+[td] Guanggu Dongzhi (光谷东智)
+[td] iFlytek (科大讯飞)
+[th] Product
+[td] Walker X, Youmai, Wukong
+[td] GR-3 "Care-bot", rehab line
+[td] Kuafu (夸父)
+[td] Lumen U1
+[td] StarFire care AI
+[th] Deployment
+[td] 237 nursing chains; ¥420M care revenue 2025
+[td] 2,000+ rehab institutions in 40+ countries
+[td] Chengdu care home (tai-chi, chat)
+[td] Hubei Rongjun, Wuhan Donghu hospitals
+[td] 217 care institutions connected
+[th] Focus
+[td] Full-line care + industrial
+[td] Rehab & medical
+[td] Companionship
+[td] Wheeled care + AI
+[td] AI knowledge layer
+[h3] UBTECH — the care-market leader
+[p] UBTECH has turned elderly care into a reported line of business: Walker X in 237 nursing-home chains; a compact companion robot Wukong that listens to residents' stories and comforts them; and in September 2026, the Youmai (优麦) care edition — billed as China's first bionic medical humanoid, built with Meditech, with male and female versions, designed to "understand medicine and care." UBTECH also pioneered a financing model: a robot-leasing-plus-insurance program with PICC, piloted in Jiangsu and Zhejiang and covering roughly 143,000 seniors.
+[h3] Fourier — care through rehabilitation
+[p] Fourier Intelligence approaches care through medical-grade rehabilitation: its robots are in 2,000+ institutions across 40+ countries, including 300+ hospital departments in China, with the "Smart Rehab Harbor" deployed at Shanghai 7th People's, Zhejiang University 2nd Affiliated Hospital and more. Its GR-3 humanoid (CES 2026 debut) is explicitly positioned as a "Care-bot" for homes, factories and eldercare, and its rehab units are live at Shanghai International Medical Center and Fujian University of Chinese Medicine. In June 2026, Malaysia's state social-security rehab center (PERKESO) switched on Fourier's system — a state-level export win.
+[h3] Leju and the new wave
+[p] Leju's Kuafu shows the "soft entry": companionship, group exercise, storytelling — zero-risk tasks that build trust before heavier roles. Startup Guanggu Dongzhi pushes a medical angle: its wheeled humanoid Lumen U1 carries a care-AI model, records vitals during rounds, and uploads data to the cloud — already in trials at Hubei Rongjun Hospital and Wuhan Donghu Hospital. iFlytek supplies the AI layer, with its StarFire care-knowledge graph connected to 217 care institutions.
+[h2] What scales first — and what does not
+[li] Today: conversation and companionship (Wukong, Kuafu), group exercise and coaching, health-data logging (Lumen U1), rehab training (Fourier).
+[li] Next 1-3 years: medication reminders, fall detection with emergency response, and routine monitoring integrated with nursing records.
+[li] Later: physically heavy care — turning immobile patients, bathing, lifting — which still exceeds humanoid reliability, cost and safety norms.
+[p] Industry analysts argue the first scaled tasks will be the "eyes, ears and voice" of care — not the muscles. The economics support it: a ¥100K-class humanoid that chats, monitors and coaches can pay back a nursing chain quickly; one that must safely turn a 70kg patient is years away. Whoever owns the interaction layer first will own the trust — and the contracts.
+[h2] Why this matters beyond China
+[p] China's care-humanoid experiment is being watched by every aging economy — Japan, South Korea, Germany, the US. UBTECH's leasing-plus-insurance model, Fourier's state-rehab exports, and the sheer scale of Chinese deployments mean the playbook for "robots in the nursing home" is being written in Shenzhen, Shanghai and Chengdu first.
+[h2] Frequently asked questions
+[h3] How many seniors does China have?
+[p] China has about 320 million people aged 60 and above — a population larger than the United States — making elderly care one of the largest addressable markets for service robots.
+[h3] Which companies deploy humanoid robots in elderly care in China?
+[p] UBTECH leads with Walker X deployed across 237 nursing-home chains and ¥420M care revenue in 2025 (+89.1% YoY), plus the Youmai care edition launched with Meditech. Fourier's GR-3 Care-bot, Leju's Kuafu (a tai-chi coach in a Chengdu care home) and Guanggu Dongzhi's Lumen U1 are also in trials.
+[h3] What tasks do care humanoids actually perform today?
+[p] Today's deployed tasks are companionship, conversation, activity coaching and health-data logging (blood pressure, blood sugar). Heavy physical care — turning patients, bathing, lifting — remains years away; the industry is scaling interaction and monitoring first.
+[h3] What is the business model for care robots in China?
+[p] Beyond direct sales, UBTECH partnered with PICC on a robot-leasing plus insurance model already piloted in Jiangsu and Zhejiang, covering about 143,000 seniors — a template for making robots affordable for care institutions.
+[h2] Related reading
+[h3] China Ships 97% of the World's Humanoids
+[p] The export machine behind the boom.
+[h3] The China Humanoid Supply Chain: A Complete Guide
+[p] The pillar guide behind every deployment.
+[h3] The Humanoid Robot Race
+[p] Who is building, selling and deploying.
+[h3] China's Humanoid Actuator Suppliers
+[p] The joints that move care robots.
+[h2] More analysis
+[h2] Official links
+[li] UBTECH Robotics (优必选): ubtech.com
+[li] Fourier Intelligence (傅利叶): fftai.com
+[li] Leju Robotics (乐聚机器人): lejurobot.com
+[li] iFlytek (科大讯飞): iflytek.com
+[h3] Follow the care market
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.

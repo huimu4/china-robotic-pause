@@ -1,0 +1,224 @@
+================================================================================
+FILE: china-bearing-suppliers.html
+TITLE: China's Bearing Suppliers: The Silent Humanoid Part
+DESC: Every humanoid packs ~72 precision bearings. Luoyang Hongyuan supplies ~90% of China's joint bearings, Wuzhou Xinchun entered Tesla's Optimus chain — we map who's breaking SKF's grip.
+[h1] China's Bearing Suppliers: The Silent Parts Inside Every Humanoid Joint
+[p] No one sees the bearings, but a humanoid carries ~72 of them and they gate every joint's precision and life. Chinese makers still hold under 15% of global high-end value — Luoyang Hongyuan, Wuzhou Xinchun and LYC are breaking through where it counts.
+[p] A humanoid robot is, mechanically speaking, a chain of rotating and sliding joints — and every one of them rides on a bearing. Crossed roller bearings carry the hip and shoulder, thin-wall bearings spin the motor shafts, flexspline bearings flex millions of times inside harmonic drives. Industry estimates put about 72 precision bearings per humanoid at an average unit price near RMB 7,350, a cost base that grows with every sold robot. For decades the high end belonged to SKF, Schaeffler, NSK, THK and IKO. China is now turning the robot joint bearing into a domestic business.
+[h2] Why bearings are a humanoid bottleneck
+[p] Bearings set the ceiling on a joint's precision, rigidity and life. A humanoid's hip needs a crossed roller bearing that carries axial, radial and moment loads simultaneously in a thin envelope; its harmonic drives need flexspline bearings with walls of only 2-5mm that must survive cyclic deformation of 5-8% of diameter at thousands of rpm — historically a near-monopoly of Japanese harmonic makers. Get the bearing wrong and the joint wears, heats and loses accuracy. That is why bearings, though invisible, are a top-tier procurement priority — and why Chinese OEMs pushed domestic suppliers hard during the 2024-2026 humanoid ramp.
+[h2] The West's lead — and China's under-15%
+[p] Global high-end bearing value remains dominated by Western and Japanese majors. Swedish SKF has gone as far as forming a joint venture with China's harmonic leader Leaderdrive (绿的谐波) for high-precision transmission components for humanoid joints. Germany's Schaeffler targets a 10%+ share of the humanoid market by 2030 and in August 2026 unveiled a formed strain-wave gearbox that cuts manufacturing cost by over 25% and material use by more than 75%. Chinese bearing makers collectively hold under 15% of global high-end value — but in the robot niche, the balance is already tipping.
+[h2] The Chinese lineup
+[th] Company
+[td] Luoyang Hongyuan (鸿元)
+[td] Wuzhou Xinchun (五洲新春)
+[td] LYC (洛轴)
+[td] C&U / ZWZ
+[th] Role
+[td] ~90% of domestic humanoid joint bearings
+[td] Full robot bearing range; into Tesla chain
+[td] UBTECH hip joints, aero-grade pedigree
+[td] Miniature & impact-resistant specialists
+[th] 2026 signal
+[td] Supplies Unitree, AgiBot, Zhongqing, UBTECH
+[td] Flexspline + crossed roller bearings; FAG line acquired
+[td] IPO'd on ChiNext (Aug 2026)
+[td] C&U micro bearings; ZWZ locked Fourier GR-1
+[th] Edge
+[td] P2/P4 grades, φ20-2500mm, Luoyang cluster
+[td] Bearings + roller screws vertical chain
+[td] National-grade R&D, aero engine bearings
+[td] Scale + cost from consumer/auto volumes
+[h3] Luoyang Hongyuan — the joint-bearing king
+[p] Luoyang Hongyuan Bearing (洛阳鸿元, HONB), founded in 2005 in Luoyang, Henan, set out to replace imported high-precision bearings and now supplies roughly 90% of the joint bearings inside domestic Chinese humanoids — Unitree's spring-tumble robots, AgiBot's A2, Zhongqing's humanoids and UBTECH's Walker series all rely on its crossed roller and turntable bearings. Hongyuan makes 12 bearing series at P2/P4/P5 precision across φ20-2500mm, and invested heavily in robot-specific R&D before the boom — a bet that made it the default supplier when China's humanoid wave arrived.
+[h3] Wuzhou Xinchun — the Tesla entrant
+[p] Bearing-and-screw group Wuzhou Xinchun (五洲新春, 603667) built a full robot bearing range — flexspline thin-wall, four-point-contact, angular-contact, needle, tapered and crossed roller types — and, after acquiring a former FAG robot bearing line in Germany, pushed its harmonic-reducer crossed roller bearings into Tesla's Optimus supply chain in 2025, with roughly 126,000 units shipped that year (per industry reports, about 18% of its global humanoid bearing purchases). Its vertical integration — rolling elements + roller screws + reducer bearings — makes it one of the few one-stop robot bearing suppliers.
+[h3] The heavyweights and the specialists
+[p] LYC (洛阳轴承集团) supplies the crossed roller bearings for UBTECH's hip joints and brings national-level R&D from C919/C929 aero-engine bearings to robotics; it listed on ChiNext in August 2026. C&U (人本) dominates miniature and thin-wall bearings at consumer scale. ZWZ (瓦房店) jointly developed impact-resistant four-point-contact bearings with Fourier and won the full-lifecycle supply right for the GR-1 (2025-2028). XQY (新强联) crosses over from wind-turbine bearings, Guangyang (光洋股份) began batch delivery of crossed roller and flexspline bearings to leading humanoid OEMs, and Longxi (龙溪股份) owns the self-lubricating bearing niche — a deep bench forming fast.
+[h2] Why China is winning the robot bearing race
+[p] Three structural advantages explain the surge. First, the Luoyang cluster: Hongyuan, LYC, XQY and dozens of specialists sit in one city with shared grinding, heat-treatment and testing infrastructure. Second, reducer co-localization: as Leaderdrive, Zhongda Leader and other Chinese reducer makers scaled, their bearing demand pulled domestic suppliers into the loop — and now the reducers and their bearings are made in the same country, often the same city. Third, attractive economics: humanoid-grade bearings carry gross margins of 28-50%, enough to fund the precision-investment loop that was once the West's moat.
+[h2] What to watch
+[li] Flexspline bearing localization — the last harmonic-drive bottleneck; Wuzhou Xinchun and Guangyang are the ones to track.
+[li] SKF-Leaderdrive JV — the West is co-opting Chinese supply chains rather than fighting them.
+[li] Self-lubricating bearings — Longxi's niche for maintenance-free joints at scale.
+[h2] Frequently asked questions
+[h3] How many bearings does a humanoid robot use?
+[p] Industry estimates put about 72 precision bearings per humanoid at an average unit price near RMB 7,350 — spanning crossed roller, thin-wall, flexspline and four-point-contact types across every joint.
+[h3] Which Chinese company supplies most humanoid joint bearings?
+[p] Luoyang Hongyuan (HONB) supplies roughly 90% of the joint bearings inside domestic Chinese humanoids — including Unitree, AgiBot, Zhongqing and UBTECH — from its base in Luoyang, Henan.
+[h3] What is a flexspline (flexible) bearing?
+[p] A flexspline bearing is the ultra-thin bearing inside a harmonic drive's flexspline. Its wall is only 2-5mm and it must survive cyclic deformation of 5-8% of diameter at high speed — historically a near-monopoly of Japanese harmonic makers.
+[h3] Are Chinese bearings competitive against SKF and Schaeffler?
+[p] Chinese makers still hold under 15% of global high-end bearing value, but have broken through in robotics: Luoyang Hongyuan covers ~90% of domestic humanoid joint bearings, Wuzhou Xinchun entered Tesla's Optimus chain, and LYC locked UBTECH's hip joints. SKF and Schaeffler are responding with China joint ventures and new forming processes.
+[h2] Related reading
+[h3] China's Harmonic Drive Suppliers
+[p] The reducers whose flexspline bearings Chinese makers are now localizing.
+[h3] China's Planetary Roller Screw Suppliers
+[p] The linear joints of a humanoid, driven by the same domestic supply chain.
+[h3] Wuzhou Xinchun (XCC) — Profile
+[p] The bearing-and-screw group now inside Tesla's Optimus chain.
+[h3] The China Humanoid Supply Chain
+[p] The pillar guide — who leads every component in 2026.
+[h2] More analysis
+[h2] Official links
+[li] Luoyang Hongyuan (鸿元): honb.com
+[li] Wuzhou Xinchun (五洲新春): xcc-zxz.com
+[li] LYC (洛阳轴承): lyc.cn
+[li] C&U (人本): cugroup.com
+[li] XQY (新强联): lyxqlbearing.com.cn
+[h3] Follow the supply chain
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-clean-room-robots.html
+TITLE: China's Clean Room Robots: The Machines Behind Chips
+DESC: China's clean room robots market is ~$1.7B and growing 20.8% a year. Topstar, SIASUN and Estun now move wafers inside the world's newest fabs — here's who leads.
+[h1] China's Clean Room Robots: The Quiet Machines Behind Chip Fabs
+[p] Nobody tweets about clean room robots. But inside every new Chinese wafer fab, a silent army of machines moves 300mm wafers, fills aseptic pharma lines and keeps dust counts at zero — and China now makes most of them.
+[h2] Frequently asked questions
+[h3] What are clean room robots?
+[p] Robots certified to ISO Class 1-7 cleanliness that operate inside dust-free semiconductor fabs and aseptic pharma lines, handling wafers, vials and other sensitive materials.
+[h3] Who is China's largest clean room robot maker?
+[p] Topstar, with about 20.9% market share (RMB 390 million in 2025 shipments), delivering into SMIC 14nm and YMTC 3D NAND fabs. SIASUN (~17.1%) and Estun (~15.9%) follow.
+[h3] How much does a clean room robot cost?
+[p] From roughly US$15,000 for an ISO Class 5-7 SCARA to US$200,000+ for ISO Class 1 wafer-handling systems.
+[p] Clean room robots are the opposite of humanoids — no marketing, no demos, just precision under strict ISO cleanliness classes. But the market is huge and accelerating: China's clean room robots market is valued around US$1.73 billion in 2025 and projected to reach US$11.5 billion by 2035, a 20.8% CAGR. Global semiconductor cleanroom robots alone hit ~US$2.1 billion in 2026.
+[h2] Who leads in China
+[th] Company
+[td] Topstar (拓斯达)
+[td] SIASUN (新松)
+[td] Estun (埃斯顿)
+[th] Share
+[td] #1, ~20.9% (2025, RMB 390M)
+[td] ~17.1% (RMB 320M)
+[td] ~15.9% (2026E RMB 940M)
+[th] Signal
+[td] SMIC 14nm + YMTC 3D NAND lines; SEMI F47
+[td] Chinese Academy of Sciences lineage
+[td] 1,000+ robots at BOE; hollow-wrist design
+[p] Topstar leads with RMB 390 million in 2025 shipments and a 20.9% share. Its Titan 1500C vacuum handler and clean-air arms have passed SEMI F47 vibration certification and hit MCBF ≥10 million cycles — enough for full-line deliveries to SMIC's 14nm FinFET fabs and YMTC's 3D NAND lines. SIASUN, with its Chinese Academy of Sciences heritage, holds ~17.1%. Estun, China's largest industrial robot maker by shipments, deployed over 1,000 lightweight clean robots at BOE display fabs and pioneered a hollow-wrist structure that routes cables inside the arm — no dust-shedding, tighter space — reaching ISO Class 5 (Class 4 for SCARA). It also signed a three-year supply framework with pharma giant WuXi Biologics for clean six-axis robots in aseptic isolators.
+[h2] Beyond arms: clean room AMRs
+[p] The fastest-growing slice is autonomous mobile robots (AMRs) for wafer transport. Youibot's OW series meets Class 1 cleanliness with vibration under 0.2G — better than the 0.5G SEMI standard — replacing expensive overhead rail systems. Jielo broke ground on a RMB 1.2 billion AMR base in Suzhou targeting semiconductor fabs. Semiconductor AMRs alone are a ~US$560 million global market in 2026.
+[h2] What's driving it
+[li] Fab buildout — China's 12-inch fab cluster is the world's fastest-growing, backed by the National Integrated Circuit Fund.
+[li] Localization targets — the 15th Five-Year Plan sets smart-logistics equipment localization above 75% as a KPI for fabs.
+[li] Price — Chinese clean robots run from ~US$15,000 (ISO Class 5-7 SCARA) to US$200,000+ (Class 1 wafer handlers), undercutting imports.
+[h2] Why it matters
+[p] Clean room robots are the industrial twin of the humanoid supply chain we mapped earlier — same motors, reducers, encoders and sensors, but tuned for dust-free precision. When China dominates chip-fab automation, it completes the loop from components to fabs. That is a quieter, and arguably more valuable, robotics story than any humanoid demo.
+[h2] Related reading
+[h3] China's Chip Fabs Run on Robots
+[p] AMHS, wafer handling and why the humanoid is the least important robot in the building.
+[h3] Same Tools, 11% More Wafers
+[p] The operational case for embodied AI in China's fabs — and the tests that could prove it wrong.
+[h3] China Robotics Market Size 2026: The Data Behind the World's #1 Robot Market
+[p] Where clean-room robots fit in the national market picture — sized with sources.
+[h3] Topstar — Profile
+[p] China's clean room robot leader, inside SMIC and YMTC fabs.
+[h3] Estun — Profile
+[p] China's largest industrial robot maker; 1,000+ robots at BOE.
+[h3] SIASUN — Profile
+[p] The Chinese Academy of Sciences robot pioneer.
+[h3] China's Industrial Robots
+[p] The broader industrial base these clean machines come from.
+[h2] More analysis
+[h3] Explore the industry
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
+================================================================================
+FILE: china-cloud-robotics.html
+TITLE: China's Cloud Robotics: A $14B Bet on Robot Brains
+DESC: China's cloud robotics market: $14.2B globally in 2026, ¥412.6B at home.
+[h1] China's Cloud Robotics: The $14B Bet That Robot Brains Belong in the Cloud
+[p] While Tesla, Unitree and AgiBot cram AI into robot bodies, a smaller but loud Chinese camp — CloudMinds and the newly minted Datta Robotics — is betting the opposite: put the brain in the cloud, stream it over 5G, and let a thousand robot bodies share one mind. The global cloud robotics market is projected at $14.2B in 2026, heading to $92.1B by 2035, and China is running its own ¥412.6B domestic version of the play.
+[p] Every country building humanoid robots is answering the same question differently: where does the intelligence live? The West and most of China's buzziest startups answer "inside the robot." But a specifically Chinese school of thought — rooted in telecom, not semiconductors — answers "in the cloud." Its founding text was written by Bill Huang (黄晓庆), the former chief scientist of China Mobile, who in 2015 launched CloudMinds on the bet that a robot's brain is too expensive to carry around. A decade later, in August 2026, Huang's second company, Datta Robotics, raised China's largest-ever seed round at a ¥3 billion valuation on the same thesis. This is the story of that bet, the market behind it, and why it refuses to die.
+[h2] The market: a $14.2B category that is mostly about China
+[p] The global cloud robotics market reached about $11.5B in 2025 and is forecast at $14.2B in 2026, climbing to $92.1B by 2035 at a 23.1% CAGR, according to Market Research Future, which explicitly credits China's MIIT Humanoid Robot Action Plan as a catalyst. Asia-Pacific is the fastest-growing region (26.7% CAGR), and China is its center of gravity: 295,000 industrial robots were installed in China in 2024 — a national record — with an operational stock above 2 million units, the largest connected-robot base on earth.
+[th] Metric
+[td] Value
+[th] Global cloud robotics market (2025)
+[td] $11.5B
+[th] Global cloud robotics market (2026F)
+[td] $14.2B
+[th] Global cloud robotics market (2035F)
+[td] $92.1B (23.1% CAGR)
+[th] China intelligent cloud robot market (2026E)
+[td] ¥412.6B (~$58B), +18.2% YoY
+[th] China embodied-AI robot market
+[td] RMB 28.7B (2024) → RMB 142.6B
+[th] China industrial robot installs (2024)
+[td] 295,000 units (record); stock 2M+
+[p] Sources: Market Research Future (Aug 2026); Straits Research; Emergen Research; China industry report via Docin (2026); HKEX industry overview (2026). Market definitions differ across firms — figures are directional, not directly comparable.
+[h2] Two architectures: cloud brain vs. on-device AI
+[p] Strip away the marketing and the China cloud robotics debate is one engineering tradeoff. On-device AI (the Tesla Optimus, Unitree, AgiBot approach) puts compute on the robot: lower latency, works offline, but each unit carries a costly compute stack and learns alone. Cloud robotics streams perception and decision-making from servers over 5G: the robot body stays cheap, and "when one robot learns, all robots learn." Huang's phrase for this is "一人学会，万人共享" — one learns, ten thousand share.
+[th] On-device AI (Optimus, Unitree, AgiBot)
+[th] Cloud brain (CloudMinds, Datta)
+[th] Where intelligence runs
+[td] Robot's own chips
+[td] Remote servers, streamed over 5G
+[th] Latency
+[td] Milliseconds, offline-capable
+[td] Network-bound (typically tens of ms on 5G)
+[th] Unit hardware cost
+[td] High compute stack per robot
+[td] Thin client, cheaper body
+[th] Learning
+[td] Per-robot or fleet-trained
+[td] Centralized — one brain upgrades all
+[th] Weakness
+[td] Expensive compute, isolated learning
+[td] Connectivity dependence, security exposure
+[p] China's structural advantage for the cloud camp is unusual: it built the world's densest 5G network, and its cloud-robotics founders — Huang at China Mobile, his advisory chair Liu Yunjie at Purple Mountain Laboratories / Shandong Future Network — come from the carrier world. The telecom playbook treats a robot as a "smart terminal" and the cloud as the "network brain," a framing that has no exact equivalent in Silicon Valley.
+[h2] The champion: CloudMinds (达闼) and its XR-4
+[p] CloudMinds was founded in March 2015 by Bill Huang — previously China Mobile's chief scientist and, before that, a UTStarcom executive — and was backed early by SoftBank and Foxconn. Its architecture is the HARIX cloud-brain operating system: perception, language and decision-making run remotely; the robot carries sensors, actuators and a thin client. In 2023 CloudMinds released RobotGPT, which it billed as the industry's first robotics multimodal large model; at WAIC 2026 it signed a 1,000-unit agreement with JD Logistics and was named one of China's "seven little dragons" of humanoid robotics.
+[p] Its flagship is the XR-4 "Seven Fairies" (七仙女), a full-size biped unveiled at WAIC 2024:
+[th] Metric
+[td] Value
+[th] Height / weight
+[td] 168 cm / ~65 kg
+[th] Body
+[td] Carbon-fiber composite, serial-parallel hybrid structure
+[th] Joints
+[td] 60+ smart compliant joints (SCA actuators)
+[th] Peak torque
+[td] Up to 800 Nm
+[th] Arm payload
+[td] 10 kg
+[th] Speed
+[td] 3.5 km/h walking
+[th] AI
+[td] RobotGPT multimodal model, cloud-brain enabled
+[p] Sources: CloudMinds official (dataarobotics.com); The Paper (2024); WAIC coverage. First 100 units were sold at WAIC 2024.
+[p] In September 2025, a related vehicle, Gangzai Robotics (港仔机器人), licensed nearly 2,000 CloudMinds embodied-AI patents and combined the HARIX OS with Beijing Academy of AI's RoboOS to build an "XR-OS" brain operating system — a sign that Huang's intellectual-property portfolio is being recycled into new vessels as he moves on.
+[h2] The sequel: Datta Robotics and the ¥3B seed round
+[p] The most important cloud-robotics event of 2026 did not involve a robot launch — it was a funding round. On the day Datta Robotics (达塔机器人, Jinan) completed its business registration, it closed a seed round at a pre-money valuation of ¥3 billion (~$420M), the largest seed valuation in China's startup history. Bojiang Capital led; Jianggen Capital and others followed. The company immediately positioned itself as a "cloud-brained robot operator" and platform — not a robot maker — and unveiled the Hairui cloud brain 6.0 and Taisi OS 1.0, an open robot operating system it explicitly compares to Android ("we are not the only robot company; we are the platform for every robot company").
+[p] Why is a company with zero products worth ¥3 billion? Three answers, per its backers: the person (Huang's two-decade track record across telecom and robotics), the network (a cloud architecture whose R&D and patents were proven at CloudMinds), and the road (positioning robot brains as "national digital infrastructure," with Liu Yunjie, an academician and Purple Mountain Laboratories chief scientist, chairing its expert committee). Whether the valuation holds is a question for 2027 — but the round tells you exactly where Chinese state-adjacent capital thinks robot intelligence is headed.
+[h2] The skeptics' case
+[p] The cloud-brain thesis has never lacked critics. Latency is the obvious one: a factory robot that must catch a falling part cannot afford a round trip to a server. Connectivity is second — a cloud robot is only as good as its coverage, which is why CloudMinds targets malls, hospitals, hotels and logistics hubs (indoors, on reliable 5G/Wi-Fi) rather than open fields. Security is third: streaming perception data to a cloud concentrates privacy exposure, a sensitive issue in enterprise and government deployments. And the economics are unproven at scale — 1,000 units with JD Logistics is a pilot, not a business.
+[p] The pragmatic synthesis, and where China is quietly heading, is hybrid: high-level reasoning (task planning, language, world models) in the cloud, time-critical control (balance, grasping, collision avoidance) on the robot. That is exactly the division of labor the on-device camp is also converging on from the other direction — and it makes "cloud robotics" less a rival to on-device AI than the network layer of it. For buyers, the practical question is simpler: which architecture delivers the cheapest capable unit for the venue you actually operate in.
+[h2] Frequently asked questions
+[h3] What is cloud robotics?
+[p] Cloud robotics runs a robot's intelligence — perception, language and decision-making — on remote servers and streams control commands to the robot body over a network (in China, typically 5G). The robot itself carries only the sensors, actuators and a thin-client connection, which cuts on-device compute cost and lets every robot learn from what any robot has learned.
+[h3] How big is China's cloud robotics market?
+[p] The global cloud robotics market reached about $11.5B in 2025 and is forecast at $14.2B in 2026, heading to $92.1B by 2035 at a 23.1% CAGR (Market Research Future). China's own "intelligent cloud robot" market is estimated at ¥412.6 billion (~$58B) for 2026, up 18.2% year over year, while China's total embodied-AI robot market was RMB 28.7B in 2024 and is projected to reach RMB 142.6B.
+[h3] Who is CloudMinds (达闼)?
+[p] CloudMinds was founded in March 2015 by Bill Huang (Huang Xiaoqing), the former China Mobile chief scientist, and backed early by SoftBank and Foxconn. It pioneered the "cloud brain" architecture with its HARIX operating system and sells humanoid robots such as Ginger and the XR-4 "Seven Fairies" (168cm, 60+ smart compliant joints, 10kg arm payload), plus the RobotGPT multimodal model. In 2026 it signed a 1,000-unit agreement with JD Logistics.
+[h3] What is Datta Robotics (达塔机器人)?
+[p] Datta Robotics (Jinan) is Bill Huang's second venture, launched in August 2026 and valued at ¥3 billion (~$420M) at a record China seed round led by Bojiang Capital. It positions itself as a "cloud-brained robot operator" and platform, releasing the Hairui cloud brain 6.0 and the Taisi OS 1.0, an open operating system it compares to Android for the robot industry — letting hardware makers skip building their own AI teams.
+[h3] Cloud robotics or on-device AI: which will win in humanoids?
+[p] China is running both tracks at once. Tesla Optimus, Unitree and AgiBot push intelligence onto the robot (on-device chips, offline autonomy); CloudMinds and Datta push it into the cloud over 5G (one brain, many bodies, centralized learning). The cloud track argues China's 5G infrastructure and telecom heritage make it a structural advantage; skeptics cite latency, connectivity dependence and data security. The pragmatic outcome is hybrid: high-level reasoning in the cloud, time-critical control on the robot.
+[h2] Related reading
+[h3] China Robotics Market Size 2026: The Data Behind the World's #1 Robot Market
+[p] The official numbers, global share and the fastest-growing niches — cloud included.
+[h3] CloudMinds — Company Profile
+[p] The Beijing pioneer of cloud-brained humanoids, from Ginger to XR-4.
+[h3] The Humanoid Robot Race
+[p] Unitree, AgiBot, UBTECH, XPENG and the global field.
+[h3] China Ships 97% of the World's Humanoids
+[p] Who ships what, and where the volume comes from.
+[h3] The China Humanoid Supply Chain: A Complete Guide
+[p] The component base — actuators, drives, sensors — any architecture still needs.
+[h2] More analysis
+[h2] Official links
+[li] CloudMinds official: cloudminds.com
+[li] CloudMinds China site: dataarobotics.com
+[h3] Follow the architectures
+[p] Company profiles, product pages and supplier analysis for China's robotics ecosystem.
