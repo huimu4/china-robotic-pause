@@ -1,0 +1,246 @@
+================================================================================
+FILE: china-harmonic-drive-reducer-suppliers.html
+TITLE: Harmonic Reducers: Leaderdrive vs HDS Buyer's Guide
+DESC: China has become the world's second-largest producer of harmonic drive reducers.
+[h1] China Harmonic Drive Reducer Suppliers: The 2026 Buyer's Guide
+[p] The harmonic drive reducer is the most expensive mechanical joint component in a humanoid robot. Japan's Harmonic Drive Systems (HDS, 哈默纳科) once held a global monopoly. Today, Chinese suppliers — led by Leaderdrive (绿的谐波, 688017.SH) — hold 60%+ of their home market, have passed Tesla's supplier qualification, and are winning export orders on price. Here's the full landscape.
+[h2] Why harmonic reducers matter
+[p] A harmonic drive (strain wave gear) delivers a 50:1 to 160:1 gear ratio in a single stage with near-zero backlash — essential for robot joints that must move precisely and hold position. A single humanoid robot needs 14-30 harmonic reducers (one per degree of freedom in arms, legs, neck, torso). At RMB 2,000-6,000 each, reducers make up 15-25% of a humanoid's BOM cost — the single biggest mechanical line item after the battery and compute.
+[h2] The global landscape: HDS vs. China
+[th] Company
+[th] HQ
+[th] Global revenue share
+[th] Domestic share
+[th] Position
+[td] Harmonic Drive Systems (HDS)
+[td] Tokyo, Japan
+[td] ~58%
+[td] —
+[td] Founder (1964), ultra-precision leader
+[td] Leaderdrive (绿的谐波)
+[td] Suzhou, China
+[td] ~18-35%
+[td] ~60%+
+[td] #2 global, Tesla Optimus qualified
+[td] Laifual Drive (来福谐波)
+[td] Suzhou, China
+[td] ~3-5%
+[td] ~10-15%
+[td] Cobot specialist, SE Asia exports
+[td] Others (Welling, Han's, Zhongda, Tongchuan)
+[td] China
+[td] remaining
+[td] remaining
+[td] Scaling for humanoid demand
+[p] Sources: Sina Finance industry report (Sep 2026), ChinaBizInsight supply-chain analysis (Aug 2026), Leaderdrive company disclosures, druckfin deep-dive (May 2026). Global share estimates vary by revenue vs. volume methodology.
+[h2] Top Chinese harmonic reducer suppliers
+[h3] 1. Leaderdrive (绿的谐波, 688017.SH) — the category leader
+[p] Officially Suzhou Leader Harmonious Drive Systems Co., Ltd. Founded in 2011, listed on the Shanghai STAR Market in 2020. Leaderdrive produced over 100,000 units as early as 2017, penetrated 90% of China's domestic robot harmonic drive market, and today serves 1,800+ global customers including Universal Robots. The Suzhou plant targets 500,000 units/year in 2026. Critically, Leaderdrive has passed Tesla's supplier qualification and ships to the Optimus line in Mexico, targeting roughly 60% of Optimus reducer volume.
+[h3] 2. Laifual Drive (来福谐波) — cobot specialist
+[p] Laifual focuses on collaborative robot arms and exports aggressively to Southeast Asia. Its LHD series is price-aggressive and is widely used by Chinese cobot makers. The company evolved from Sichuan Fude Robot and is regarded as the #2 domestic player by volume after Leaderdrive.
+[h3] 3. Welling (威灵, Midea Group) — the humanoid entrant
+[p] Midea Group's component arm Welling launched a humanoid-specific harmonic reducer at the 2026 Shanghai Industrial Fair (China International Industry Fair). Its production line is 80%+ automated, with annual capacity of 200,000 reducers (expanding to 330,000). Welling is the most aggressive new entrant backed by Midea's KUKA industrial robot know-how.
+[h3] 4. Other Chinese players
+[p] Additional suppliers include Han's Robot (大族谐波), Zhongda Leader (中大力德, 002896.SZ) which also makes RV reducers, and Tongchuan Technology (同川科技). The tier below Leaderdrive and Laifual is fragmented and capacity-expanding rapidly to meet humanoid demand.
+[h2] Chinese vs. Japanese: where Chinese parts win and where they don't
+[th] Dimension
+[th] HDS (Japan)
+[th] Leaderdrive (China)
+[td] Torque density / backlash spec
+[td] Reference standard
+[td] Comparable for industrial + humanoid
+[td] Fatigue life / MTBF (mission-critical)
+[td] Gold standard (aerospace, semiconductor)
+[td] Trailing on long-life validation
+[td] Price (size-20 equiv.)
+[td] RMB 4,000-6,000
+[td] RMB 1,800-2,800 (40-60% cheaper)
+[td] Lead time
+[td] 12-20 weeks
+[td] 2-6 weeks
+[td] Humanoid BOM impact (20 units/robot)
+[td] RMB 80k-120k
+[td] RMB 36k-56k (saves RMB 40k-80k per robot)
+[td] Domestic supply chain
+[td] Imported, subject to tariffs
+[td] Fully local, tariff-free
+[h2] What buyers should know
+[p] For most industrial robot and humanoid applications, Chinese reducers are now a credible alternative to HDS — and the price gap is large enough to reshape BOM economics. The main caveat: for mission-critical applications where a single hour of downtime costs five figures (semiconductor wafer handling, surgical robots), HDS still wins on decades of fatigue-life data. For cobots, humanoid prototypes, and high-volume service robots, Chinese suppliers are the default choice and the trend line is clearly moving in their favor.
+[h2] Frequently asked questions
+[h3] Who is the largest harmonic drive reducer manufacturer in China?
+[p] Leaderdrive (绿的谐波, officially Suzhou Leader Harmonious Drive Systems Co., Ltd., ticker 688017.SH) is the largest Chinese harmonic drive reducer manufacturer, holding 60%+ of the domestic market and an estimated 18-35% global share by volume. It supplies Universal Robots and has passed Tesla's supplier qualification for the Optimus humanoid line.
+[h3] How do Chinese harmonic reducers compare to Japan's Harmonic Drive Systems (HDS)?
+[p] Japan's Harmonic Drive Systems (HDS, 哈默纳科) still leads in the ultra-precision, long-life segment used in semiconductor and aerospace, holding roughly 58% global revenue share. Chinese suppliers like Leaderdrive match HDS on torque density and backlash specs for industrial and humanoid robots at 40-60% lower prices, but trail in fatigue life validation for the most demanding mission-critical applications.
+[h3] Which Chinese companies make harmonic reducers for humanoid robots?
+[p] The primary Chinese suppliers for humanoid robot harmonic reducers are Leaderdrive (688017.SH, supplies Tesla Optimus), Laifual Drive (LHD series, strong in collaborative robots), and smaller specialists including Han's Robot, Zhongda Leader and Tongchuan. Midea-owned Welling also launched a humanoid-specific harmonic reducer at the 2026 Shanghai Industrial Fair.
+[h3] Why are harmonic reducers critical for humanoid robots?
+[p] A single humanoid robot requires 14-30 harmonic reducers (one per joint) because they deliver high gear ratios (50:1 to 160:1) in a very lightweight, zero-backlash package. The reducer is the single most expensive mechanical component in a humanoid — typically 15-25% of BOM cost — which is why China's push to localize supply is strategically important.
+[h3] What is the price gap between Chinese and Japanese harmonic reducers?
+[p] Chinese harmonic reducers typically sell at 40-60% below equivalent HDS units. A comparable 20-size harmonic reducer from HDS lists for roughly RMB 4,000-6,000, while a Leaderdrive or Laifual equivalent runs RMB 1,800-2,800. For a humanoid requiring 20 units, this price gap is RMB 40,000-80,000 per robot — a major cost lever.
+[h2] Related reading
+[h3] Is Roborock Chinese? Where Are Roborock Vacuums Made?
+[p] Beijing's 688169.SH, now the world's #1 smart cleaning brand.
+[h3] China Service Robotics Market: Size, Growth & Key Players (2026)
+[p] The market that consumes these reducers.
+[h3] China's Clean Room Robots Market: The Quiet Machines Behind Chip Fabs
+[p] Where HDS still dominates — and Chinese suppliers are just entering.
+[h3] China's Cloud Robotics: The $14B Bet That Robot Brains Belong in the Cloud
+[p] The software side of the same stack.
+================================================================================
+FILE: china-harmonic-reducers-vs-harmonic-drive.html
+TITLE: China's Harmonic Reducers vs Harmonic Drive: 58% to 10%
+DESC: Harmonic Drive held 58% of the global harmonic reducer market for decades.
+[h1] China's Harmonic Reducers vs Harmonic Drive: 58% to 10%
+[p] For half a century, every serious robot joint in the world passed through Japan: Harmonic Drive's strain wave gears held roughly 58% of global revenue, and its IH tooth profile was the industry's walled garden. Then a Suzhou company founded in 2011 rewrote the economics — and in 2025, China's Leaderdrive was No.1 in its home market, owned 80-90% of China's humanoid reducers, and became the only Chinese maker in the category profitable at scale. Here is the joint war, dimension by dimension.
+[p] The harmonic reducer is the joint of the robot: a strain wave gear that packs high precision into a small, light package. If you have ever wondered why a Chinese humanoid robot can sell for $30,000 while an American one costs 14x more, part of the answer is sitting inside every joint. And for the first sixty years of the industry, that part was Japanese.
+[p] Harmonic Drive Systems commercialized the technology in 1964, after buying the patents of American inventor C.W. Musser, and by the 1970s its IH tooth profile was the de facto standard, holding over 90% of the global market through the 2000s. As recently as 2024 it still took 58% of global revenue (40-50% of units) and over 70% of premium segments — semiconductors, medical devices, aerospace. Then the math changed.
+[h2] The takeover, in numbers
+[th] Metric
+[td] Leaderdrive / Green Harmonic (China)
+[td] Harmonic Drive (Japan)
+[th] Global revenue share
+[td] ~10-12% (2024-25) · No.2 · only Chinese maker in global top 5
+[td] 58% (2024) · 40-50% of units · No.1
+[th] China, by units
+[td] No.1 — 27.5% (2025); Chinese makers passed foreign brands in 2025
+[td] 36% (2024H1), down from the 61% its duo with Shinsei held in 2018
+[th] China humanoid robots
+[td] 80-90% of Chinese humanoids using harmonic reducers (up from ~70%)
+[td] Tesla Optimus early prototypes; premium lock-in fading
+[th] 2025 revenue
+[td] RMB 571M (+47.3% YoY)
+[td] JPY 55.6B (~RMB 2.7B); reducers ~70% of sales
+[th] Profitability
+[td] RMB 124M net profit (+121%) — the only Chinese maker profitable at scale
+[td] Operating profit JPY 124M (FY2024) → operating loss (FY2025)
+[th] Average price
+[td] ~RMB 1,246/unit (2025, -5.5% YoY); 1/2-2/3 of import price
+[td] Premium ASP; high-end mix keeps prices higher
+[th] Lifetime
+[td] ~8,000-12,000 hrs (12,000h breakthrough with Baosteel steel)
+[td] 15,000+ hrs (special bearing steel, ≤50ppm impurities)
+[th] Backlash
+[td] ≤1 arcmin (self-developed Y tooth profile)
+[td] ≤0.5 arcmin (IH tooth profile, 1988 patent)
+[th] Batch consistency
+[td] 10-15% life variance
+[td] ≤5% variance
+[th] Supply chain
+[td] Tesla, Figure AI + Unitree, UBTech, AgiBot; ~half of China's humanoid reducer shipments (2025)
+[td] Tesla Optimus early gen; fighting to keep high-end
+[p] Reading down that table, you can see the war in real time: Japan still holds the premium heights, but China owns the volume — and the volume is about to become the whole game. Here is how, dimension by dimension.
+[h2] 1. Market share: the 58% to 10% map
+[p] The global map has not flipped — yet. Harmonic Drive still takes 58% of global revenue (2024) and 40-50% of units; Leaderdrive is No.2 at ~10-12%, the only Chinese firm in the global top five, ahead of Japan's Shinsei (~4%) and Korea's ILJIN (~4%). In premium segments — semiconductor fabs, surgical robots, satellites — Harmonic Drive's grip is untouched at over 70%.
+[p] But the map that matters for the future is China's, and there the line has crossed. In 2018, Harmonic Drive and Shinsei together held 61% of the Chinese market. By 2024H1, Harmonic Drive was down to 36% of units and Leaderdrive had pulled within striking distance at 18%, with Tongchuan at 8%. In 2025 the combined Chinese share passed foreign brands for the first time — 53-68% depending on the measure — and Leaderdrive was No.1 domestically at 27.5% of units. Localization has a compounding effect: Chinese robot makers prefer Chinese reducers for cost and lead time, and every national champion added to the chain pulls the next one with it.
+[h2] 2. Price: the 1/2-to-2/3 wedge
+[p] The price gap is the blunt instrument of this war. A Chinese-made harmonic reducer typically costs 1/2 to 2/3 of the imported equivalent. Leaderdrive's average selling price was about RMB 1,246 (~$175) per unit in 2025, down 5.5% from 2024 — falling even as volumes surge 72%.
+[p] For a robot buyer the math is blunt. General industrial-grade units run RMB 1,000-1,500; humanoid-grade units (lighter, smaller, customized) run RMB 1,500-3,000, with micro units for dexterous hands fetching more. A fully equipped humanoid — 14 standard + 8 micro reducers, or 22 joints — carries about RMB 52,000 (~$7,300) of harmonic reducers. At 2025 volumes of roughly 500,000 humanoid-related units a year, that is the seam China is now mining, and scale is feeding price: overseas humanoid-grade pricing is projected to fall from ~RMB 2,000 to ~RMB 900 per unit by 2030, domestic from ~1,200 to ~600.
+[h2] 3. Technology: the last 30%
+[p] Price won the volume market; the premium market still belongs to Japan because the technology gap is real. Harmonic Drive's flexsplines run 15,000+ hours on special bearing steel with ≤50ppm impurities; mainstream Chinese units deliver 8,000-10,000 hours — a 30-40% gap, though Leaderdrive broke 12,000 hours in 2025 with co-developed Baosteel steel. Backlash: Harmonic Drive's IH profile holds ≤0.5 arcmin, Leaderdrive's self-developed Y profile reaches ≤1 arcmin — usable, close, not yet equal. Batch life variance: ≤5% for the Japanese incumbent versus 10-15% for Chinese mainstream — the gap that matters most in high-frequency humanoid joints, where a weak flexspline fails early.
+[p] Under the hood, the hard parts are materials and process: flexspline steel purity, ultra-precision machining (roundness within 0.001mm), vacuum carburizing distortion control — where Chinese yields still trail (85% vs 98% on imported equipment). Leaderdrive's answer is vertical integration: its own tooth-profile theory (P-profile, three-harmonic), co-developed steel, and a 500,000-unit/year automated plant whose utilization climbed from 42.7% (2024) to 67.8% (2025), with ~1 million units of capacity planned for 2026.
+[h2] 4. The humanoid prize
+[p] This is where the contest stops being academic. A humanoid robot is, mechanically, a bundle of joints — and China is where humanoids are actually being built: ~20,000 units produced in 2025, 40,000+ in H1 2026 alone, with the full year projected past 100,000 (China made 90%+ of the world's humanoids in 2025). Leaderdrive claims 80-90% of the Chinese humanoid reducers in use (up from ~70% in 2025) and roughly half of all humanoid-sector shipments in 2025. It is a core supplier to Unitree, UBTech and AgiBot, and has broken into Tesla's and Figure AI's supply chains for overseas humanoid programs.
+[p] Harmonic Drive is not conceding. It cut 20-30% off selected Chinese-market prices, opened local production in China, grew China-region reducer revenue 54.8% in 2024H1 (versus -5.2% in Japan) and remains deeply embedded with Tesla's Optimus early generations. But the strategic asymmetry is stark: the incumbent is defending a premium price umbrella in the fastest-growing market on earth, while the challenger is scaling a profitable volume base at 47% revenue growth and planning an H-share listing in Hong Kong (A+H) to fund expansion.
+[h2] 5. Business models: profitable challenger vs loss-making incumbent
+[p] The cleanest signal of all is the P&L. Leaderdrive's 2025: revenue RMB 571M (+47.3%), net profit RMB 124M (+121.4%), gross margin 36.9%, net margin 22.1% — the only Chinese harmonic reducer maker to be profitable at scale, with H1 2026 revenue up another 38.6%. Harmonic Drive's FY2025 (ended March 2025): revenue JPY 55.6B (~RMB 2.7B) with reducers ~70% of sales, but operating profit collapsed from a razor-thin JPY 124M in FY2024 to a loss in FY2025 — the victim of weak Japanese demand, underused capacity and the Chinese price war.
+[p] So the endgame, as modeled by Chinese industry research, is a "one superpower, several strong" world by 2030: Leaderdrive reaches 20-25% of global revenue, Chinese suppliers combined pass 40% (from ~20% today), and Harmonic Drive retreats to a premium corner of 30-40% — still the technology leader, no longer the industry. The 50+ Chinese entrants of 2024-25 will consolidate to under 15, and the survivors will be the ones with yield, steel and a humanoid customer list.
+[p] The takeaway: if you are buying reducers in 2026, the split is simple. For volume robotics — especially humanoids — Chinese suppliers are the cost-performance default, and Leaderdrive is the only one with durable economics (No.1 in China, 80-90% of Chinese humanoids, Tesla/Figure supply chain). For extreme precision in semiconductors, medical and aerospace, Harmonic Drive's 15,000-hour, 0.5-arcmin premium still commands its price — for now. The full company story is in the Leaderdrive (Green Harmonic) company profile, and for the broader Chinese supply chain, see our RV reducer suppliers and humanoid actuator suppliers analyses.
+[h2] Related reading
+[h3] Leaderdrive (Green Harmonic) — Company Profile
+[p] The full history, product lines and financials of China's No.1 harmonic reducer maker.
+[h3] China's RV Reducer Suppliers
+[p] The other half of the joint — RV reducers and the race against Japan's Nabtesco.
+[h3] China's Humanoid Actuator Suppliers
+[p] Sanhua, Tuopu and Tesla's $685M bet on the components inside every joint.
+[h3] Chinese Robot Arms vs ABB & KUKA
+[p] The same takeover story one level up — complete robots, 55% domestic share.
+[h2] More analysis
+[h3] Find the right component maker in the database
+[p] Profiles for Leaderdrive, Double-Ring, Inovance, Estun and 90+ more Chinese robot and component makers.
+================================================================================
+FILE: china-humanoid-motors-vs-maxon-kollmorgen.html
+TITLE: Maxon vs Kollmorgen: Humanoid Frameless Motor Capacity
+DESC: Kollmorgen frameless motors sit in nearly 1M robot joints; Maxon is adding capacity. What the two incumbents can ship for humanoids, and China's price.
+[h1] Humanoid Robot Motors vs Maxon & Kollmorgen: China's Frameless & Coreless Drive
+[p] A humanoid is mostly actuators, and actuators are mostly motors. Two motor families define the whole machine — frameless torque motors for the big joints, coreless motors for the hands. For decades Swiss and American incumbents owned both. Here is how China's challengers closed the gap on orders, price and performance.
+[h2] Why motors are the most repeated BOM line
+[p] A humanoid repeats the same motor architecture dozens of times. Two frameless torque motors per leg, per arm; roughly 20 coreless motors inside a single dexterous hand, times two hands. The cost may be "only" ~12% of BOM, but performance here sets the robot's whole ceiling: torque density decides how heavy it can carry, cogging torque decides how smooth it pours tea, and dynamic response decides whether it can recover from a stumble. That is why this is the most contested component after reducers.
+[h2] Two motor families, two battles
+[th] Family
+[th] Where it sits
+[th] Benchmark Western maker
+[th] Chinese challengers
+[td] Frameless torque motor
+[td] Hip, shoulder, knee, elbow — big joints
+[td] Kollmorgen TBM series (US), Parker / RoboDrive
+[td] Kinco 步科, Leisai 雷赛, Haozhi 昊志, Huichuan 汇川
+[td] Coreless / hollow-cup motor
+[td] Dexterous fingers, wrist, small joints (~20 per hand)
+[td] Maxon (Switzerland), Faulhaber
+[td] Moons' 鸣志, Dingzhi 鼎智, ZhaoWei 兆威
+[td] Servo / integrated joint
+[td] Integrated actuator modules
+[td] Maxon HEJ, Kollmorgen
+[td] Sanhua 三花, Tuopu 拓普, Leaderdrive 绿的/来福
+[h2] The incumbents: Maxon and Kollmorgen
+[p] Maxon (Switzerland) is the coreless-motor benchmark: self-supporting hollow-cup rotors eliminate cogging, deliver ~90% efficiency, millisecond response, and have flown in Mars rovers and surgical robots. At Hannover Messe 2026 it showed its HEJ (High Efficiency Joint) series — integrated joint modules from the HEJ 70 (62 N·m) and HEJ 90 (140 N·m) to a "Hercules" variant above 250 N·m, IP67-sealed, EtherCAT CiA 402. Kollmorgen (US) leads frameless direct drive with its TBM series, designed to embed straight into a joint and minimize inertia. These are the motors Chinese engineers design against — and increasingly, design around on price.
+[h2] What Maxon and Kollmorgen can actually ship
+[p] Neither company reports a humanoid-only shipment line. Their own numbers still set the ceiling that Chinese suppliers are attacking.
+[th] Metric
+[th] Kollmorgen (US)
+[th] Maxon (Switzerland)
+[td] Installed base
+[td] Frameless torque motors in nearly 1 million robot joints and arms worldwide
+[td] Coreless motors in Mars rovers and surgical robots; ~3,400 staff across ten-plus plants
+[td] Frameless range
+[td] TBM2G in 7 frame sizes × 3 stack lengths; the company sizes humanoids at 30–50 axes per robot
+[td] EC frameless Dynamic Torque now four diameters; EC frameless High Torque aimed at volume builds
+[td] Capacity signal
+[td] Highly automated lines, standard lead times at any volume
+[td] Adding production capacity in robotics and mobility, per its FY2025 report
+[p] The binding constraint for a Western humanoid program is not the design win, it is units per month at a price the BOM can carry. Note what the Kollmorgen number is: an accumulated installed base, not annual capacity. Chinese frameless suppliers such as Kinco and Leisai now build lines sized in the millions of units a year. That arithmetic, more than torque density, is what Moons' and Kinco sell against.
+[p] Sources: Kollmorgen robotics and humanoid pages (kollmorgen.com); Maxon FY2025 results and SPS 2026 product release (maxongroup.com).
+[h2] The Chinese challengers, by order book
+[li] Moons' Electric (鸣志电器, SSE) — China's #1 coreless maker and top-3 globally, already in Tesla's supply chain. It runs a full "motor + driver + transmission + closed-loop" platform, ships coreless motors into dexterous hands and upper-arm joints, and held roughly RMB 4.2B in orders as it expanded lines. The open risk: Gen-3 humanoid redesigns may substitute some of its content.
+[li] Kinco (步科股份) — the frameless-torque challenger. Q1 2026 frameless unit sales grew +246% YoY with batch orders from leading Chinese humanoid customers, and it held roughly RMB 3.3B in orders with lines at full load.
+[li] Dingzhi (鼎智科技, BJSE) — 6–14 mm coreless, frameless and voice-coil motors, an AgiBot partner (see Dingzhi profile).
+[li] Leisai 雷赛智能, Huichuan 汇川, Haozhi 昊志, ZhaoWei 兆威 — the rest of the deep bench across frameless, servo and miniature gearmotor lines.
+[h2] The honest comparison
+[th] Dimension
+[th] Maxon / Kollmorgen
+[th] Chinese makers
+[td] Torque density & response
+[td] Benchmark, extreme precision, aerospace proven
+[td] Reaches ~80–95% for humanoid-grade use; catching fast
+[td] Price
+[td] Premium
+[td] ~50–70% of Western equivalent
+[td] Order momentum
+[td] Steady, premium niche
+[td] Moons' ~RMB 4.2B, Kinco ~RMB 3.3B backlog; lines full
+[td] Where they still win
+[td] Aerospace, deep space, surgical, ultra-high precision
+[td] Volume humanoid programs, local design-in, fast iteration
+[p] The gap is now best described as "performance close, price decisive." Chinese frameless and coreless motors meet humanoid-grade specs at a fraction of the cost, and — critically — they iterate with Chinese humanoid makers on monthly cycles rather than annual Western sales cycles. Maxon and Kollmorgen retain the highest-precision, regulated niches (surgery, aerospace, Mars); Moons' and Kinco are winning the volume market that actually builds robots by the thousand.
+[h2] Frequently asked questions
+[h3] What motors does a humanoid robot use?
+[p] Two families: frameless torque motors (rotor + stator only, no housing) for large hip/shoulder/knee joints, and coreless (hollow-cup) motors for dexterous hands and small joints. A single dexterous hand needs about 20 coreless motors.
+[h3] Who makes the best humanoid robot motors?
+[p] Maxon (Switzerland) is the historical benchmark for coreless motors, and Kollmorgen (US) for frameless torque motors via its TBM series. Chinese makers Moons' Electric (coreless, #1 in China, top-3 globally) and Kinco (frameless torque, Q1 2026 unit sales +246%) are the fast challengers.
+[h3] How much do motors cost in a humanoid robot?
+[p] Motors are roughly 12% of a humanoid's hardware BOM — second only to actuators/reducers. Chinese motors typically cost 50–70% of Maxon/Kollmorgen equivalents while reaching a large share of performance.
+[h3] How many motors can Maxon and Kollmorgen supply for humanoids?
+[p] Neither breaks out humanoid units. Kollmorgen says its frameless torque motors mobilize nearly 1 million robot joints and arms in total, with TBM2G offered in 7 frame sizes and 3 stack lengths for robots using 30–50 axes. Maxon ships coreless and frameless motors from ten-plus plants and is adding capacity in robotics, but has not published humanoid volumes. Chinese frameless suppliers such as Kinco and Leisai are building lines sized in the millions of units a year.
+[h3] Can Chinese motors replace Maxon or Kollmorgen?
+[p] For volume humanoid programs, increasingly yes. Moons' supplies coreless motors globally (including Tesla's supply chain) and holds ~RMB 4.2B in orders; Kinco holds ~RMB 3.3B in frameless orders. Western leaders still hold the extreme-precision, aerospace and deep-space niches.
+[h2] Related reading
+[h3] China's Coreless Motor Suppliers
+[p] The dexterous-hand motor supply base in depth.
+[h3] China's Frameless Torque Motor Suppliers
+[p] The big-joint motor makers profiled.
+[h3] China's Humanoid Actuator Suppliers
+[p] How motors, reducers and screws become joint modules.
+[h3] Humanoid BOM Cost Breakdown
+[p] Where the ~12% motor line sits in the full teardown.
+[h3] Follow the supply chain
+[p] 115+ company profiles and supplier teardowns.
