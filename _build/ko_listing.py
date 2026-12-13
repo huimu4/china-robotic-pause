@@ -4,7 +4,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from ko_site import head, FOOT, NAV, LOGO, KO
 
 SKIP = {"index.html", "news.html", "articles.html", "about.html", "privacy.html",
-        "terms.html", "contact.html", "history.html"}
+        "terms.html", "contact.html", "history.html",
+        "products.html", "companies.html", "people.html", "search.html"}
 
 rows = []
 for path in glob.glob(os.path.join(KO, "*.html")):

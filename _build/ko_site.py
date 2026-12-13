@@ -6,11 +6,14 @@ ROOT = r"D:\ObsidianVault\机器人精英圈\china-robotic-pause"
 KO = os.path.join(ROOT, "ko")
 SITE = "https://www.robotichina.com"
 
-NAV = """<nav class="main-nav"><ul>
-      <li><a href="index.html">홈</a></li><li><a href="news.html">뉴스</a></li>
-      <li><a href="articles.html">심층 분석</a></li><li><a href="../database/index.html">데이터베이스</a></li>
-      <li><a href="about.html">소개</a></li>
-    </ul></nav>
+NAV_HTML = """<nav class="main-nav"><ul>
+      <li><a href="index.html">홈</a></li><li><a href="history.html">산업사</a></li>
+      <li><a href="people.html">인물</a></li><li><a href="companies.html">기업</a></li>
+      <li><a href="products.html">제품</a></li><li><a href="articles.html">심층 분석</a></li>
+      <li><a href="news.html">뉴스</a></li><li><a href="about.html">소개</a></li>
+    </ul></nav>"""
+
+NAV = NAV_HTML + """
     <div style="margin-left:12px;font-size:12px;white-space:nowrap;">
       <a href="../index.html" style="opacity:0.65;">EN</a><span style="margin:0 6px;color:var(--ink-300);">|</span>
       <a href="../de/index.html" style="opacity:0.65;">DE</a><span style="margin:0 6px;color:var(--ink-300);">|</span><strong>한</strong>
@@ -19,7 +22,8 @@ NAV = """<nav class="main-nav"><ul>
 LOGO = """<svg class="logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="8" y="16" width="24" height="15" rx="4" fill="#2563eb"/><rect x="5" y="12" width="4" height="9" rx="2" fill="#f59e0b"/><rect x="31" y="12" width="4" height="9" rx="2" fill="#f59e0b"/><rect x="13" y="20" width="4" height="4" rx="1" fill="#fff"/><rect x="23" y="20" width="4" height="4" rx="1" fill="#fff"/><rect x="18" y="27" width="4" height="4" rx="1" fill="#fff"/><circle cx="9" cy="30" r="2.4" fill="#0d9488"/><circle cx="31" cy="30" r="2.4" fill="#0d9488"/></svg>"""
 
 
-def head(slug, title, desc, published, modified=None, og_type="article", extra="", schema="Article"):
+def head(slug, title, desc, published, modified=None, og_type="article", extra="", schema="Article",
+         bc_name="Insights", bc_href=None):
     url = f"{SITE}/ko/{slug}"
     en = f"{SITE}/{slug}"
     de = f"{SITE}/de/{slug}"
@@ -35,10 +39,12 @@ def head(slug, title, desc, published, modified=None, og_type="article", extra="
         "@context": "https://schema.org", "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
-            {"@type": "ListItem", "position": 2, "name": "Insights", "item": f"{SITE}/ko/articles.html"},
+            {"@type": "ListItem", "position": 2, "name": bc_name, "item": bc_href or f"{SITE}/ko/articles.html"},
             {"@type": "ListItem", "position": 3, "name": title, "item": url},
         ],
     }
+    alt_de = (f'  <link rel="alternate" hreflang="de" href="{de}">\n'
+              if os.path.exists(os.path.join(ROOT, "de", slug)) else "")
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -49,8 +55,7 @@ def head(slug, title, desc, published, modified=None, og_type="article", extra="
   <meta name="description" content="{desc}">
   <link rel="canonical" href="{url}">
   <link rel="alternate" type="application/rss+xml" title="China Robotics Insider — Insights" href="{SITE}/feed.xml">
-  <link rel="alternate" hreflang="de" href="{de}">
-  <link rel="alternate" hreflang="en" href="{en}">
+{alt_de}  <link rel="alternate" hreflang="en" href="{en}">
   <link rel="alternate" hreflang="ko" href="{url}">
   <link rel="alternate" hreflang="x-default" href="{en}">
   <meta property="og:type" content="{og_type}">
