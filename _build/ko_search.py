@@ -13,6 +13,7 @@ NAV = [
     ("products.html", "제품"),
     ("articles.html", "분석"),
     ("news.html", "뉴스"),
+    ("database/index.html", "데이터베이스"),
     ("about.html", "소개"),
 ]
 
@@ -24,12 +25,12 @@ def clean(s):
 
 
 items = []
-for path in sorted(glob.glob("ko/*.html")):
+for path in sorted(glob.glob("ko/*.html") + glob.glob("ko/database/*.html")):
     name = os.path.basename(path)
     if name == "search.html":
         continue
     raw = open(path, encoding="utf-8").read()
-    if 'name="robots"' in raw and re.search(r'name="robots"[^>]*noindex', raw):
+    if re.search(r'name="robots"[^>]*noindex', raw) and "database" not in path:
         continue
     m = re.search(r"<title>(.*?)</title>", raw, re.S)
     title = clean(m.group(1)) if m else name
@@ -40,7 +41,8 @@ for path in sorted(glob.glob("ko/*.html")):
     cat = clean(k.group(1)).split("·")[-1].strip() if k else ""
     if not cat:
         cat = "분석" if not name.startswith("person-") else "인물"
-    items.append({"u": name, "t": title, "cat": cat, "k": "", "d": desc})
+    rel = os.path.relpath(path, "ko").replace(os.sep, "/")
+    items.append({"u": rel, "t": title, "cat": cat, "k": "", "d": desc})
 
 os.makedirs("ko/js", exist_ok=True)
 with open("ko/js/search-index.js", "w", encoding="utf-8", newline="\n") as f:

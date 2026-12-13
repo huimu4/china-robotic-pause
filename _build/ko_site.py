@@ -10,7 +10,7 @@ NAV_HTML = """<nav class="main-nav"><ul>
       <li><a href="index.html">홈</a></li><li><a href="history.html">산업사</a></li>
       <li><a href="people.html">인물</a></li><li><a href="companies.html">기업</a></li>
       <li><a href="products.html">제품</a></li><li><a href="articles.html">심층 분석</a></li>
-      <li><a href="news.html">뉴스</a></li><li><a href="about.html">소개</a></li>
+      <li><a href="news.html">뉴스</a></li><li><a href="database/index.html">데이터베이스</a></li><li><a href="about.html">소개</a></li>
     </ul></nav>"""
 
 NAV = NAV_HTML + """
