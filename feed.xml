@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>A car brand, a bionic face and a sub-second brain: China's robot week</title>
+    <link>https://www.robotichina.com/china-robotics-week-dec-11-15.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-robotics-week-dec-11-15.html</guid>
+    <pubDate>Mon, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Seres launched AIROB, Songyan shipped a full-body bionic human, Striding AI open-sourced a 0.89-second control loop and Ti5 put ten joint lines into production — five days that moved China's humanoid race from demos to delivery.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-robotics-week-dec11.webp" medium="image"/>
+  </item>
   <item>
     <title>Rented Attention: How Chinese Robots Sell Themselves Through Other People's Cameras</title>
     <link>https://www.robotichina.com/china-robots-youtube-influencers.html</link>
