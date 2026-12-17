@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Three sentences, 12 million views: a Zhejiang PhD claims he solved JEPA</title>
+    <link>https://www.robotichina.com/zju-jepa-claim-world-model.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/zju-jepa-claim-world-model.html</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Sun Junhan says he has 'completely solved' JEPA, the architecture Yann LeCun pitches as the road past large language models. There is no paper or code yet, but two strangers have already rebuilt it. What is real, what is not, and why robot builders should care.</description>
+    <media:content url="https://www.robotichina.com/assets/products/zju-jepa-latent.webp" medium="image"/>
+  </item>
   <item>
     <title>OpenAI's first device is a donut, not a robot — and Luxshare is building it</title>
     <link>https://www.robotichina.com/luxshare-openai-ai-hardware.html</link>
