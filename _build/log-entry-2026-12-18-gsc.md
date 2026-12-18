@@ -1,0 +1,1 @@
+- GSC 已重新提交 `https://www.robotichina.com/sitemap.xml`（域级资源必须填完整 URL），状态 Success，Last read 2026-12-18，Discovered pages 709，与线上 sitemap `<loc>` 数一致。
