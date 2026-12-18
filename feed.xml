@@ -8,6 +8,46 @@
   <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>The factory floor is the honest test: what China's humanoid pilots actually prove</title>
+    <link>https://www.robotichina.com/humanoids-in-factories.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/humanoids-in-factories.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Automakers have been running humanoids in body shops and assembly halls for two years. The results are less about walking and more about cycle time, uptime and whether a line worker has to rescue the robot every hour.</description>
+    <media:content url="https://www.robotichina.com/assets/products/humanoid-factory.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Galbot's contrarian bet: teach the robot in simulation, sell it in a shop</title>
+    <link>https://www.robotichina.com/galbot-synthetic-data.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/galbot-synthetic-data.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>While most Chinese humanoid companies chase factory pilots, Galbot is betting that synthetic data plus a wheeled dual-arm platform can win retail and pharmacy work first. The argument is elegant; the evidence is still thin.</description>
+    <media:content url="https://www.robotichina.com/assets/products/galbot-store.webp" medium="image"/>
+  </item>
+  <item>
+    <title>UBTech has the orders. Now it needs the margin</title>
+    <link>https://www.robotichina.com/ubtech-commercialization-exam.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/ubtech-commercialization-exam.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>China's first listed humanoid company has spent two years converting pilots into purchase orders. The next set of results will show whether those orders can be delivered at a gross profit, or whether the humanoid business is still a subsidy.</description>
+    <media:content url="https://www.robotichina.com/assets/products/ubtech.webp" medium="image"/>
+  </item>
+  <item>
+    <title>AgiBot's bet: build the robot, buy the shell, ship the volume</title>
+    <link>https://www.robotichina.com/agibot-volume-bet.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/agibot-volume-bet.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>In three years AgiBot went from a Huawei alumni startup to a company with a production line and a route to public markets. The hard part is no longer the prototype; it is proving that volume produces data worth having.</description>
+    <media:content url="https://www.robotichina.com/assets/products/agibot.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Unitree's real advantage is not the humanoid. It is the dog</title>
+    <link>https://www.robotichina.com/unitree-cash-machine.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/unitree-cash-machine.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Unitree sells quadrupeds to inspection teams, universities and utilities, and uses that cash to price humanoids below everyone else. The strategy works until the humanoid has to earn its own margin.</description>
+    <media:content url="https://www.robotichina.com/assets/products/unitree.webp" medium="image"/>
+  </item>
+  <item>
     <title>The joint is the product: why China's robot supply chain is modularising</title>
     <link>https://www.robotichina.com/integrated-joint-module.html</link>
     <guid isPermaLink="true">https://www.robotichina.com/integrated-joint-module.html</guid>
