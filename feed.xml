@@ -8,6 +8,46 @@
   <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Inside China's robot data factories, where humans teach machines by hand</title>
+    <link>https://www.robotichina.com/embodied-data-factory.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/embodied-data-factory.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Teleoperation rooms in Beijing, Shanghai and Shenzhen pay workers to move robot arms through everyday tasks, all day. The output is a dataset. Whether it is the right dataset is the most expensive open question in embodied AI.</description>
+    <media:content url="https://www.robotichina.com/assets/products/data-factory.webp" medium="image"/>
+  </item>
+  <item>
+    <title>The drone supply chain is why Shenzhen can build a humanoid in a month</title>
+    <link>https://www.robotichina.com/dji-supply-chain.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/dji-supply-chain.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>DJI did not just sell drones. It built a network of motor, gimbal, lens, battery and LiDAR suppliers around Shenzhen that now serves robot companies. The cheapest route to a working humanoid prototype runs through that network.</description>
+    <media:content url="https://www.robotichina.com/assets/products/dji.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Sanhua makes the valve in every air conditioner. It wants the actuator in every joint</title>
+    <link>https://www.robotichina.com/sanhua-valve-to-actuator.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/sanhua-valve-to-actuator.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>A thermal-management supplier with a forty-year habit of making cheap precision parts at enormous volume is now shipping electromechanical actuators for humanoids. The logic is the same as a valve: tight tolerance, low cost, millions of units.</description>
+    <media:content url="https://www.robotichina.com/assets/products/sanhua-valve.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Tuopu spent 40 years making cars quiet. Now it wants to make robots move</title>
+    <link>https://www.robotichina.com/tuopu-actuator-bet.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/tuopu-actuator-bet.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>A Ningbo auto parts supplier turned a damping and chassis business into a bet on humanoid actuators. Its advantage is not AI. It is the ability to hit a cost target at automotive quality, at scale.</description>
+    <media:content url="https://www.robotichina.com/assets/products/tuopu-casting.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Luxshare's next assembly line may not be a phone</title>
+    <link>https://www.robotichina.com/luxshare-robot-odm.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/luxshare-robot-odm.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>The company that built AirPods for Apple is positioning itself as the contract manufacturer of the humanoid era. Precision assembly is a real moat — but it is a thin-margin one, and robot volumes are still counted in hundreds.</description>
+    <media:content url="https://www.robotichina.com/assets/products/luxshare.webp" medium="image"/>
+  </item>
+  <item>
     <title>The factory floor is the honest test: what China's humanoid pilots actually prove</title>
     <link>https://www.robotichina.com/humanoids-in-factories.html</link>
     <guid isPermaLink="true">https://www.robotichina.com/humanoids-in-factories.html</guid>

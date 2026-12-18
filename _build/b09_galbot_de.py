@@ -48,5 +48,6 @@ BODY = """
 <ul>
 <li><a href="https://www.galbot.com/" target="_blank" rel="noopener">Galbot — offizielle Seite ↗</a></li>
 <li><a href="humanoid-robot-race.html">China Robotics Insider: das Rennen der Humanoiden ↗</a></li>
+<li><a href="embodied-data-factory.html">China Robotics Insider: die Datenfabrik ↗</a></li>
 </ul>
 """
