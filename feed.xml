@@ -8,6 +8,46 @@
   <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>The joint is the product: why China's robot supply chain is modularising</title>
+    <link>https://www.robotichina.com/integrated-joint-module.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/integrated-joint-module.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Motor, reducer, encoder, brake and driver in one sealed cylinder. Integrated joint modules are turning humanoid robots from a manufacturing problem into an assembly problem — and moving the moat to alignment and thermal design.</description>
+    <media:content url="https://www.robotichina.com/assets/products/joint-module.webp" medium="image"/>
+  </item>
+  <item>
+    <title>The hand is now a bill of materials: how China is repricing dexterous robot hands</title>
+    <link>https://www.robotichina.com/dexterous-hand-bom.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/dexterous-hand-bom.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>A dexterous hand used to cost more than a car. Chinese suppliers have pushed prices down by redesigning the bill of materials around coreless motors, micro screws, tendons and cheap tactile arrays.</description>
+    <media:content url="https://www.robotichina.com/assets/products/dexterous-hand.webp" medium="image"/>
+  </item>
+  <item>
+    <title>Feeling is the next bottleneck: China's six-axis force sensor problem</title>
+    <link>https://www.robotichina.com/six-axis-force-sensor.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/six-axis-force-sensor.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>A robot that cannot feel force cannot assemble, polish or hand over an object safely. Six-axis force/torque sensors are cheap in theory and stubbornly hard in practice — calibration, crosstalk and drift decide who ships.</description>
+    <media:content url="https://www.robotichina.com/assets/products/force-torque-sensor.webp" medium="image"/>
+  </item>
+  <item>
+    <title>The part that decides whether a humanoid can lift: inside planetary roller screws</title>
+    <link>https://www.robotichina.com/planetary-roller-screw.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/planetary-roller-screw.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Linear joints need a screw that survives millions of cycles under load. Planetary roller screws do the job, but the thread grinding behind them is one of the least substitutable processes in the supply chain.</description>
+    <media:content url="https://www.robotichina.com/assets/products/roller-screw-precision.webp" medium="image"/>
+  </item>
+  <item>
+    <title>The 30-year gap in robot joints: inside China's harmonic reducer problem</title>
+    <link>https://www.robotichina.com/harmonic-reducer-gap.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/harmonic-reducer-gap.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Harmonic reducers are the single most expensive mechanical part in a humanoid rotary joint. Green Harmonic has closed the design gap with Japan; the remaining distance is in fatigue life, yield and consistency at volume.</description>
+    <media:content url="https://www.robotichina.com/assets/products/harmonic-reducer.webp" medium="image"/>
+  </item>
+  <item>
     <title>Three sentences, 12 million views: a Zhejiang PhD claims he solved JEPA</title>
     <link>https://www.robotichina.com/zju-jepa-claim-world-model.html</link>
     <guid isPermaLink="true">https://www.robotichina.com/zju-jepa-claim-world-model.html</guid>
