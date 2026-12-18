@@ -8,6 +8,46 @@
   <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>China's EDA industry is winning the point tools and losing the flow</title>
+    <link>https://www.robotichina.com/china-eda.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-eda.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Empyrean, Primarius and X-Epic have credible products in simulation, device modelling, verification and yield. The gap is the integrated digital flow that a chip team runs from RTL to GDS — and the ecosystem habits built around it.</description>
+    <media:content url="https://www.robotichina.com/assets/products/eda.webp" medium="image"/>
+  </item>
+  <item>
+    <title>ChangXin's HBM problem is not the DRAM. It is the stacking</title>
+    <link>https://www.robotichina.com/cxmt-hbm.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/cxmt-hbm.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>China's leading DRAM maker has closed much of the gap on commodity memory. High-bandwidth memory is a different problem: through-silicon vias, thin-die handling and advanced packaging, where the bottleneck is equipment and yield, not design.</description>
+    <media:content url="https://www.robotichina.com/assets/products/cxmt-hbm.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China can build the etching machine. It still buys the parts inside</title>
+    <link>https://www.robotichina.com/semi-equipment-parts.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/semi-equipment-parts.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Domestic toolmakers have moved up the stack, but electrostatic chucks, RF generators, high-purity valves and quartz parts remain import-dependent. It is the same lesson as robotics: the module is not the supply chain.</description>
+    <media:content url="https://www.robotichina.com/assets/products/semi-parts.webp" medium="image"/>
+  </item>
+  <item>
+    <title>The low-altitude economy is really an air-traffic-control problem</title>
+    <link>https://www.robotichina.com/low-altitude-infrastructure.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/low-altitude-infrastructure.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>China has written the low-altitude economy into national plans and built demonstration routes in a dozen cities. The bottleneck is not aircraft. It is airspace, communications and the unglamorous business of managing thousands of simultaneous flights.</description>
+    <media:content url="https://www.robotichina.com/assets/products/low-altitude.webp" medium="image"/>
+  </item>
+  <item>
+    <title>China's eVTOL industry has certificates. Now it needs passengers</title>
+    <link>https://www.robotichina.com/evtol-certification.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/evtol-certification.html</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>EHang and Vertaxi have type certificates, production certificates and route approvals. The bottleneck has moved from engineering to operations: how many aircraft can fly, how often, and who pays for the vertiport.</description>
+    <media:content url="https://www.robotichina.com/assets/products/evtol.webp" medium="image"/>
+  </item>
+  <item>
     <title>Inside China's robot data factories, where humans teach machines by hand</title>
     <link>https://www.robotichina.com/embodied-data-factory.html</link>
     <guid isPermaLink="true">https://www.robotichina.com/embodied-data-factory.html</guid>
