@@ -662,3 +662,16 @@ html[lang="ko"] .insight-card h3, html[lang="ko"] .insight-excerpt { word-break:
 }
 
 @media (max-width: 1000px) { .main-nav li.nav-search { display: none; } }
+
+/* Home: entry strip */
+.trade-strip { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--bg-card); }
+.ts-row { display: grid; grid-template-columns: 1.1fr 1.6fr auto; gap: 18px; align-items: center; padding: 15px 20px; border-bottom: 1px solid var(--line-soft); text-decoration: none; transition: background .15s ease; }
+.ts-row:last-child { border-bottom: 0; }
+.ts-row:hover { background: var(--bg-soft); }
+.ts-name { font-weight: 700; color: var(--ink-900); font-size: 15px; }
+.ts-meta { font-size: 13px; color: var(--ink-500); }
+.ts-arrow { color: var(--ink-300); font-size: 15px; }
+@media (max-width: 680px) {
+  .ts-row { grid-template-columns: 1fr auto; gap: 6px 12px; }
+  .ts-meta { grid-column: 1 / -1; font-size: 12.5px; }
+}

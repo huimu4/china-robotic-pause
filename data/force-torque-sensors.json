@@ -1,0 +1,165 @@
+{
+  "slug": "force-torque-sensors",
+  "title": "Force & Tactile Sensors",
+  "kicker": "Trade · Force and touch",
+  "h1": "Chinese Force & Tactile Sensor Suppliers",
+  "lede": "China went from importing 90% of its touch sensors at over $14,000 a unit to making all of them, some from $28. Two product families, one supply chain — filter by type, size class and origin.",
+  "description": "Directory of Chinese six-axis force/torque and tactile sensor suppliers. Filter by sensor type and size class, compare makers, and request a quote.",
+  "updated": "2026-12-20",
+  "spec_labels": ["Type", "Key spec", "Size class", "Status"],
+  "filters": [
+    {
+      "key": "type",
+      "label": "Type",
+      "options": [
+        {"value": "six-axis", "label": "Six-axis force/torque"},
+        {"value": "tactile", "label": "Tactile skin"}
+      ]
+    },
+    {
+      "key": "size",
+      "label": "Size class",
+      "options": [
+        {"value": "standard", "label": "Standard"},
+        {"value": "compact", "label": "Compact · ≤10 mm"}
+      ]
+    },
+    {
+      "key": "origin",
+      "label": "Origin",
+      "options": [
+        {"value": "China", "label": "China"},
+        {"value": "US", "label": "US (benchmark)"}
+      ]
+    }
+  ],
+  "provenance": "Type and size class come from published product pages and trade coverage. Accuracy figures are vendor-stated. Where a maker has not published a datasheet we say so rather than fill the gap. Suppliers pay nothing to be listed; ordering is editorial.",
+  "suppliers": [
+    {
+      "id": "blue-dot",
+      "name": "Blue Dot",
+      "name_zh": "蓝点触控",
+      "city": "Beijing",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Six-axis force/torque sensors",
+      "tier": "anchor",
+      "attrs": {"type": ["six-axis"], "size": ["standard"], "origin": ["China"]},
+      "specs": ["Six-axis", "~73% humanoid share, 2025", "Standard", "Private"],
+      "note": "The humanoid leader by share; ships with AgiBot, Xiaomi, XPeng and UBTECH new models. Winning on integration with the OEM, not on catalogue breadth.",
+      "profile": ""
+    },
+    {
+      "id": "kunwei",
+      "name": "Kunwei Technology",
+      "name_zh": "坤维科技",
+      "city": "Changzhou",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Six-axis force/torque · wrist and ankle",
+      "tier": "challenger",
+      "attrs": {"type": ["six-axis"], "size": ["standard", "compact"], "origin": ["China"]},
+      "specs": ["Six-axis", "0.5% accuracy, $200–800", "Compact available", "Private"],
+      "note": "HRS wrist and ankle series down to a 10 mm profile; exclusive force-sensing partner at China's robot games. The price anchor for the category.",
+      "profile": ""
+    },
+    {
+      "id": "sunrise",
+      "name": "Sunrise Instruments",
+      "name_zh": "宇立仪器",
+      "city": "Nanning",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Six-axis force/torque · automotive test",
+      "tier": "incumbent",
+      "attrs": {"type": ["six-axis"], "size": ["standard"], "origin": ["China"]},
+      "specs": ["Six-axis", "~15.6% full market", "Standard", "Private"],
+      "note": "Came out of automotive crash-test instrumentation and still owns that credibility; the broadest validation lab of the domestic group.",
+      "profile": ""
+    },
+    {
+      "id": "xinjingcheng",
+      "name": "Xinjingcheng",
+      "name_zh": "鑫精诚",
+      "city": "Shenzhen",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Miniature six-axis · fingertip",
+      "tier": "specialist",
+      "attrs": {"type": ["six-axis"], "size": ["compact"], "origin": ["China"]},
+      "specs": ["Six-axis", "6.5 mm and 9.5 mm", "Compact", "Private"],
+      "note": "Pushing miniaturisation for fingertip integration, where a millimetre decides whether a dexterous hand can carry the sensor at all.",
+      "profile": ""
+    },
+    {
+      "id": "paxini",
+      "name": "PaXini",
+      "name_zh": "帕西尼",
+      "city": "Shenzhen",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Array tactile skin · 6D tactile chip",
+      "tier": "anchor",
+      "attrs": {"type": ["tactile"], "size": ["standard", "compact"], "origin": ["China"]},
+      "specs": ["Tactile", "~1,140 points per hand", "Compact", "B round, ~$1.4B"],
+      "note": "Built the first commercial high-precision array tactile sensor and the first foot-sole tactile skin; now ships the DexH hand with its own 6D tactile chip.",
+      "profile": "company-paxini.html"
+    },
+    {
+      "id": "hanwei",
+      "name": "Hanwei / New Degree",
+      "name_zh": "汉威 / 能斯达",
+      "city": "Zhengzhou",
+      "country": "China",
+      "ticker": "300007.SZ",
+      "status": "listed",
+      "type": "Flexible tactile · capacitive e-skin",
+      "tier": "incumbent",
+      "attrs": {"type": ["tactile"], "size": ["standard"], "origin": ["China"]},
+      "specs": ["Tactile", "Full-body capacitive e-skin", "Standard", "300007.SZ"],
+      "note": "The A-share's only flexible-tactile mass-production platform; with Zhuoyide it launched the first capacitive full-body e-skin.",
+      "profile": "company-hanwei.html"
+    },
+    {
+      "id": "tashan",
+      "name": "Tashan",
+      "name_zh": "他山",
+      "city": "Shanghai",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Tactile sensing",
+      "tier": "specialist",
+      "attrs": {"type": ["tactile"], "size": ["standard"], "origin": ["China"]},
+      "specs": ["Tactile", "On request", "Standard", "Private"],
+      "note": "Backed by Joyson Electronics orders and an NVIDIA ecosystem tie; the commercial channel is automotive rather than humanoid-first.",
+      "profile": ""
+    },
+    {
+      "id": "ati",
+      "name": "ATI Industrial Automation",
+      "name_zh": "ATI",
+      "city": "Apex, NC",
+      "country": "US",
+      "ticker": "private",
+      "status": "private",
+      "type": "Six-axis force/torque (benchmark)",
+      "tier": "benchmark",
+      "attrs": {"type": ["six-axis"], "size": ["standard"], "origin": ["US"]},
+      "specs": ["Six-axis", "Premium reference", "Standard", "Private"],
+      "note": "The Western incumbent Chinese makers benchmark against on drift, hysteresis and long-term stability — and the reason the import price was once above $14,000.",
+      "profile": ""
+    }
+  ],
+  "price_rows": [
+    {"band": "Six-axis, standard flange"},
+    {"band": "Six-axis, ≤10 mm compact"},
+    {"band": "Array tactile skin, per hand"}
+  ],
+  "price_method": "12+ quotations per band, EXW, 100-unit lots, excluding integration and calibration. First sample due January 2027. We publish the sample size with every number — a price without a sample is a rumour."
+}

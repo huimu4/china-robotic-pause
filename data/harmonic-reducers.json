@@ -1,0 +1,160 @@
+{
+  "slug": "harmonic-reducers",
+  "title": "Harmonic Reducers",
+  "kicker": "Trade · Harmonic reducers",
+  "h1": "Chinese Harmonic Reducer Suppliers",
+  "lede": "Six domestic makers and one international benchmark. Filter by ratio, backlash class and integration, compare three side by side, then send one enquiry instead of six emails.",
+  "description": "Parametric directory of Chinese harmonic reducer suppliers. Filter by ratio, backlash class and integrated module, compare up to three makers, then request a quote.",
+  "updated": "2026-12-20",
+  "spec_labels": ["Ratio", "Backlash", "Integrated", "Ticker"],
+  "filters": [
+    {
+      "key": "ratio",
+      "label": "Ratio",
+      "options": [
+        {"value": "30-50", "label": "30–50:1"},
+        {"value": "50-80", "label": "50–80:1"},
+        {"value": "80-120", "label": "80–120:1"},
+        {"value": "120+", "label": "120:1 +"}
+      ]
+    },
+    {
+      "key": "backlash",
+      "label": "Backlash",
+      "options": [
+        {"value": "precision", "label": "Precision · ≤1′"},
+        {"value": "standard", "label": "Standard · 1–3′"}
+      ]
+    },
+    {
+      "key": "integrated",
+      "label": "Module",
+      "options": [
+        {"value": "yes", "label": "Integrated actuator"},
+        {"value": "no", "label": "Reducer only"}
+      ]
+    },
+    {
+      "key": "origin",
+      "label": "Origin",
+      "options": [
+        {"value": "China", "label": "China"},
+        {"value": "Japan", "label": "Japan (benchmark)"}
+      ]
+    }
+  ],
+  "provenance": "Ratio bands and backlash classes describe each maker's product line, not a specific model. Figures are compiled from public catalogs, annual reports and company disclosures, and are indicative only — confirm against a datasheet before design freeze. Suppliers pay nothing to be listed; ordering is editorial.",
+  "suppliers": [
+    {
+      "id": "leaderdrive",
+      "name": "Leaderdrive",
+      "name_zh": "绿的谐波",
+      "city": "Suzhou",
+      "country": "China",
+      "ticker": "688017.SH",
+      "status": "listed",
+      "type": "Harmonic reducer · integrated joint",
+      "tier": "anchor",
+      "attrs": {"ratio": ["30-50", "50-80", "80-120", "120+"], "backlash": ["precision"], "integrated": ["yes"], "origin": ["China"]},
+      "specs": ["30–160:1", "≤1 arcmin", "Yes", "688017.SH"],
+      "note": "Largest domestic harmonic maker. Named supplier to Unitree and AgiBot humanoid programs.",
+      "profile": "company-green-harmonic.html"
+    },
+    {
+      "id": "laifual",
+      "name": "Laifual Drive",
+      "name_zh": "来福谐波",
+      "city": "Shaoxing",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Harmonic reducer · actuator module",
+      "tier": "challenger",
+      "attrs": {"ratio": ["30-50", "50-80", "80-120"], "backlash": ["precision"], "integrated": ["yes"], "origin": ["China"]},
+      "specs": ["30–120:1", "≤1 arcmin", "Yes", "unlisted"],
+      "note": "Main domestic challenger on price and supply security; ships motor + reducer + encoder modules.",
+      "profile": "company-laifual.html"
+    },
+    {
+      "id": "haozhi",
+      "name": "Haozhi Mechanical",
+      "name_zh": "昊志机电",
+      "city": "Guangzhou",
+      "country": "China",
+      "ticker": "300503.SZ",
+      "status": "listed",
+      "type": "Harmonic reducer · precision spindle",
+      "tier": "specialist",
+      "attrs": {"ratio": ["50-80", "80-120"], "backlash": ["standard"], "integrated": ["no"], "origin": ["China"]},
+      "specs": ["50–120:1", "1–3 arcmin", "No", "300503.SZ"],
+      "note": "Serves both robot joints and CNC spindle markets; dual exposure to machine-tool cycles.",
+      "profile": "company-haozhi.html"
+    },
+    {
+      "id": "double-ring",
+      "name": "Double-Ring Transmission",
+      "name_zh": "双环传动",
+      "city": "Taizhou",
+      "country": "China",
+      "ticker": "002472.SZ",
+      "status": "listed",
+      "type": "RV reducer · harmonic · roller screw",
+      "tier": "incumbent",
+      "attrs": {"ratio": ["50-80", "80-120"], "backlash": ["standard"], "integrated": ["no"], "origin": ["China"]},
+      "specs": ["50–120:1", "1–3 arcmin", "No", "002472.SZ"],
+      "note": "RV incumbent shifting capacity into harmonic and roller-screw lines for humanoid joints.",
+      "profile": "company-double-ring.html"
+    },
+    {
+      "id": "qinchuan",
+      "name": "Qinchuan Machine Tool",
+      "name_zh": "秦川机床",
+      "city": "Baoji",
+      "country": "China",
+      "ticker": "000837.SZ",
+      "status": "listed",
+      "type": "RV reducer · gear-cutting machines",
+      "tier": "incumbent",
+      "attrs": {"ratio": ["50-80", "80-120"], "backlash": ["standard"], "integrated": ["no"], "origin": ["China"]},
+      "specs": ["50–120:1", "1–3 arcmin", "No", "000837.SZ"],
+      "note": "Makes RV reducers on its own gear-cutting equipment; vertically integrated on machine tools.",
+      "profile": "company-qinchuan.html"
+    },
+    {
+      "id": "zhongda",
+      "name": "Zhongda Leader",
+      "name_zh": "中大力德",
+      "city": "Ningbo",
+      "country": "China",
+      "ticker": "002896.SZ",
+      "status": "listed",
+      "type": "Planetary · RV · harmonic · servo actuator",
+      "tier": "incumbent",
+      "attrs": {"ratio": ["50-80", "80-120"], "backlash": ["standard"], "integrated": ["yes"], "origin": ["China"]},
+      "specs": ["50–120:1", "1–3 arcmin", "Yes", "002896.SZ"],
+      "note": "Precision-gearbox generalist; bundles reducer with servo motor for integrated joint modules.",
+      "profile": "company-zhongda.html"
+    },
+    {
+      "id": "harmonic-drive-systems",
+      "name": "Harmonic Drive Systems",
+      "name_zh": "哈默纳科",
+      "city": "Azumino",
+      "country": "Japan",
+      "ticker": "6324.T",
+      "status": "listed",
+      "type": "Harmonic reducer (benchmark)",
+      "tier": "benchmark",
+      "attrs": {"ratio": ["30-50", "50-80", "80-120", "120+"], "backlash": ["precision"], "integrated": ["no"], "origin": ["Japan"]},
+      "specs": ["30–160:1", "≤1 arcmin", "No", "6324.T"],
+      "note": "International benchmark. Premium pricing, longer allocation lead times; still specified in top-tier joints.",
+      "profile": ""
+    }
+  ],
+  "price_rows": [
+    {"band": "30–50:1, ≤1′"},
+    {"band": "50–100:1, ≤1′"},
+    {"band": "100:1+, 1–3′"}
+  ],
+  "price_method": "12+ quotations per band, FOB Shenzhen/Shanghai, 100-unit lots, excluding tooling and freight. First sample due January 2027. We publish the sample size with every number — a price without a sample is a rumour."
+}

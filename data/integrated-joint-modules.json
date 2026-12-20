@@ -1,0 +1,149 @@
+{
+  "slug": "integrated-joint-modules",
+  "title": "Integrated Joint Modules",
+  "kicker": "Trade · Joint modules",
+  "h1": "Chinese Integrated Joint Module Suppliers",
+  "lede": "A humanoid has twenty to forty joints. Selling the joint as one sealed cylinder — motor, reducer, encoder, brake and drive already aligned — is quietly the most valuable layer in the Chinese supply chain.",
+  "description": "Directory of Chinese integrated joint module suppliers, filterable by scope, drive integration and origin. Compare module makers and component suppliers.",
+  "updated": "2026-12-20",
+  "spec_labels": ["Scope", "Integration", "Drive", "Ticker"],
+  "filters": [
+    {
+      "key": "scope",
+      "label": "Scope",
+      "options": [
+        {"value": "joint", "label": "Sealed joint module"},
+        {"value": "component", "label": "Core component"}
+      ]
+    },
+    {
+      "key": "drive",
+      "label": "Drive",
+      "options": [
+        {"value": "integrated", "label": "Driver integrated"},
+        {"value": "separate", "label": "Driver separate"}
+      ]
+    },
+    {
+      "key": "origin",
+      "label": "Origin",
+      "options": [
+        {"value": "China", "label": "China"}
+      ]
+    }
+  ],
+  "provenance": "This category is newer and less documented than reducers or sensors, so we publish scope and integration level only and hold back torque, voltage and communication claims until vendors confirm. Treat every row as a starting point for an enquiry, not a datasheet. Suppliers pay nothing to be listed; ordering is editorial.",
+  "suppliers": [
+    {
+      "id": "realman",
+      "name": "RealMan Robotics",
+      "name_zh": "睿尔曼智能",
+      "city": "Beijing",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Lightweight arms · integrated joint modules",
+      "tier": "anchor",
+      "attrs": {"scope": ["joint"], "drive": ["integrated"], "origin": ["China"]},
+      "specs": ["Sealed joint", "Motor + reducer + encoder + drive", "Integrated", "Private"],
+      "note": "Built its business on the joint layer rather than the robot: lightweight arms assembled from modules it sells onward. The reference case for the modular thesis.",
+      "profile": "company-realman-robotics.html"
+    },
+    {
+      "id": "leaderdrive",
+      "name": "Leaderdrive",
+      "name_zh": "绿的谐波",
+      "city": "Suzhou",
+      "country": "China",
+      "ticker": "688017.SH",
+      "status": "listed",
+      "type": "Harmonic reducer · integrated joint",
+      "tier": "incumbent",
+      "attrs": {"scope": ["joint", "component"], "drive": ["integrated", "separate"], "origin": ["China"]},
+      "specs": ["Joint and reducer", "Reducer core", "Both", "688017.SH"],
+      "note": "Starts from the hardest part — the reducer — and sells upward into the joint. The alignment know-how is already in-house, which is the whole barrier.",
+      "profile": "company-green-harmonic.html"
+    },
+    {
+      "id": "laifual",
+      "name": "Laifual Drive",
+      "name_zh": "来福谐波",
+      "city": "Shaoxing",
+      "country": "China",
+      "ticker": "unlisted",
+      "status": "private",
+      "type": "Harmonic reducer · actuator module",
+      "tier": "challenger",
+      "attrs": {"scope": ["joint", "component"], "drive": ["integrated"], "origin": ["China"]},
+      "specs": ["Actuator module", "Motor + reducer + encoder", "Integrated", "Private"],
+      "note": "Expanded from bare reducers into motor + reducer + encoder packages precisely because that is what humanoid builders want to bolt straight into a link.",
+      "profile": "company-laifual.html"
+    },
+    {
+      "id": "zhongda",
+      "name": "Zhongda Leader",
+      "name_zh": "中大力德",
+      "city": "Ningbo",
+      "country": "China",
+      "ticker": "002896.SZ",
+      "status": "listed",
+      "type": "Precision gearbox · servo actuator",
+      "tier": "incumbent",
+      "attrs": {"scope": ["joint", "component"], "drive": ["integrated", "separate"], "origin": ["China"]},
+      "specs": ["Servo actuator", "Gearbox + motor", "Both", "002896.SZ"],
+      "note": "Gearbox generalist bundling reducer with servo motor; the widest ratio coverage of the group, which matters when one platform spans hip to finger.",
+      "profile": "company-zhongda.html"
+    },
+    {
+      "id": "inovance",
+      "name": "Inovance",
+      "name_zh": "汇川技术",
+      "city": "Shenzhen",
+      "country": "China",
+      "ticker": "300124.SZ",
+      "status": "listed",
+      "type": "Servo systems · motion control",
+      "tier": "incumbent",
+      "attrs": {"scope": ["component"], "drive": ["integrated", "separate"], "origin": ["China"]},
+      "specs": ["Servo system", "Drive + motor", "Both", "300124.SZ"],
+      "note": "The domestic servo incumbent. Supplies the drive and motor half of a joint at a scale no startup can match; the natural partner for a module assembler.",
+      "profile": "company-inovance.html"
+    },
+    {
+      "id": "leadshine",
+      "name": "Leadshine",
+      "name_zh": "雷赛智能",
+      "city": "Shenzhen",
+      "country": "China",
+      "ticker": "002979.SZ",
+      "status": "listed",
+      "type": "Motion control · stepper and servo",
+      "tier": "specialist",
+      "attrs": {"scope": ["component"], "drive": ["integrated"], "origin": ["China"]},
+      "specs": ["Motion control", "Integrated drive", "Integrated", "002979.SZ"],
+      "note": "Motion-control specialist with integrated drive stages; strong where cost per axis dominates and absolute precision is secondary.",
+      "profile": "company-leadshine.html"
+    },
+    {
+      "id": "zhaowei",
+      "name": "Zhaowei Machinery",
+      "name_zh": "兆威机电",
+      "city": "Shenzhen",
+      "country": "China",
+      "ticker": "003021.SZ",
+      "status": "listed",
+      "type": "Micro transmission · finger modules",
+      "tier": "specialist",
+      "attrs": {"scope": ["component"], "drive": ["integrated"], "origin": ["China"]},
+      "specs": ["Micro module", "Motor + gearbox", "Integrated", "003021.SZ"],
+      "note": "Micro-drive specialist moving from consumer mechanisms into finger-scale modules, where the packaging problem is tighter than the torque problem.",
+      "profile": "company-zw-motion.html"
+    }
+  ],
+  "price_rows": [
+    {"band": "Joint module, ≤20 Nm"},
+    {"band": "Joint module, 20–80 Nm"},
+    {"band": "Joint module, 80 Nm +"}
+  ],
+  "price_method": "10+ quotations per band, EXW, 100-unit lots, excluding EtherCAT cabling and firmware licensing. First sample due February 2027. We publish the sample size with every number — a price without a sample is a rumour."
+}
