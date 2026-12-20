@@ -6,31 +6,57 @@
   "lede": "Fifteen-DOF hands with fingertip sensing for under $2,000, where imports ran past $50,000. Three specialist makers now ship by the thousand — plus the two humanoid builders that still make their own.",
   "description": "Directory of Chinese dexterous hand suppliers and in-house builders. Filter by degrees of freedom, tactile sensing and supply model, then compare makers.",
   "updated": "2026-12-20",
-  "spec_labels": ["DOF", "Tactile", "Volume", "Model"],
+  "spec_labels": [
+    "DOF",
+    "Tactile",
+    "Volume",
+    "Model"
+  ],
   "filters": [
     {
       "key": "dof",
       "label": "Degrees of freedom",
       "options": [
-        {"value": "12", "label": "12 DOF"},
-        {"value": "16", "label": "16 DOF"},
-        {"value": "20+", "label": "20+ DOF"}
+        {
+          "value": "12",
+          "label": "12 DOF"
+        },
+        {
+          "value": "16",
+          "label": "16 DOF"
+        },
+        {
+          "value": "20+",
+          "label": "20+ DOF"
+        }
       ]
     },
     {
       "key": "tactile",
       "label": "Tactile",
       "options": [
-        {"value": "yes", "label": "Fingertip sensing"},
-        {"value": "no", "label": "No tactile"}
+        {
+          "value": "yes",
+          "label": "Fingertip sensing"
+        },
+        {
+          "value": "no",
+          "label": "No tactile"
+        }
       ]
     },
     {
       "key": "supply",
       "label": "Supply model",
       "options": [
-        {"value": "specialist", "label": "Merchant supplier"},
-        {"value": "inhouse", "label": "In-house / OEM"}
+        {
+          "value": "specialist",
+          "label": "Merchant supplier"
+        },
+        {
+          "value": "inhouse",
+          "label": "In-house / OEM"
+        }
       ]
     }
   ],
@@ -46,8 +72,26 @@
       "status": "private",
       "type": "Five-finger dexterous hands · micro linear actuators",
       "tier": "anchor",
-      "attrs": {"dof": ["12", "16", "20+"], "tactile": ["yes", "no"], "supply": ["specialist"]},
-      "specs": ["12–20 DOF", "Optional", "~10k units, 2025", "20+ models"],
+      "attrs": {
+        "dof": [
+          "12",
+          "16",
+          "20+"
+        ],
+        "tactile": [
+          "yes",
+          "no"
+        ],
+        "supply": [
+          "specialist"
+        ]
+      },
+      "specs": [
+        "12–20 DOF",
+        "Optional",
+        "~10k units, 2025",
+        "20+ models"
+      ],
       "note": "First commercially mass-produced five-finger hand in China, built on in-house micro linear servo actuators. Ships to Agility Robotics, NEURA and universities from Tsinghua to UCL; targeting 50k–100k units for 2026.",
       "profile": "company-inspire-robots.html"
     },
@@ -61,8 +105,24 @@
       "status": "private",
       "type": "High-DOF dexterous hands",
       "tier": "challenger",
-      "attrs": {"dof": ["16", "20+"], "tactile": ["yes"], "supply": ["specialist"]},
-      "specs": ["High-DOF", "Yes", "~5k hands/month", "Multi-model"],
+      "attrs": {
+        "dof": [
+          "16",
+          "20+"
+        ],
+        "tactile": [
+          "yes"
+        ],
+        "supply": [
+          "specialist"
+        ]
+      },
+      "specs": [
+        "High-DOF",
+        "Yes",
+        "~5k hands/month",
+        "Multi-model"
+      ],
       "note": "The volume machine: about 5,000 hands a month across five factories, supplying Unitree and AgiBot. The only maker mass-producing over 1,000 high-DOF hands a month.",
       "profile": "company-linkerbot.html"
     },
@@ -76,8 +136,23 @@
       "status": "private",
       "type": "DexH hand · array tactile sensing",
       "tier": "specialist",
-      "attrs": {"dof": ["16"], "tactile": ["yes"], "supply": ["specialist"]},
-      "specs": ["16 DOF", "~1,140 points", "Ramp-up", "DexH13"],
+      "attrs": {
+        "dof": [
+          "16"
+        ],
+        "tactile": [
+          "yes"
+        ],
+        "supply": [
+          "specialist"
+        ]
+      },
+      "specs": [
+        "16 DOF",
+        "~1,140 points",
+        "Ramp-up",
+        "DexH13"
+      ],
       "note": "Comes at hands from the sensing side. The DexH13 carries roughly 3,420 signal channels and an 8 MP hand-eye camera per hand — for teams that treat touch as the product.",
       "profile": "company-paxini.html"
     },
@@ -91,8 +166,23 @@
       "status": "private",
       "type": "In-house hand · three-finger grip",
       "tier": "incumbent",
-      "attrs": {"dof": ["12"], "tactile": ["no"], "supply": ["inhouse"]},
-      "specs": ["12 DOF", "No", "5k+ units, 2025", "G1 hand"],
+      "attrs": {
+        "dof": [
+          "12"
+        ],
+        "tactile": [
+          "no"
+        ],
+        "supply": [
+          "inhouse"
+        ]
+      },
+      "specs": [
+        "12 DOF",
+        "No",
+        "5k+ units, 2025",
+        "G1 hand"
+      ],
       "note": "Treats the hand as core IP rather than a commodity: the G1 carries a 12-DOF three-finger grip and the company shipped over 5,000 hands in 2025.",
       "profile": "company-unitree.html"
     },
@@ -106,16 +196,50 @@
       "status": "private",
       "type": "In-house hand · vision-guided fingers",
       "tier": "incumbent",
-      "attrs": {"dof": ["12", "16"], "tactile": ["yes"], "supply": ["inhouse"]},
-      "specs": ["On request", "Vision-guided", "5k+ units, 2025", "A2 hand"],
+      "attrs": {
+        "dof": [
+          "12",
+          "16"
+        ],
+        "tactile": [
+          "yes"
+        ],
+        "supply": [
+          "inhouse"
+        ]
+      },
+      "specs": [
+        "On request",
+        "Vision-guided",
+        "5k+ units, 2025",
+        "A2 hand"
+      ],
       "note": "Builds hands in-house with vision-guided finger sensing. The interesting question is how long that lasts if merchant prices keep halving.",
       "profile": "company-agibot.html"
     }
   ],
   "price_rows": [
-    {"band": "12 DOF, no tactile"},
-    {"band": "16 DOF, fingertip tactile"},
-    {"band": "20+ DOF, full tactile"}
+    {
+      "band": "12 DOF, no tactile",
+      "cn": "$600–1,500",
+      "imp": "Quote only",
+      "lead": "On request",
+      "sample": "Editorial estimate"
+    },
+    {
+      "band": "16 DOF, fingertip tactile",
+      "cn": "$1,000–2,000",
+      "imp": "$50,000+",
+      "lead": "On request",
+      "sample": "Vendor from-price, volume"
+    },
+    {
+      "band": "20+ DOF, full tactile",
+      "cn": "$2,000–4,000",
+      "imp": "$50,000+",
+      "lead": "On request",
+      "sample": "Editorial estimate"
+    }
   ],
-  "price_method": "12+ quotations per band, EXW, 50-unit lots, excluding dexterous-hand software licences. First sample due January 2027. We publish the sample size with every number — a price without a sample is a rumour."
+  "price_method": "Bands are built from list prices and quotations already cited in our own published coverage (December 2026), converted at 7.1 CNY/USD, FOB Shenzhen/Shanghai, 100-unit lots. Where a band rests on one data point or on an editorial estimate from adjacent sizes, the sample column says so. Too few suppliers publish lead times to form a band, so we print the single figure we have rather than average three emails. A first-party quote panel starts January 2027 — until then, treat every number here as a starting point for a conversation, not a quote."
 }

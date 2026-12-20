@@ -9,11 +9,77 @@
   var root = document.getElementById('trade-root');
   if (!root) return;
 
+  /* ---------- language ---------- */
+  var T = {
+    en: {
+      fail: 'Supplier data failed to load.',
+      reset: 'Reset',
+      resetAll: 'reset all',
+      empty: 'No supplier matches this combination. Loosen a filter or ',
+      emptyTail: '.',
+      ofSuppliers: function (n, all) { return '<b>' + n + '</b> of ' + all + ' suppliers'; },
+      profile: 'Company profile',
+      noProfile: 'No profile yet',
+      compare: '+ Compare',
+      selected: 'Selected',
+      remove: 'Remove ',
+      field: 'Field',
+      city: 'City',
+      status: 'Status',
+      productLine: 'Product line',
+      positioning: 'Positioning',
+      note: 'Note',
+      tiers: { anchor: 'Anchor', challenger: 'Challenger', specialist: 'Specialist', incumbent: 'Incumbent', benchmark: 'Benchmark' }
+    },
+    de: {
+      fail: 'Herstellerdaten konnten nicht geladen werden.',
+      reset: 'Zurücksetzen',
+      resetAll: 'alles zurücksetzen',
+      empty: 'Kein Hersteller entspricht dieser Kombination. Lockern Sie einen Filter oder ',
+      emptyTail: '.',
+      ofSuppliers: function (n, all) { return '<b>' + n + '</b> von ' + all + ' Herstellern'; },
+      profile: 'Firmenprofil',
+      noProfile: 'Noch kein Profil',
+      compare: '+ Vergleichen',
+      selected: 'Ausgewählt',
+      remove: 'Entfernen: ',
+      field: 'Feld',
+      city: 'Stadt',
+      status: 'Status',
+      productLine: 'Produktlinie',
+      positioning: 'Positionierung',
+      note: 'Notiz',
+      tiers: { anchor: 'Anker', challenger: 'Herausforderer', specialist: 'Spezialist', incumbent: 'Etabliert', benchmark: 'Benchmark' }
+    },
+    ko: {
+      fail: '공급사 데이터를 불러오지 못했습니다.',
+      reset: '초기화',
+      resetAll: '전체 초기화',
+      empty: '이 조합에 맞는 공급사가 없습니다. 필터를 풀거나 ',
+      emptyTail: '.',
+      ofSuppliers: function (n, all) { return '<b>' + n + '</b> / ' + all + '개 공급사'; },
+      profile: '기업 프로필',
+      noProfile: '프로필 없음',
+      compare: '+ 비교',
+      selected: '선택됨',
+      remove: '삭제: ',
+      field: '항목',
+      city: '도시',
+      status: '상태',
+      productLine: '제품군',
+      positioning: '포지셔닝',
+      note: '비고',
+      tiers: { anchor: '앵커', challenger: '도전자', specialist: '전문', incumbent: '기존 강자', benchmark: '벤치마크' }
+    }
+  };
+  var LANG = (document.documentElement.lang || 'en').slice(0, 2);
+  var t = T[LANG] || T.en;
+
   var payload;
   try {
     payload = JSON.parse(document.getElementById('supplier-data').textContent);
   } catch (e) {
-    root.innerHTML = '<p class="sup-empty">Supplier data failed to load.</p>';
+    root.innerHTML = '<p class="sup-empty">' + t.fail + '</p>';
     return;
   }
 
@@ -24,10 +90,7 @@
   var picks = [];
 
   var TIER_ORDER = { anchor: 0, challenger: 1, specialist: 2, incumbent: 3, benchmark: 4 };
-  var TIER_LABEL = {
-    anchor: 'Anchor', challenger: 'Challenger', specialist: 'Specialist',
-    incumbent: 'Incumbent', benchmark: 'Benchmark'
-  };
+  var TIER_LABEL = t.tiers;
 
   FILTERS.forEach(function (f) { state[f.key] = []; });
 
@@ -54,7 +117,7 @@
         return '<button class="chip" type="button" data-group="' + esc(f.key) +
           '" data-value="' + esc(o.value) + '" aria-pressed="false">' + esc(o.label) + '</button>';
       }).join('');
-      var reset = i === 0 ? '<button class="chip-reset" type="button" id="filter-reset">Reset</button>' : '';
+      var reset = i === 0 ? '<button class="chip-reset" type="button" id="filter-reset">' + t.reset + '</button>' : '';
       return '<div class="tf-row"><span class="tf-label">' + esc(f.label) + '</span>' + chips + reset + '</div>';
     }).join('');
   }
@@ -93,8 +156,8 @@
     }).join('');
 
     var profileLink = s.profile
-      ? '<a href="../database/' + esc(s.profile) + '">Company profile</a>'
-      : '<span style="color:var(--ink-300);font-size:12.5px;">No profile yet</span>';
+      ? '<a href="../database/' + esc(s.profile) + '">' + t.profile + '</a>'
+      : '<span style="color:var(--ink-300);font-size:12.5px;">' + t.noProfile + '</span>';
 
     return '' +
       '<article class="' + classes + '" data-id="' + esc(s.id) + '">' +
@@ -107,7 +170,7 @@
         '<p class="sup-note">' + esc(s.note) + '</p>' +
         '<div class="sup-foot">' + profileLink +
           '<button class="sup-pick" type="button" data-pick="' + esc(s.id) + '" aria-pressed="' + picked + '">' +
-            (picked ? 'Selected' : '+ Compare') +
+            (picked ? t.selected : t.compare) +
           '</button>' +
         '</div>' +
       '</article>';
@@ -117,8 +180,8 @@
     var list = sorted(ALL.filter(matches));
     grid.innerHTML = list.length
       ? list.map(card).join('')
-      : '<p class="sup-empty">No supplier matches this combination. Loosen a filter or <button class="chip-reset" type="button" data-reset>reset all</button>.</p>';
-    if (countEl) countEl.innerHTML = '<b>' + list.length + '</b> of ' + ALL.length + ' suppliers';
+      : '<p class="sup-empty">' + t.empty + '<button class="chip-reset" type="button" data-reset>' + t.resetAll + '</button>' + t.emptyTail + '</p>';
+    if (countEl) countEl.innerHTML = t.ofSuppliers(list.length, ALL.length);
     syncURL();
   }
 
@@ -170,7 +233,7 @@
       var s = ALL.filter(function (x) { return x.id === id; })[0];
       if (!s) return '';
       return '<span class="ct-tag">' + esc(s.name) +
-        '<button type="button" data-unpick="' + esc(id) + '" aria-label="Remove ' + esc(s.name) + '">&times;</button></span>';
+        '<button type="button" data-unpick="' + esc(id) + '" aria-label="' + t.remove + esc(s.name) + '">&times;</button></span>';
     }).join('');
     if (compareBtn) compareBtn.disabled = picks.length < 2;
     syncURL();
@@ -182,20 +245,20 @@
       return ALL.filter(function (x) { return x.id === id; })[0];
     }).filter(Boolean);
 
-    var head = '<thead><tr><th>Field</th>' +
+    var head = '<thead><tr><th>' + t.field + '</th>' +
       chosen.map(function (s) { return '<th>' + esc(s.name) + '</th>'; }).join('') +
       '</tr></thead>';
 
     var rows = [
-      ['City', function (s) { return esc(s.city) + ', ' + esc(s.country); }],
-      ['Status', function (s) { return esc(s.status) + ' · ' + esc(s.ticker); }],
-      ['Product line', function (s) { return esc(s.type); }]
+      [t.city, function (s) { return esc(s.city) + ', ' + esc(s.country); }],
+      [t.status, function (s) { return esc(s.status) + ' · ' + esc(s.ticker); }],
+      [t.productLine, function (s) { return esc(s.type); }]
     ];
     LABELS.forEach(function (label, i) {
       rows.push([label, function (s) { return esc((s.specs || [])[i] || '—'); }]);
     });
-    rows.push(['Positioning', function (s) { return esc(TIER_LABEL[s.tier] || s.tier); }]);
-    rows.push(['Note', function (s) { return esc(s.note); }]);
+    rows.push([t.positioning, function (s) { return esc(TIER_LABEL[s.tier] || s.tier); }]);
+    rows.push([t.note, function (s) { return esc(s.note); }]);
 
     var body = '<tbody>' + rows.map(function (r) {
       return '<tr><th scope="row">' + esc(r[0]) + '</th>' +
@@ -239,7 +302,7 @@
         picks.splice(idx, 1);
       }
       pick.setAttribute('aria-pressed', idx === -1);
-      pick.textContent = idx === -1 ? 'Selected' : '+ Compare';
+      pick.textContent = idx === -1 ? t.selected : t.compare;
       var host = pick.closest('.sup-card');
       if (host) host.classList.toggle('is-picked', idx === -1);
       renderTray();
@@ -253,7 +316,7 @@
       var btn = root.querySelector('[data-pick="' + uid + '"]');
       if (btn) {
         btn.setAttribute('aria-pressed', 'false');
-        btn.textContent = '+ Compare';
+        btn.textContent = t.compare;
         var c = btn.closest('.sup-card');
         if (c) c.classList.remove('is-picked');
       }

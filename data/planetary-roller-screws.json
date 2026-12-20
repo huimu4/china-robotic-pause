@@ -6,31 +6,57 @@
   "lede": "The linear muscle inside every humanoid leg. European makers still hold most of the high-end, but four Chinese suppliers crossed into mass production — here is where each one actually stands.",
   "description": "Directory of Chinese planetary roller screw suppliers, filterable by production stage, integration level and origin. Compare makers and request a quote.",
   "updated": "2026-12-20",
-  "spec_labels": ["Scope", "Stage", "Integrated", "Ticker"],
+  "spec_labels": [
+    "Scope",
+    "Stage",
+    "Integrated",
+    "Ticker"
+  ],
   "filters": [
     {
       "key": "stage",
       "label": "Stage",
       "options": [
-        {"value": "mass", "label": "Mass production"},
-        {"value": "trial", "label": "Trial / sampling"},
-        {"value": "premium", "label": "Premium import"}
+        {
+          "value": "mass",
+          "label": "Mass production"
+        },
+        {
+          "value": "trial",
+          "label": "Trial / sampling"
+        },
+        {
+          "value": "premium",
+          "label": "Premium import"
+        }
       ]
     },
     {
       "key": "integration",
       "label": "Scope",
       "options": [
-        {"value": "screw", "label": "Screw only"},
-        {"value": "module", "label": "Actuator module"}
+        {
+          "value": "screw",
+          "label": "Screw only"
+        },
+        {
+          "value": "module",
+          "label": "Actuator module"
+        }
       ]
     },
     {
       "key": "origin",
       "label": "Origin",
       "options": [
-        {"value": "China", "label": "China"},
-        {"value": "Europe", "label": "Europe (benchmark)"}
+        {
+          "value": "China",
+          "label": "China"
+        },
+        {
+          "value": "Europe",
+          "label": "Europe (benchmark)"
+        }
       ]
     }
   ],
@@ -46,8 +72,23 @@
       "status": "private",
       "type": "Planetary roller screws · rolling-function components",
       "tier": "anchor",
-      "attrs": {"stage": ["mass"], "integration": ["screw"], "origin": ["China"]},
-      "specs": ["Φ16–32 mm full series", "Mass production", "No", "Unlisted"],
+      "attrs": {
+        "stage": [
+          "mass"
+        ],
+        "integration": [
+          "screw"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Φ16–32 mm full series",
+        "Mass production",
+        "No",
+        "Unlisted"
+      ],
       "note": "China's #1 by domestic share, with the country's first dedicated roller-screw grinding line and roughly 14-day lead times against an industry average near 28.",
       "profile": ""
     },
@@ -61,8 +102,23 @@
       "status": "listed",
       "type": "Reverse roller screws · bearings",
       "tier": "challenger",
-      "attrs": {"stage": ["mass"], "integration": ["screw"], "origin": ["China"]},
-      "specs": ["Reverse roller screws", "Mass production", "No", "603667.SH"],
+      "attrs": {
+        "stage": [
+          "mass"
+        ],
+        "integration": [
+          "screw"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Reverse roller screws",
+        "Mass production",
+        "No",
+        "603667.SH"
+      ],
       "note": "The cost-down benchmark: roughly 87,000 reverse roller screws shipped in 2025 at an average price about 39% below the prior year.",
       "profile": "company-wuzhou-xinchun.html"
     },
@@ -76,8 +132,23 @@
       "status": "listed",
       "type": "Roller screws · hydraulic components",
       "tier": "incumbent",
-      "attrs": {"stage": ["trial"], "integration": ["screw"], "origin": ["China"]},
-      "specs": ["Roller screws", "Trial production", "No", "601100.SH"],
+      "attrs": {
+        "stage": [
+          "trial"
+        ],
+        "integration": [
+          "screw"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Roller screws",
+        "Trial production",
+        "No",
+        "601100.SH"
+      ],
       "note": "Hydraulics heavyweight crossing into precision transmission; samples reported to be with Tesla. Volume depends on passing automotive-grade process qualification.",
       "profile": "company-hengli.html"
     },
@@ -91,8 +162,23 @@
       "status": "listed",
       "type": "Actuator module · roller screw · die casting",
       "tier": "incumbent",
-      "attrs": {"stage": ["mass"], "integration": ["module"], "origin": ["China"]},
-      "specs": ["Motor + reducer + screw", "Mass production", "Yes", "601689.SH"],
+      "attrs": {
+        "stage": [
+          "mass"
+        ],
+        "integration": [
+          "module"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Motor + reducer + screw",
+        "Mass production",
+        "Yes",
+        "601689.SH"
+      ],
       "note": "Sells the executor as one module rather than a bare screw; capacity cited around 300k units a year. The integration play, not the component play.",
       "profile": "company-tuopu.html"
     },
@@ -106,16 +192,49 @@
       "status": "private",
       "type": "Planetary roller screws (benchmark)",
       "tier": "benchmark",
-      "attrs": {"stage": ["premium"], "integration": ["screw"], "origin": ["Europe"]},
-      "specs": ["High-end series", "Premium import", "No", "Private"],
+      "attrs": {
+        "stage": [
+          "premium"
+        ],
+        "integration": [
+          "screw"
+        ],
+        "origin": [
+          "Europe"
+        ]
+      },
+      "specs": [
+        "High-end series",
+        "Premium import",
+        "No",
+        "Private"
+      ],
       "note": "Part of the European oligopoly that still holds roughly 80% of global premium share alongside GSA, SKF and Ewellix. The spec reference Chinese makers are measured against.",
       "profile": ""
     }
   ],
   "price_rows": [
-    {"band": "Φ16–20 mm, standard lead"},
-    {"band": "Φ20–32 mm, standard lead"},
-    {"band": "Reverse roller screw, high lead"}
+    {
+      "band": "Φ16–20 mm, standard lead",
+      "cn": "$250–400",
+      "imp": "$1,350–2,700",
+      "lead": "14–28 days",
+      "sample": "Supplier quotes, 2025–26"
+    },
+    {
+      "band": "Φ20–32 mm, standard lead",
+      "cn": "On request",
+      "imp": "$1,350–2,700",
+      "lead": "14–28 days",
+      "sample": "Import range only"
+    },
+    {
+      "band": "Reverse roller screw, high lead",
+      "cn": "On request",
+      "imp": "On request",
+      "lead": "On request",
+      "sample": "No published band"
+    }
   ],
-  "price_method": "12+ quotations per band, FOB Shanghai/Ningbo, 100-unit lots, excluding tooling and freight. First sample due January 2027. We publish the sample size with every number — a price without a sample is a rumour."
+  "price_method": "Bands are built from list prices and quotations already cited in our own published coverage (December 2026), converted at 7.1 CNY/USD, FOB Shenzhen/Shanghai, 100-unit lots. Where a band rests on one data point or on an editorial estimate from adjacent sizes, the sample column says so. Too few suppliers publish lead times to form a band, so we print the single figure we have rather than average three emails. A first-party quote panel starts January 2027 — until then, treat every number here as a starting point for a conversation, not a quote."
 }

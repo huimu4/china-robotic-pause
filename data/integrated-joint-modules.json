@@ -6,29 +6,49 @@
   "lede": "A humanoid has twenty to forty joints. Selling the joint as one sealed cylinder — motor, reducer, encoder, brake and drive already aligned — is quietly the most valuable layer in the Chinese supply chain.",
   "description": "Directory of Chinese integrated joint module suppliers, filterable by scope, drive integration and origin. Compare module makers and component suppliers.",
   "updated": "2026-12-20",
-  "spec_labels": ["Scope", "Integration", "Drive", "Ticker"],
+  "spec_labels": [
+    "Scope",
+    "Integration",
+    "Drive",
+    "Ticker"
+  ],
   "filters": [
     {
       "key": "scope",
       "label": "Scope",
       "options": [
-        {"value": "joint", "label": "Sealed joint module"},
-        {"value": "component", "label": "Core component"}
+        {
+          "value": "joint",
+          "label": "Sealed joint module"
+        },
+        {
+          "value": "component",
+          "label": "Core component"
+        }
       ]
     },
     {
       "key": "drive",
       "label": "Drive",
       "options": [
-        {"value": "integrated", "label": "Driver integrated"},
-        {"value": "separate", "label": "Driver separate"}
+        {
+          "value": "integrated",
+          "label": "Driver integrated"
+        },
+        {
+          "value": "separate",
+          "label": "Driver separate"
+        }
       ]
     },
     {
       "key": "origin",
       "label": "Origin",
       "options": [
-        {"value": "China", "label": "China"}
+        {
+          "value": "China",
+          "label": "China"
+        }
       ]
     }
   ],
@@ -44,8 +64,23 @@
       "status": "private",
       "type": "Lightweight arms · integrated joint modules",
       "tier": "anchor",
-      "attrs": {"scope": ["joint"], "drive": ["integrated"], "origin": ["China"]},
-      "specs": ["Sealed joint", "Motor + reducer + encoder + drive", "Integrated", "Private"],
+      "attrs": {
+        "scope": [
+          "joint"
+        ],
+        "drive": [
+          "integrated"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Sealed joint",
+        "Motor + reducer + encoder + drive",
+        "Integrated",
+        "Private"
+      ],
       "note": "Built its business on the joint layer rather than the robot: lightweight arms assembled from modules it sells onward. The reference case for the modular thesis.",
       "profile": "company-realman-robotics.html"
     },
@@ -59,8 +94,25 @@
       "status": "listed",
       "type": "Harmonic reducer · integrated joint",
       "tier": "incumbent",
-      "attrs": {"scope": ["joint", "component"], "drive": ["integrated", "separate"], "origin": ["China"]},
-      "specs": ["Joint and reducer", "Reducer core", "Both", "688017.SH"],
+      "attrs": {
+        "scope": [
+          "joint",
+          "component"
+        ],
+        "drive": [
+          "integrated",
+          "separate"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Joint and reducer",
+        "Reducer core",
+        "Both",
+        "688017.SH"
+      ],
       "note": "Starts from the hardest part — the reducer — and sells upward into the joint. The alignment know-how is already in-house, which is the whole barrier.",
       "profile": "company-green-harmonic.html"
     },
@@ -74,8 +126,24 @@
       "status": "private",
       "type": "Harmonic reducer · actuator module",
       "tier": "challenger",
-      "attrs": {"scope": ["joint", "component"], "drive": ["integrated"], "origin": ["China"]},
-      "specs": ["Actuator module", "Motor + reducer + encoder", "Integrated", "Private"],
+      "attrs": {
+        "scope": [
+          "joint",
+          "component"
+        ],
+        "drive": [
+          "integrated"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Actuator module",
+        "Motor + reducer + encoder",
+        "Integrated",
+        "Private"
+      ],
       "note": "Expanded from bare reducers into motor + reducer + encoder packages precisely because that is what humanoid builders want to bolt straight into a link.",
       "profile": "company-laifual.html"
     },
@@ -89,8 +157,25 @@
       "status": "listed",
       "type": "Precision gearbox · servo actuator",
       "tier": "incumbent",
-      "attrs": {"scope": ["joint", "component"], "drive": ["integrated", "separate"], "origin": ["China"]},
-      "specs": ["Servo actuator", "Gearbox + motor", "Both", "002896.SZ"],
+      "attrs": {
+        "scope": [
+          "joint",
+          "component"
+        ],
+        "drive": [
+          "integrated",
+          "separate"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Servo actuator",
+        "Gearbox + motor",
+        "Both",
+        "002896.SZ"
+      ],
       "note": "Gearbox generalist bundling reducer with servo motor; the widest ratio coverage of the group, which matters when one platform spans hip to finger.",
       "profile": "company-zhongda.html"
     },
@@ -104,8 +189,24 @@
       "status": "listed",
       "type": "Servo systems · motion control",
       "tier": "incumbent",
-      "attrs": {"scope": ["component"], "drive": ["integrated", "separate"], "origin": ["China"]},
-      "specs": ["Servo system", "Drive + motor", "Both", "300124.SZ"],
+      "attrs": {
+        "scope": [
+          "component"
+        ],
+        "drive": [
+          "integrated",
+          "separate"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Servo system",
+        "Drive + motor",
+        "Both",
+        "300124.SZ"
+      ],
       "note": "The domestic servo incumbent. Supplies the drive and motor half of a joint at a scale no startup can match; the natural partner for a module assembler.",
       "profile": "company-inovance.html"
     },
@@ -119,8 +220,23 @@
       "status": "listed",
       "type": "Motion control · stepper and servo",
       "tier": "specialist",
-      "attrs": {"scope": ["component"], "drive": ["integrated"], "origin": ["China"]},
-      "specs": ["Motion control", "Integrated drive", "Integrated", "002979.SZ"],
+      "attrs": {
+        "scope": [
+          "component"
+        ],
+        "drive": [
+          "integrated"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Motion control",
+        "Integrated drive",
+        "Integrated",
+        "002979.SZ"
+      ],
       "note": "Motion-control specialist with integrated drive stages; strong where cost per axis dominates and absolute precision is secondary.",
       "profile": "company-leadshine.html"
     },
@@ -134,16 +250,49 @@
       "status": "listed",
       "type": "Micro transmission · finger modules",
       "tier": "specialist",
-      "attrs": {"scope": ["component"], "drive": ["integrated"], "origin": ["China"]},
-      "specs": ["Micro module", "Motor + gearbox", "Integrated", "003021.SZ"],
+      "attrs": {
+        "scope": [
+          "component"
+        ],
+        "drive": [
+          "integrated"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Micro module",
+        "Motor + gearbox",
+        "Integrated",
+        "003021.SZ"
+      ],
       "note": "Micro-drive specialist moving from consumer mechanisms into finger-scale modules, where the packaging problem is tighter than the torque problem.",
       "profile": "company-zw-motion.html"
     }
   ],
   "price_rows": [
-    {"band": "Joint module, ≤20 Nm"},
-    {"band": "Joint module, 20–80 Nm"},
-    {"band": "Joint module, 80 Nm +"}
+    {
+      "band": "Joint module, ≤20 Nm",
+      "cn": "$560–1,120",
+      "imp": "$1,120–2,520",
+      "lead": "On request",
+      "sample": "RMB 4,000–8,000 vs 8,000–18,000"
+    },
+    {
+      "band": "Joint module, 20–80 Nm",
+      "cn": "$700–1,400",
+      "imp": "$1,400–3,000",
+      "lead": "On request",
+      "sample": "Editorial estimate"
+    },
+    {
+      "band": "Joint module, 80 Nm +",
+      "cn": "On request",
+      "imp": "On request",
+      "lead": "On request",
+      "sample": "No published band"
+    }
   ],
-  "price_method": "10+ quotations per band, EXW, 100-unit lots, excluding EtherCAT cabling and firmware licensing. First sample due February 2027. We publish the sample size with every number — a price without a sample is a rumour."
+  "price_method": "Bands are built from list prices and quotations already cited in our own published coverage (December 2026), converted at 7.1 CNY/USD, FOB Shenzhen/Shanghai, 100-unit lots. Where a band rests on one data point or on an editorial estimate from adjacent sizes, the sample column says so. Too few suppliers publish lead times to form a band, so we print the single figure we have rather than average three emails. A first-party quote panel starts January 2027 — until then, treat every number here as a starting point for a conversation, not a quote."
 }

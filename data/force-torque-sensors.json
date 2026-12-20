@@ -6,30 +6,53 @@
   "lede": "China went from importing 90% of its touch sensors at over $14,000 a unit to making all of them, some from $28. Two product families, one supply chain — filter by type, size class and origin.",
   "description": "Directory of Chinese six-axis force/torque and tactile sensor suppliers. Filter by sensor type and size class, compare makers, and request a quote.",
   "updated": "2026-12-20",
-  "spec_labels": ["Type", "Key spec", "Size class", "Status"],
+  "spec_labels": [
+    "Type",
+    "Key spec",
+    "Size class",
+    "Status"
+  ],
   "filters": [
     {
       "key": "type",
       "label": "Type",
       "options": [
-        {"value": "six-axis", "label": "Six-axis force/torque"},
-        {"value": "tactile", "label": "Tactile skin"}
+        {
+          "value": "six-axis",
+          "label": "Six-axis force/torque"
+        },
+        {
+          "value": "tactile",
+          "label": "Tactile skin"
+        }
       ]
     },
     {
       "key": "size",
       "label": "Size class",
       "options": [
-        {"value": "standard", "label": "Standard"},
-        {"value": "compact", "label": "Compact · ≤10 mm"}
+        {
+          "value": "standard",
+          "label": "Standard"
+        },
+        {
+          "value": "compact",
+          "label": "Compact · ≤10 mm"
+        }
       ]
     },
     {
       "key": "origin",
       "label": "Origin",
       "options": [
-        {"value": "China", "label": "China"},
-        {"value": "US", "label": "US (benchmark)"}
+        {
+          "value": "China",
+          "label": "China"
+        },
+        {
+          "value": "US",
+          "label": "US (benchmark)"
+        }
       ]
     }
   ],
@@ -45,8 +68,23 @@
       "status": "private",
       "type": "Six-axis force/torque sensors",
       "tier": "anchor",
-      "attrs": {"type": ["six-axis"], "size": ["standard"], "origin": ["China"]},
-      "specs": ["Six-axis", "~73% humanoid share, 2025", "Standard", "Private"],
+      "attrs": {
+        "type": [
+          "six-axis"
+        ],
+        "size": [
+          "standard"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Six-axis",
+        "~73% humanoid share, 2025",
+        "Standard",
+        "Private"
+      ],
       "note": "The humanoid leader by share; ships with AgiBot, Xiaomi, XPeng and UBTECH new models. Winning on integration with the OEM, not on catalogue breadth.",
       "profile": ""
     },
@@ -60,8 +98,24 @@
       "status": "private",
       "type": "Six-axis force/torque · wrist and ankle",
       "tier": "challenger",
-      "attrs": {"type": ["six-axis"], "size": ["standard", "compact"], "origin": ["China"]},
-      "specs": ["Six-axis", "0.5% accuracy, $200–800", "Compact available", "Private"],
+      "attrs": {
+        "type": [
+          "six-axis"
+        ],
+        "size": [
+          "standard",
+          "compact"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Six-axis",
+        "0.5% accuracy, $200–800",
+        "Compact available",
+        "Private"
+      ],
       "note": "HRS wrist and ankle series down to a 10 mm profile; exclusive force-sensing partner at China's robot games. The price anchor for the category.",
       "profile": ""
     },
@@ -75,8 +129,23 @@
       "status": "private",
       "type": "Six-axis force/torque · automotive test",
       "tier": "incumbent",
-      "attrs": {"type": ["six-axis"], "size": ["standard"], "origin": ["China"]},
-      "specs": ["Six-axis", "~15.6% full market", "Standard", "Private"],
+      "attrs": {
+        "type": [
+          "six-axis"
+        ],
+        "size": [
+          "standard"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Six-axis",
+        "~15.6% full market",
+        "Standard",
+        "Private"
+      ],
       "note": "Came out of automotive crash-test instrumentation and still owns that credibility; the broadest validation lab of the domestic group.",
       "profile": ""
     },
@@ -90,8 +159,23 @@
       "status": "private",
       "type": "Miniature six-axis · fingertip",
       "tier": "specialist",
-      "attrs": {"type": ["six-axis"], "size": ["compact"], "origin": ["China"]},
-      "specs": ["Six-axis", "6.5 mm and 9.5 mm", "Compact", "Private"],
+      "attrs": {
+        "type": [
+          "six-axis"
+        ],
+        "size": [
+          "compact"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Six-axis",
+        "6.5 mm and 9.5 mm",
+        "Compact",
+        "Private"
+      ],
       "note": "Pushing miniaturisation for fingertip integration, where a millimetre decides whether a dexterous hand can carry the sensor at all.",
       "profile": ""
     },
@@ -105,8 +189,24 @@
       "status": "private",
       "type": "Array tactile skin · 6D tactile chip",
       "tier": "anchor",
-      "attrs": {"type": ["tactile"], "size": ["standard", "compact"], "origin": ["China"]},
-      "specs": ["Tactile", "~1,140 points per hand", "Compact", "B round, ~$1.4B"],
+      "attrs": {
+        "type": [
+          "tactile"
+        ],
+        "size": [
+          "standard",
+          "compact"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Tactile",
+        "~1,140 points per hand",
+        "Compact",
+        "B round, ~$1.4B"
+      ],
       "note": "Built the first commercial high-precision array tactile sensor and the first foot-sole tactile skin; now ships the DexH hand with its own 6D tactile chip.",
       "profile": "company-paxini.html"
     },
@@ -120,8 +220,23 @@
       "status": "listed",
       "type": "Flexible tactile · capacitive e-skin",
       "tier": "incumbent",
-      "attrs": {"type": ["tactile"], "size": ["standard"], "origin": ["China"]},
-      "specs": ["Tactile", "Full-body capacitive e-skin", "Standard", "300007.SZ"],
+      "attrs": {
+        "type": [
+          "tactile"
+        ],
+        "size": [
+          "standard"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Tactile",
+        "Full-body capacitive e-skin",
+        "Standard",
+        "300007.SZ"
+      ],
       "note": "The A-share's only flexible-tactile mass-production platform; with Zhuoyide it launched the first capacitive full-body e-skin.",
       "profile": "company-hanwei.html"
     },
@@ -135,8 +250,23 @@
       "status": "private",
       "type": "Tactile sensing",
       "tier": "specialist",
-      "attrs": {"type": ["tactile"], "size": ["standard"], "origin": ["China"]},
-      "specs": ["Tactile", "On request", "Standard", "Private"],
+      "attrs": {
+        "type": [
+          "tactile"
+        ],
+        "size": [
+          "standard"
+        ],
+        "origin": [
+          "China"
+        ]
+      },
+      "specs": [
+        "Tactile",
+        "On request",
+        "Standard",
+        "Private"
+      ],
       "note": "Backed by Joyson Electronics orders and an NVIDIA ecosystem tie; the commercial channel is automotive rather than humanoid-first.",
       "profile": ""
     },
@@ -150,16 +280,49 @@
       "status": "private",
       "type": "Six-axis force/torque (benchmark)",
       "tier": "benchmark",
-      "attrs": {"type": ["six-axis"], "size": ["standard"], "origin": ["US"]},
-      "specs": ["Six-axis", "Premium reference", "Standard", "Private"],
+      "attrs": {
+        "type": [
+          "six-axis"
+        ],
+        "size": [
+          "standard"
+        ],
+        "origin": [
+          "US"
+        ]
+      },
+      "specs": [
+        "Six-axis",
+        "Premium reference",
+        "Standard",
+        "Private"
+      ],
       "note": "The Western incumbent Chinese makers benchmark against on drift, hysteresis and long-term stability — and the reason the import price was once above $14,000.",
       "profile": ""
     }
   ],
   "price_rows": [
-    {"band": "Six-axis, standard flange"},
-    {"band": "Six-axis, ≤10 mm compact"},
-    {"band": "Array tactile skin, per hand"}
+    {
+      "band": "Six-axis, standard flange",
+      "cn": "$700–2,000",
+      "imp": "$14,000+ (2018 baseline)",
+      "lead": "On request",
+      "sample": "Ranges from our sensor coverage"
+    },
+    {
+      "band": "Six-axis, ≤10 mm compact",
+      "cn": "$500–1,500",
+      "imp": "Quote only",
+      "lead": "On request",
+      "sample": "Editorial estimate"
+    },
+    {
+      "band": "Array tactile skin, per hand",
+      "cn": "$28–800",
+      "imp": "$14,000+ (2018 baseline)",
+      "lead": "On request",
+      "sample": "Published from-price"
+    }
   ],
-  "price_method": "12+ quotations per band, EXW, 100-unit lots, excluding integration and calibration. First sample due January 2027. We publish the sample size with every number — a price without a sample is a rumour."
+  "price_method": "Bands are built from list prices and quotations already cited in our own published coverage (December 2026), converted at 7.1 CNY/USD, FOB Shenzhen/Shanghai, 100-unit lots. Where a band rests on one data point or on an editorial estimate from adjacent sizes, the sample column says so. Too few suppliers publish lead times to form a band, so we print the single figure we have rather than average three emails. A first-party quote panel starts January 2027 — until then, treat every number here as a starting point for a conversation, not a quote."
 }
