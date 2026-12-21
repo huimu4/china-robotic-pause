@@ -29,6 +29,12 @@ FIX = {
     "person-zeng-fangqin.html": "The \"Apple supply-chain queen\" who started at 41 in a rented workshop and now aims to be a top-3 robotics hardware maker, as Lingyi iTech chairwoman.",
     "person-shao-tianlan.html": "Tsinghua and TU Munich engineer building the eyes and brains of industrial robots, as founder of Mech-Mind.",
     "person-wang-tao.html": "The reluctant genius whose crashed graduation project became DJI, the company that defined the global drone market.",
+    # clauses the mechanical cut left dangling on a preposition
+    "china-legged-robot-export-controls.html": "China's Announcement No. 63, effective Dec 29 2026, requires export licences for heavy, fast or long-range legged robots and high-torque joints.",
+    "china-loona-robot-pet-playbook.html": "KEYi Tech (now Loona Inc.) turned a Beijing startup into China's most successful consumer-robot exporter, with ClicBot and Loona shipping worldwide.",
+    "integrated-joint-module.html": "Motor, reducer, encoder, brake and driver in one cylinder. Integrated joint modules turn humanoids from a manufacturing problem into a supply-chain one.",
+    "planetary-roller-screw.html": "Linear joints need a screw that survives millions of cycles. Planetary roller screws do the job, but the thread grinding behind them is the hard part.",
+    "sanhua-valve-to-actuator.html": "A thermal-management supplier with a 40-year habit of making cheap precision parts at volume is now shipping actuators for humanoid joints.",
 }
 
 # pages where the opening sentence is setup and the data sits in sentence two,
