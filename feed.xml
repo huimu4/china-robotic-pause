@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>OpenAI's robot brain arrives, and China's startups do the math</title>
+    <link>https://www.robotichina.com/openai-robot-brain-china-startups.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/openai-robot-brain-china-startups.html</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+    <description>GPT-6.3 Astra lifted full-task success on 18 real-robot tasks from 45.6% to 67.8%, and OpenAI's Voyager programme added a real-time robotics API. Chinese founders and media answered in public: what is left for a company that sells the robot brain.</description>
+    <media:content url="https://www.robotichina.com/assets/products/openai-robot-brain.webp" medium="image"/>
+  </item>
   <item>
     <title>China's EDA industry is winning the point tools and losing the flow</title>
     <link>https://www.robotichina.com/china-eda.html</link>
