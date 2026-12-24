@@ -331,9 +331,9 @@ EN_BODY = """
 """
 
 DE_BODY = """
-<p>Dreame Technology baut Saugroboter, Nass-Trocken-Sauger und Akku-Handsauger &mdash; die Kategorie, die iRobot mit dem Roomba definiert hat und die chinesische Marken seither übernommen haben. Gegründet 2017 in Suzhou von Yu Hao, einem Luftfahrtingenieur der Tsinghua-Universität, wuchs das Unternehmen aus Xiaomis Ökosystem von Partnerherstellern heraus und verkauft heute in über 120 Ländern über mehr als 10.000 stationäre Handelspunkte außerhalb Chinas. Rund 80% des Umsatzes kommen aus dem Ausland.</p>
+<p>Dreame Technology baut Saugroboter, Nass-Trocken-Sauger und Akku-Handsauger &mdash; die Kategorie, die iRobot mit dem Roomba definiert hat und die chinesische Marken seither übernommen haben. 2017 in Suzhou von Yu Hao gegründet, einem Luftfahrtingenieur der Tsinghua-Universität, wuchs die Firma aus Xiaomis Ökosystem der Partnerhersteller heraus und verkauft heute in über 120 Ländern, mit mehr als 10.000 stationären Handelspunkten außerhalb Chinas. Rund 80% des Umsatzes kommen aus dem Ausland.</p>
 
-<p>In den Zahlen war das Unternehmen erfolgreich. IDC zählte 2025 weltweit 32,7 Millionen ausgelieferte Reinigungsroboter, ein Plus von 20,1%. Dreame lieferte davon 3,4 Millionen: 10,5% Marktanteil, plus 101,9% zum Vorjahr, Rang drei hinter Roborock und Ecovacs. In den ersten neun Monaten 2026 waren es 4,2 Millionen Einheiten, plus 82,8%, 19,4% Anteil und Rang zwei. In Europa ist Dreame inzwischen bei Stückzahlen und Umsatz die Nummer eins.</p>
+<p>In den Zahlen war das Unternehmen erfolgreich: 3,4 Millionen ausgelieferte Reinigungsroboter 2025 (10,5% Weltmarktanteil, Platz drei), 4,2 Millionen in den ersten neun Monaten 2026 (19,4%, Platz zwei), in Europa Nummer eins bei Stückzahlen und Umsatz.</p>
 
 <div class="table-wrap">
 <table class="spec-table">
@@ -354,13 +354,13 @@ DE_BODY = """
 
 <h2>Die Regale waren nie das Problem</h2>
 
-<p>Das Auslandsgeschäft ist nicht nur größer, es ist deutlich profitabler. Nach Wareneinsatz und Vertriebskosten bleiben Dreame im Ausland von 100 Yuan Umsatz im Reinigungsgeschäft knapp 30 Yuan, in China etwa 2 Yuan; auf das Ausland entfallen fast 90% des Warengewinns. Deshalb trafen die Sparmaßnahmen vor allem das Inland: Die eigenen Ladengeschäfte wurden fast alle geschlossen, das ausgelagerte Verkaufspersonal entlassen.</p>
+<p>Das Auslandsgeschäft ist nicht nur größer, es ist deutlich profitabler: Von 100 Yuan Umsatz bleiben nach Wareneinsatz und Vertriebskosten im Ausland knapp 30 Yuan, in China etwa 2. Fast 90% des Warengewinns entfallen auf das Ausland &mdash; deshalb trafen die Sparmaßnahmen zuerst das Inland, wo fast alle eigenen Läden schlossen und das ausgelagerte Verkaufspersonal ging.</p>
 
-<p>Im dritten Quartal treffen die beiden Geschichten aufeinander. Die Auslieferungen fielen von 1,672 Millionen Einheiten im Q2 auf 969.000, ein Minus von rund 42% zum Vorquartal, der Anteil sank von 21,2% auf 14,3%, während Roborock 27,2% und Ecovacs 17,8% erreichten. Die Verbraucher haben im Herbst 2026 nicht aufgehört, Saugroboter zu kaufen. Eine Fabrik bekam keine Bauteile.</p>
+<p>Im dritten Quartal treffen die beiden Geschichten aufeinander: Die Auslieferungen fielen von 1,672 Millionen Einheiten auf 969.000, der Anteil von 21,2% auf 14,3%, während Roborock 27,2% und Ecovacs 17,8% erreichten. Die Verbraucher haben im Herbst 2026 nicht aufgehört, Saugroboter zu kaufen. Eine Fabrik bekam keine Bauteile.</p>
 
-<p>Deshalb greift die gängige Erklärung &mdash; die Überdehnung habe das Kerngeschäft ruiniert &mdash; nur zur Hälfte. Das Kerngeschäft war gesund. Sein Geld floss woandershin.</p>
+<p>Die gängige Erklärung &mdash; Überdehnung habe das Kerngeschäft ruiniert &mdash; greift deshalb nur zur Hälfte. Das Kerngeschäft war gesund. Sein Geld floss woandershin.</p>
 
-<p>Zum selben Jahr kursieren zwei Versionen der Bilanz, und die Lücke ist wichtiger als jede der beiden Zahlen. Auf der Jahresfeier am 4. Februar, inszeniert wie ein Stadionkonzert in Suzhou, verkündete das Unternehmen für 2025 einen Umsatz von über 40 Mrd. Yuan (rund 5,6 Mrd. Dollar) und 3 Mrd. Yuan Nettogewinn, bei sechs Jahren in Folge mit mehr als 100% Wachstum. Unternehmensnahe Personen nannten chinesischen Medien eine andere Reihe: rund 8 Mrd. Yuan Umsatz 2023, 14 Mrd. 2024, über 20 Mrd. 2025, der Gewinn von etwa 400 Mio. auf knapp 2 Mrd. Yuan.</p>
+<p>Zum selben Jahr kursieren zwei Versionen der Bilanz. Auf der Jahresfeier am 4. Februar verkündete das Unternehmen für 2025 über 40 Mrd. Yuan Umsatz und 3 Mrd. Yuan Nettogewinn. Unternehmensnahe Personen nannten chinesischen Medien andere Zahlen: rund 8 Mrd. Yuan 2023, 14 Mrd. 2024, über 20 Mrd. 2025.</p>
 
 <div class="table-wrap">
 <table class="spec-table">
@@ -375,31 +375,25 @@ DE_BODY = """
 </table>
 </div>
 
-<p>Ein Faktor zwei ist keine Rundungsdifferenz, weil er den Preis setzt. Gegen die rund 5 Mrd. Yuan Pre-Money-Bewertung, die JD.com im Dezember akzeptierte, ergibt ein Umsatz von 40 Mrd. Yuan ein Kurs-Umsatz-Verhältnis von 0,125, bei 20 Mrd. Yuan von 0,25. Für ein Unternehmen mit zweistelliger Nettomarge und Führungsposition in Europa sind beide Werte außergewöhnlich niedrig.</p>
-
-<p>Der Markt zweifelte nicht an den Produkten. Er zweifelte an den Zahlen.</p>
+<p>Ein Faktor zwei ist keine Rundungsdifferenz, weil er den Preis setzt: Gegen die 5 Mrd. Yuan Pre-Money-Bewertung, die JD.com im Dezember akzeptierte, ergibt ein Umsatz von 40 Mrd. Yuan ein Kurs-Umsatz-Verhältnis von 0,125, bei 20 Mrd. Yuan von 0,25. Für ein Unternehmen mit zweistelliger Nettomarge und Führungsposition in Europa sind beide Werte außergewöhnlich niedrig. Der Markt zweifelte nicht an den Produkten, sondern an den Zahlen.</p>
 
 <h2>Woher das Geld kam: 200 Start-ups und eine Landkarte der Stadtverwaltungen</h2>
 
-<p>Um den Preis von 700 Mio. Dollar zu verstehen, muss man verstehen, wie der von 10 Mrd. Dollar entstand.</p>
+<p>2025 kündigte Dreame ein &bdquo;grenzenloses&ldquo; Ökosystem an, unter einer Parole von Mensch, Auto, Haus, Himmel und Chip. Bis Mai 2026 entstanden 15 Inkubatoren und über 200 Geschäftseinheiten, von Saugrobotern über Smartphones, Autos und eVTOL-Fluggeräte bis zu Cafés und Hotpot-Restaurants. Yus Formulierung: Jede Einheit messe sich an einem eigenen börsennotierten Unternehmen. Im Handelsregister stehen 196 verbundene Gesellschaften, im April sprach er von 50.000 Beschäftigten einschließlich Fabrikpersonal.</p>
 
-<p>2025 kündigte Dreame an, ein &bdquo;grenzenloses&ldquo; Ökosystem zu werden, unter einer Parole von Mensch, Auto, Haus, Himmel und Chip. Bis Mai 2026 entstanden 15 Inkubatoren und mehr als 200 Geschäftseinheiten, gruppiert in zehn nummerierten Inkubatorhäusern, mit Saugrobotern, Mährobotern, Beckenreinigern, Großgeräten, Smartphones, Autos, eVTOL-Fluggeräten, Smart Rings, 3D-Druckern, Designspielzeug, Cafés, Milchteeketten und Hotpot-Restaurants. Yus Formulierung: Jede Einheit messe sich an einem eigenen börsennotierten Unternehmen. Im Handelsregister stehen 196 verbundene Gesellschaften unter seiner Kontrolle; im April sprach er von 50.000 Beschäftigten einschließlich Fabrikpersonal.</p>
+<p>Jede Einheit war eine eigene Rechtsperson mit eigenen Büchern &mdash; offiziell zur Risikoabschottung, praktisch auch ein eigener Finanzierungstitel.</p>
 
-<p>Jede Einheit war eine eigene Rechtsperson mit eigenen Büchern. Der erklärte Zweck war Risikoabschottung, damit eine gescheiterte Einheit nicht auf die Mutter durchschlägt. Der praktische Effekt war, dass jede Einheit auch ein eigener Finanzierungstitel war.</p>
+<p>Das Geld kam über Sky Workshop Capital, die konzerneigene Investmentplattform: 67 Fonds mit 41,6 Mrd. Yuan im März 2026; eine engere Zählung von Jiemian fand 24 Fonds mit 25,06 Mrd. Yuan Stammkapital und 31 staatliche Limited Partner. Frühe Deals wurden 50:50 mit einer Stadt geteilt; nachdem zwei Städte 20:80 akzeptiert hatten, verlangte Dreame überall dieselben Bedingungen &mdash; Regierung 80%, Dreame 20%, volle Investitionsentscheidung bei Dreame.</p>
 
-<p>Das Geld kam über Sky Workshop Capital, die konzerneigene Investmentplattform, ursprünglich Zhuichuang Ventures. Im März 2026 verwaltete sie 67 Fonds mit zusammen 41,6 Mrd. Yuan; eine engere Zählung von Jiemian fand 24 Fonds mit 25,06 Mrd. Yuan Stammkapital, 31 staatliche Limited Partner und rund 60% öffentliches Kapital. Frühe Deals wurden 50:50 mit einer Stadt geteilt. Nachdem zwei Städte 20:80 akzeptiert hatten, verlangte Dreame von jeder Stadt dieselben Bedingungen: Die Regierung trägt 80%, Dreame 20% &mdash; und behält als General Partner die volle Investitionsentscheidung. Yu hat öffentlich gesagt, von über 20 Mrd. Yuan eingeworbenen Mitteln seien 20% eigenes Geld und 80% Geld lokaler Regierungen.</p>
+<p>Das sind keine Wagniskapitalfonds im Silicon-Valley-Sinn, sondern Guidance Funds: Vehikel, mit denen chinesische Stadt- und Bezirksregierungen Industrie und Arbeitsplätze anlocken, meist indem sie Eigenkapital an einem Unternehmen halten, das vor Ort ein Werk baut. Der Pitch lautet: Kapital hinein, Fabrik heraus. Dreame spielte das in Nanjing, Xiamen, Suzhou, Shaoxing, Hangzhou, Jiaxing, Taizhou, Ningbo, Chengdu, Wuhan und einem Dutzend weiterer Städte; in Hangzhou entsteht für 5 Mrd. Yuan ein Campus, fertig 2028.</p>
 
-<p>Für Leser außerhalb Chinas braucht dieser Punkt eine Übersetzung. Das sind keine Wagniskapitalfonds im Silicon-Valley-Sinn. Es sind Guidance Funds: Vehikel, mit denen chinesische Stadt- und Bezirksregierungen Industrie, Arbeitsplätze und Steuerbasis anlocken, meist indem sie Eigenkapital an einem Unternehmen halten, das vor Ort ein Werk baut. Der Pitch an eine Stadt ist einfach: Kapital hinein, Fabrik heraus. Dreame spielte das in Nanjing, Xiamen, Suzhou, Shaoxing, Hangzhou, Jiaxing, Taizhou, Lishui, Ningbo, Chengdu, Yibin, Dazhou, Wuhan, Qianjiang, Jiaozuo und Zaozhuang. Allein Shaoxing zielte auf über 12 Mrd. Yuan. Im Hangzhouer Qingshanhu Science City entsteht für 5 Mrd. Yuan ein Campus mit 175 Mu, fertig 2028, projiziert auf über 6 Mrd. Yuan Jahresproduktion.</p>
+<p>Ein Yuan eigenes Geld zog vier Yuan öffentliches nach, die zu Stammkapital einer Einheit wurden und Forschung, Vertrieb, Werbung und Messestände finanzierten &mdash; und die nächste Geschichte, die die nächste Runde hob.</p>
 
-<p>Die Maschine ist elegant, solange sie läuft: Ein Yuan eigenes Geld zieht vier Yuan öffentliches Geld nach, das wird Stammkapital einer Einheit, das finanziert Forschung, Vertriebsaufbau, Werbung und Messestände, das erzeugt eine größere Geschichte, die die nächste Runde hebt.</p>
-
-<p>Es gab aber einen zweiten Finanzierungskanal, der in keinem dieser Fondsdokumente auftaucht: Zahlungsziele gegenüber Lieferanten. Zweihundert Einheiten, die gleichzeitig bestellen und ihre Verbindlichkeiten strecken, verwandeln Tausende Zulieferer in ungesicherte, zinsfreie Kreditgeber. Dieser Kanal braucht keine Due Diligence, keine Offenlegung, keine Bewertung. Er braucht nur den Glauben, dass die nächste Lieferung bezahlt wird.</p>
-
-<p>Seine einzige Kostenposition ist der Tag, an dem niemand mehr daran glaubt.</p>
+<p>Der zweite Finanzierungskanal steht in keinem Fondsdokument: Zahlungsziele gegenüber Lieferanten. Zweihundert Einheiten, die parallel bestellen und Verbindlichkeiten strecken, verwandeln Tausende Zulieferer in ungesicherte, zinsfreie Kreditgeber &mdash; ohne Due Diligence, Offenlegung oder Bewertung, nur mit dem Glauben, dass die nächste Lieferung bezahlt wird.</p>
 
 <h2>Der Bruch kam im Juni</h2>
 
-<p>Legt man die Chronologie offen, verschwindet das Rätsel. Nicht das Geschäft scheiterte zuerst, sondern die Finanzierung.</p>
+<p>Nicht das Geschäft scheiterte zuerst, sondern die Finanzierung.</p>
 
 <div class="table-wrap">
 <table class="spec-table">
@@ -407,78 +401,61 @@ DE_BODY = """
     <tr><th>2026</th><th>Was geschah</th></tr>
   </thead>
   <tbody>
-    <tr><td>4. Feb.</td><td>Jahresfeier im Stadion: über 40 Mrd. Yuan Umsatz, 3 Mrd. Gewinn, Ziele von 100 Mrd. für 2026 und 1 Billion für 2028</td></tr>
-    <tr><td>März</td><td>Bucht eine Halle von 7.378 m&sup2; auf der AWE, Chinas größter Hausgerätemesse; kündigt 2 Millionen Rechen-Satelliten an</td></tr>
-    <tr><td>Ende April</td><td>Startet eine Smartphone-Linie mit Diamantgehäuse im Silicon Valley; greift Xiaohongshu, Chinas Instagram, öffentlich an</td></tr>
-    <tr><td>6.&ndash;12. Mai</td><td>1.469 Beiträge auf vier Plattformen in einer Woche</td></tr>
-    <tr><td>5. Juni</td><td>Weibo-Konto wegen Verstößen gesperrt; am 24. Juni sagt er in Davos, das Konto werde nun vom Unternehmen geführt</td></tr>
-    <tr><td>18. Juni</td><td>Über 200 Einheiten in vier Sparten gebündelt: Smart Home, Außenbereich, Smart Mobility, Embodied AI</td></tr>
-    <tr><td>Juni/Juli</td><td>Versuch einer Runde bei 70 Mrd. Yuan Pre-Money, Mindestticket 350 Mio. Yuan; das Fenster schließt Anfang Juli ohne Abschluss</td></tr>
-    <tr><td>25. Aug.</td><td>Öffentliche Erklärung zur strategischen Fokussierung</td></tr>
-    <tr><td>September</td><td>Serienfertigung des Autos wird eingestellt, Automotive geht in ein Forschungsinstitut über</td></tr>
-    <tr><td>25./26. Nov.</td><td>Der börsennotierte Zulieferer Chongguang Technology klagt auf 16,52 Mio. Yuan offene Rechnungen</td></tr>
-    <tr><td>30. Nov.</td><td>Ein Self-Media-Bericht spricht von zwei Monaten Stillstand; MOVA, die abgespaltene Submarke, kündigt die Schließung ihres Shopping-Apps zum 30. Dezember an</td></tr>
-    <tr><td>1. Dez.</td><td>Dreame bestreitet den Stillstand</td></tr>
-    <tr><td>Anfang bis Mitte Dez.</td><td>Zulieferer versammeln sich vor der Zentrale; das Unternehmen bietet 24 Raten plus Verzicht auf Verzugszinsen, die meisten lehnen ab</td></tr>
-    <tr><td>19. Dez.</td><td>Rückzug von der CES 2027; Roborock übernimmt den Stand</td></tr>
-    <tr><td>22. Dez.</td><td>JD.com kündigt eine Kapitalbeteiligung an</td></tr>
+    <tr><td>4. Feb.</td><td>Jahresfeier im Stadion: über 40 Mrd. Yuan Umsatz, 3 Mrd. Gewinn, Ziele 100 Mrd. (2026) und 1 Billion (2028)</td></tr>
+    <tr><td>März</td><td>7.378 m&sup2; Halle auf der AWE; Ankündigung von 2 Millionen Rechen-Satelliten</td></tr>
+    <tr><td>Ende April</td><td>Smartphone-Linie mit Diamantgehäuse im Silicon Valley; öffentlicher Angriff auf Xiaohongshu</td></tr>
+    <tr><td>5. Juni</td><td>Weibo-Konto gesperrt</td></tr>
+    <tr><td>18. Juni</td><td>Über 200 Einheiten in vier Sparten gebündelt</td></tr>
+    <tr><td>Juni/Juli</td><td>Runde bei 70 Mrd. Yuan Pre-Money, Mindestticket 350 Mio.; Fenster schließt ohne Abschluss</td></tr>
+    <tr><td>September</td><td>Serienfertigung des Autos eingestellt</td></tr>
+    <tr><td>25./26. Nov.</td><td>Zulieferer Chongguang Technology klagt auf 16,52 Mio. Yuan</td></tr>
+    <tr><td>30. Nov.</td><td>&bdquo;Zwei Monate Stillstand&ldquo; in einem Self-Media-Bericht; MOVA-App endet zum 30. Dezember</td></tr>
+    <tr><td>Anfang Dez.</td><td>Zulieferer versammeln sich vor der Zentrale; 24 Raten plus Verzichtsvereinbarung, die meisten lehnen ab</td></tr>
+    <tr><td>19. Dez.</td><td>Rückzug von der CES 2027, Stand geht an Roborock</td></tr>
+    <tr><td>22. Dez.</td><td>JD.com kündigt Kapitalbeteiligung an</td></tr>
   </tbody>
 </table>
 </div>
 
-<p>Die Social-Media-Sperre war nicht die Ursache, sie war der Rauch. Der Bruch war jene Runde über 70 Mrd. Yuan &mdash; eine Bewertung und ein Mindestticket, die den Käuferkreis auf strategische Fonds nationaler Ebene verengten. Sie kam nicht zustande.</p>
+<p>Der Bruch war jene Runde über 70 Mrd. Yuan: eine Bewertung und ein Mindestticket, die den Käuferkreis auf strategische Fonds nationaler Ebene verengten. Sie kam nicht zustande. Alles danach war Liquiditätsmanagement &mdash; Produktion stoppen, Teile ausgehen, 42% des Quartalsabsatzes verlieren, Forderungen verlieren, dringender Geld brauchen.</p>
 
-<p>Alles danach war Liquiditätsmanagement. Produktion stoppen, Teile ausgehen, 42% des Quartalsabsatzes verlieren, die Forderungen verlieren, die den nächsten Produktionslauf finanzieren, dringender Geld brauchen &mdash; und dann jede andere Art von Vermögenswert verkaufen. Die eigenen Läden schlossen, das ausgelagerte Verkaufspersonal wurde entlassen, seit Oktober blieben über 3 Mio. Yuan Löhne und Abfindungen offen; laut den Vereinbarungen sollten manche dieser Beschäftigten erst am 31. Dezember 2027 Geld sehen. Die CES wurde aus dem Grund abgesagt, den das Unternehmen nannte: Ein Stand dieser Größe kostet zweistellige Millionenbeträge.</p>
+<p>Die belastbaren Schuldenzahlen: Chongguang Technology stand Ende 2025 weniger als 800.000 Yuan offen, zum 30. September 2026 12,42 Mio. Yuan (nach Abstimmung 12,11 Mio.), mit Zinsen 16,52 Mio. bei Klageerhebung. Gegen die Tochter Dreame Innovation Technology (Suzhou) wurden zwölf gerichtliche Vermögenssperren über zusammen 610 Mio. Yuan eingetragen, bis 21. Dezember kumuliert 57 Einträge gegen 18 Gesellschaften. Eine Sperre ist keine Schuld &mdash; aber sie zeigt, wie viele Gläubiger vor Gericht gezogen sind. Die kursierenden 20 Mrd. Yuan Lieferantenschulden bestreitet Dreame; auf Konzernebene wird nicht abgestimmt, deshalb kennt niemand außerhalb des Hauses die Summe.</p>
 
-<p>Die belastbaren Schuldenzahlen sind diese. Chongguang Technology stand Ende 2025 weniger als 800.000 Yuan offen; zum 30. September 2026 waren es 12,42 Mio. Yuan, nach Abstimmung 12,11 Mio.; mit Zinsen 16,52 Mio. Yuan bei Klageerhebung im November. Separat wurden gegen Dreame Innovation Technology (Suzhou), eine hundertprozentige Tochter, zwölf gerichtliche Vermögenssperren über zusammen 610 Mio. Yuan eingetragen; bis zum 21. Dezember waren es kumuliert 57 Einträge gegen 18 Gesellschaften. Eine Sperre ist keine Schuld &mdash; beides wird ständig verwechselt &mdash; aber sie zeigt, wie viele Gläubiger bereits vor Gericht gezogen sind.</p>
+<p>Das aufschlussreichste Dokument ist die Rückzahlungsvereinbarung: 24 Raten, finanziert aus künftiger Finanzierung und Verkaufserlösen, neue Materialien sofort zahlbar &mdash; und ein Verzicht auf alle Verzugszinsen sowie auf Klage, andernfalls darf die Zahlung eingestellt werden. Das ist weniger Zahlungsplan als Kapitalstruktur: Es macht aus einem Gläubiger etwas, das einem nachrangigen Gesellschafter näher steht.</p>
 
-<p>Die kursierenden 20 Mrd. Yuan Lieferantenschulden bestreitet Dreame. Die Struktur erklärt, wie Außenstehende überhaupt auf solche Größenordnungen kommen: 200 Einheiten bestellen parallel, Verbindlichkeiten dienen als Finanzierung, auf Konzernebene wird nicht abgestimmt. Niemand außerhalb des Unternehmens kennt die Summe &mdash; möglicherweise auch manche Zulieferer nicht.</p>
-
-<p>Das aufschlussreichste Dokument der Geschichte ist die Rückzahlungsvereinbarung. Überfällige Verbindlichkeiten in 24 Raten, finanziert aus künftiger Finanzierung und Verkaufserlösen; neue Materialien für die wiederaufgenommene Produktion sofort zahlbar; und beigefügt ein Verzicht, in dem der Lieferant auf alle Verzugszinsen verzichtet und verspricht, nicht zu klagen oder zu schiedsrichten &mdash; andernfalls darf Dreame die Zahlung einstellen. Mehrere Zulieferer lehnten ab und klagten.</p>
-
-<p>Das ist weniger ein Zahlungsplan als eine Kapitalstruktur. Sie verwandelt einen Gläubiger in etwas, das einem nachrangigen Gesellschafter näher steht: Anspruch auf einen ungewissen künftigen Cashflow gegen Verzicht auf heutige Durchsetzung. Sie löst Dreames Prozessrisiko, nicht das Liquiditätsproblem des Lieferanten.</p>
-
-<p>Die zweite Offenlegung liegt am Verbraucherende. Die drei Jahre Garantie stehen noch auf der Website. Die Ersatzteile nicht. Auf Black Cat Complaints, einer chinesischen Verbraucherbeschwerdeplattform ungefähr in der Rolle der BBB, gleichen sich die Einträge vom 23. und 24. Dezember: ein Frischwassertank für einen Nasssauger, am 5. Dezember zugesagt, am 19. Dezember als &bdquo;auf Lager, Versand läuft&ldquo; beschrieben, am 23. Dezember immer noch nicht versandt; ein Saugroboter am 14. November zur Reparatur gegeben, Rückgabe in 7 bis 10 Tagen zugesagt, dann auf unbestimmte Zeit &bdquo;keine Teile verfügbar&ldquo;; ein Kunde, der die Reparatur abbrechen und das Gerät zurückhaben will, erhält die Auskunft, es sei &bdquo;in Bearbeitung&ldquo;.</p>
-
-<p>Der Kundendienst ist die einzige Stelle in diesem Geschäft, an der ein Kunde ein zweites Mal kommt. Zulieferer lassen sich in Raten bezahlen, Beschäftigte können bis 2027 warten, aber ein Saugroboter, der nicht repariert werden kann, schickt seinen Besitzer direkt zu Roborock oder Ecovacs &mdash; ein Verlust, der auf keiner Bilanz erscheint.</p>
-
-<p>Am 23. Dezember erklärte das Unternehmen, es bereite den Neustart der Kernproduktion vor. Ein Fabrikmitarbeiter sagte Jiemian am selben Tag, die volle Produktion sei nicht wieder angelaufen: eine Handvoll Leute für Kleinteile, keine Endmontage, alle warteten auf das Investorengeld.</p>
+<p>Die zweite Offenlegung liegt am Verbraucherende. Drei Jahre Garantie stehen noch auf der Website, Ersatzteile nicht. Auf der Beschwerdeplattform Black Cat Complaints gleichen sich die Einträge vom 23. und 24. Dezember: Frischwassertanks, im Dezember zugesagt und nicht versandt; Saugroboter, seit November in Reparatur, mit der Auskunft &bdquo;keine Teile verfügbar&ldquo;. Der Kundendienst ist die einzige Stelle, an der ein Kunde ein zweites Mal kommt &mdash; ein nicht reparierbarer Saugroboter schickt seinen Besitzer zu Roborock oder Ecovacs, ein Verlust, der auf keiner Bilanz erscheint.</p>
 
 <h2>Was JD.com tatsächlich kauft</h2>
 
-<p>Am Abend des 22. Dezember veröffentlichte JD.com &mdash; Chinas zweitgrößte E-Commerce-Gruppe und das nächste lokale Pendant zu Amazon &mdash; eine Erklärung mit dem Titel &bdquo;Zur Unterstützung der Sanierung von Dreame Technology&ldquo;. Drei Stunden später teilte Yu sie, dankte &bdquo;Richard Liu und JD.com für das Vertrauen in Dreames schwierigster Stunde&ldquo; und erklärte, er habe seine eigenen Geschäftsentscheidungen und seinen Führungsstil gründlich überdacht.</p>
+<p>Am Abend des 22. Dezember veröffentlichte JD.com &mdash; Chinas zweitgrößte E-Commerce-Gruppe, das nächste lokale Pendant zu Amazon &mdash; eine Erklärung zur &bdquo;Unterstützung der Sanierung von Dreame&ldquo;. Drei Stunden später teilte Yu sie und schrieb, er habe seine Geschäftsentscheidungen und seinen Führungsstil gründlich überdacht.</p>
 
-<p>Die Struktur ist wichtiger als die Erklärung. Laut LatePost unter Berufung auf Verhandlungskreise investiert JD.com 2 bis 3 Mrd. Yuan bei einer Pre-Money-Bewertung von rund 5 Mrd. Yuan; der Term Sheet ist unterzeichnet, die Due Diligence abgeschlossen, Höhe, Bewertung und Anteil noch in Verhandlung; ein Teil des Geldes kommt als Wandelanleihe, ein Teil als Rabattkauf von Dreame-Beständen; eine erste Wandel-Tranche sollte vor dem 31. Dezember fließen, um die Wiederbevorratung zu finanzieren; JD.com hatte bereits rund 600 Mio. Yuan Bestand mit Rabatt gekauft; JD.com führt, ein nicht-strategischer Investor soll folgen, Dreame versucht insgesamt 5 Mrd. Yuan aufzunehmen. Lanjing nannte eher 2 Mrd. Yuan, über einen Mittelsmann direkt mit Liu Qiangdong vereinbart und etwa zwei Wochen zuvor fixiert.</p>
+<p>Laut LatePost investiert JD.com 2 bis 3 Mrd. Yuan bei rund 5 Mrd. Yuan Pre-Money; der Term Sheet ist unterzeichnet, die Due Diligence abgeschlossen. Ein Teil kommt als Wandelanleihe, ein Teil als Rabattkauf von Beständen (bereits rund 600 Mio. Yuan gekauft); eine erste Wandel-Tranche sollte vor dem 31. Dezember fließen. Das Geld ist zweckgebunden für Lieferkette und Kerngeschäft. Wird die Börsennotierung oder Betriebsziele verfehlt, kann JD.com Rückzahlung, Wandlung oder vorrangige Verwertung verlangen &mdash; bei dieser Größe könnte Yu die Kontrolle verlieren und als Vorsitzender für Produkt und Langfriststrategie zurückbleiben, während ein professionelles Management das Tagesgeschäft führt.</p>
 
-<p>Die Auflagen sind eng. Das Geld ist zweckgebunden für Lieferkette und Kerngeschäft und darf weder andere Einheiten noch Altlasten stopfen. Gelingt es Dreame nicht, innerhalb des vereinbarten Fensters an die Börse zu gehen oder Betriebsziele zu erreichen, kann JD.com Rückzahlung, Wandlung oder vorrangige Verwertung bestimmter Vermögenswerte verlangen. Yus Rolle ist offen: Diskutiert wird, ihn als Vorsitzenden für Produkt und Langfriststrategie zu behalten, während ein professionelles Management das Tagesgeschäft führt &mdash; und bei dieser Deal-Größe könnte er bei Auslösung der Wandlungsbedingungen die Kontrolle über seine eigene Firma verlieren.</p>
+<p>Das ist keine Rettung, sondern eine Restrukturierung mit Abschlag; JD.com sagt es selbst: &bdquo;Dieses Geld ist keine Wohltätigkeit. Es ist eine Entscheidung mit Bedingungen.&ldquo; Gekauft werden 34% Stückzahlanteil in Europa, Vertrieb in 120 Ländern und eine Marke, deren Fulfillment-Bedarf zur Auslandslogistik von JD.com passt. 5 Mrd. Yuan Pre-Money entsprechen etwa einem Monatsumsatz.</p>
 
-<p>Das ist keine Rettung, sondern eine Restrukturierung mit Abschlag &mdash; und JD.com sagt es selbst: &bdquo;Dieses Geld ist keine Wohltätigkeit. Es ist eine Entscheidung mit Bedingungen.&ldquo; Gekauft werden 34% Stückzahlanteil in Europa, Vertrieb in 120 Ländern, mehr als 10.000 stationäre Punkte im Ausland und eine Marke, deren Fulfillment-Bedarf zu JD.coms eigener Auslandslager- und Cross-Border-Logistik passt. Eine Pre-Money-Bewertung von 5 Mrd. Yuan entspricht etwa einem Monatsumsatz.</p>
+<p>Binnen zwölf Monaten lief die Bewertung von rund 10 Mrd. Yuan (Rückkäufe 2023/24) auf 70 Mrd. im Juni und 5 Mrd. im Dezember &mdash; ein Minus von 93%.</p>
 
-<p>Binnen zwölf Monaten lief die Bewertung von rund 10 Mrd. Yuan &mdash; der Spanne, zu der Dreame 2023 und 2024 Anteile von Investoren zurückkaufte &mdash; auf 70 Mrd. im Juni und 5 Mrd. im Dezember. Ein Minus von 93%.</p>
+<p>Drei Dinge sind überprüfbar. Erstens, ob das Geld ankommt und die Linie startet: Wandel-Tranche bis 31. Dezember, Endmontage, Sofortzahlung für neue Materialien. Ein Neustart Anfang Dezember scheiterte genau daran. Zweitens, ob Europa hält: 42% weniger Auslieferungen zum Vorquartal, und der CES-Stand bei Roborock ist ein öffentlicher Abschlag auf das Vertrauen des Handels. Drittens, ob sich die Governance ändert: ob die Zahlungsbefugnis der Einheiten in der Zentrale zusammengeführt wird, ob professionelle Manager kommen und ob Yu vom absoluten Entscheider zum Vorsitzenden wird.</p>
 
-<p>Drei Dinge sind jetzt überprüfbar, und sie entscheiden die Frage schneller als jede Kommentierung. Erstens, ob das Geld ankommt und die Linie startet: die Wandel-Tranche bis 31. Dezember, die Endmontage, und Sofortzahlung für neue Materialien. Ein früherer Neustart Anfang Dezember scheiterte genau daran, weil Dreame den Lieferanten sagte, erwartete Mittel seien nicht eingegangen. Zweitens, ob Europa hält: Die Auslieferungen liegen 42% unter dem Vorquartal, und der Stand auf der CES an Roborock ist ein öffentlicher Abschlag auf das Vertrauen des Handels. Drittens, ob sich die Governance ändert: ob die Zahlungsbefugnis der Einheiten wirklich in der Zentrale zusammengeführt wird, ob professionelle Manager kommen und ob Yu von dem, was seine eigenen Mitarbeiter den absoluten Entscheider nannten, zum Vorsitzenden wird.</p>
+<p>Dreame stirbt wahrscheinlich nicht: Kerngeschäft mit echtem Cashflow, Führung in der profitabelsten Region, echte Technologie bei Hochgeschwindigkeitsmotoren, Navigation und bionischer Mechanik &mdash; genau das, was JD.com ausdrücklich anerkannte. Darin unterscheidet es sich von LeEco, dessen Kerngeschäft nie Geld verdient hat.</p>
 
-<p>Dreame stirbt wahrscheinlich nicht. Es hat ein Kerngeschäft mit echtem Cashflow, die führende Position in seiner profitabelsten Region und echte Technologie bei Hochgeschwindigkeitsmotoren, Navigationsalgorithmen und bionischen Mechanikstrukturen &mdash; genau das, was JD.com in seiner Erklärung ausdrücklich anerkannte. Darin unterscheidet es sich von LeEco, dem Konglomeratszusammenbruch von 2017, mit dem es ständig verglichen wird: LeEcos Kerngeschäft hat nie Geld verdient. Dreames schon.</p>
-
-<p>Aber das Dreame-Universum ist vorbei. Der Weg von 70 Mrd. auf 5 Mrd. Yuan ist der Preis, den der Markt für diesen Rückzug ansetzt.</p>
-
-<p>Und die Lehre lautet nicht &bdquo;nicht diversifizieren&ldquo;, das ist zu weich formuliert. Sie handelt davon, was passiert, wenn Wachstum durch Kapitalaufnahme statt durch Gewinne finanziert wird: Dann werden Zahlungsziele gegenüber Lieferanten zur letzten und am schlechtesten bepreisten Kapitalquelle der Bilanz. Sie brauchen keine Offenlegung, keine Bewertung, keine Unterschrift &mdash; nur den Glauben, dass die nächste Lieferung bezahlt wird. Sie wachsen langsam und brechen schnell. Und wenn sie brechen, stehen am Tor keine Investoren. Dort stehen die Logistikfirma, die Personalagentur und die kleine Werkstatt, die die Teile macht.</p>
+<p>Aber das Dreame-Universum ist vorbei, und der Weg von 70 Mrd. auf 5 Mrd. Yuan ist der Preis dafür. Die Lehre lautet nicht &bdquo;nicht diversifizieren&ldquo;, sondern: Wird Wachstum durch Kapitalaufnahme statt durch Gewinne finanziert, werden Lieferantenzahlungsziele zur letzten und am schlechtesten bepreisten Kapitalquelle der Bilanz. Sie brauchen keine Offenlegung und keine Unterschrift, nur den Glauben an die nächste Lieferung. Sie wachsen langsam und brechen schnell &mdash; und am Tor stehen dann nicht Investoren, sondern die Logistikfirma, die Personalagentur und die Werkstatt, die die Teile macht.</p>
 
 <h2>Quellen</h2>
 <ul>
-  <li><a href="https://weekly.caixin.com/2026-04-25/102437811.html" target="_blank" rel="noopener">Caixin Weekly, 25. April 2026</a> &mdash; Gründung, Umsatzverlauf, Aktionärsstruktur, Campus Hangzhou, Fondsmodell.</li>
-  <li><a href="https://finance.sina.com.cn/roll/2026-06-07/doc-iniapwhu9900613.shtml" target="_blank" rel="noopener">21st Century Business Herald via Sina, 7. Juni 2026</a> &mdash; 41,6 Mrd. Yuan in 67 Fonds, 20/80-Aufteilung, die 70-Mrd.-Runde mit 350 Mio. Mindestticket.</li>
-  <li><a href="https://m.jiemian.com/article/14475449.html" target="_blank" rel="noopener">Jiemian News, 25. Mai 2026</a> &mdash; 24 Fonds, 25,06 Mrd. Yuan Stammkapital, 31 staatliche LP, Wechsel von 50:50 auf 20:80.</li>
+  <li><a href="https://weekly.caixin.com/2026-04-25/102437811.html" target="_blank" rel="noopener">Caixin Weekly, 25. April 2026</a> &mdash; Gründung, Umsatzverlauf, Aktionärsstruktur, Fondsmodell.</li>
+  <li><a href="https://finance.sina.com.cn/roll/2026-06-07/doc-iniapwhu9900613.shtml" target="_blank" rel="noopener">21st Century Business Herald via Sina, 7. Juni 2026</a> &mdash; 41,6 Mrd. Yuan in 67 Fonds, 20/80-Aufteilung, 70-Mrd.-Runde.</li>
+  <li><a href="https://m.jiemian.com/article/14475449.html" target="_blank" rel="noopener">Jiemian News, 25. Mai 2026</a> &mdash; 24 Fonds, 25,06 Mrd. Yuan, 31 staatliche LP.</li>
   <li><a href="https://eu.36kr.com/zh/p/3797890451840257" target="_blank" rel="noopener">36Kr, 7. Mai 2026</a> &mdash; zehn Inkubatoren, 200 Einheiten, 50.000 Beschäftigte.</li>
-  <li><a href="http://fund.eastmoney.com/a/202612213960315175.html" target="_blank" rel="noopener">Eastmoney, 21. Dezember 2026</a> &mdash; Zahlen der Jahresfeier, AWE-Halle, 1.469 Beiträge, Umbau vom 18. Juni.</li>
-  <li><a href="https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewuys8592837.shtml" target="_blank" rel="noopener">Jiemian via Sina, 21. Dezember 2026</a> &mdash; Lieferantenschlangen, 24-Raten-Plan und Verzicht, Vermögenssperren, Dementis.</li>
-  <li><a href="https://www.jiemian.com/article/15480446.html" target="_blank" rel="noopener">Jiemian News, 23. Dezember 2026</a> &mdash; IDC-Quartalszahlen, Europaanteil, Gewinn je 100 Yuan, Fabrikbericht vom 23. Dezember.</li>
-  <li><a href="https://www.tfcaijing.com/index.php/article/page/414c74597a77632f767a5067424372653332694577773d3d" target="_blank" rel="noopener">Time Finance, 21. Dezember 2026</a> &mdash; CES-Rückzug, Ladenschließungen, 3 Mio. Yuan offene Löhne, Produktionsstopp in Suzhou.</li>
-  <li><a href="https://cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101yj49" target="_blank" rel="noopener">LatePost via Sina, 23. Dezember 2026</a> &mdash; Deal-Konditionen, 5 Mrd. Pre-Money, Wandelanleihen, Covenants, Kontrollrisiko.</li>
-  <li><a href="http://www.ctdsb.net/c1716_202612/2939242.html" target="_blank" rel="noopener">Jimu News, 22. Dezember 2026</a> &mdash; JD.com-Erklärung im Wortlaut, 2-Mrd.-Angabe.</li>
-  <li><a href="https://www.huxiu.com/article/4916001.html" target="_blank" rel="noopener">Huxiu, 23. Dezember 2026</a> &mdash; Forderungsverlauf Chongguang, 57 Sperren, die zwei Umsatzreihen.</li>
-  <li><a href="https://finance.sina.com.cn/stock/relnews/cn/2026-03-09/doc-inhqknrq7040217.shtml" target="_blank" rel="noopener">IDC-Daten via IT Home, 9. März 2026</a> &mdash; weltweite Auslieferungen 2025 und Herstelleranteile.</li>
-  <li><a href="https://www.frandroid.com/marques/3359715_dreame-ecrase-le-marche-europeen-des-aspirateurs-robots-et-talonne-roborock-dans-le-monde" target="_blank" rel="noopener">Frandroid, 10. Dezember 2026</a> &mdash; Europaanteil nach Stück und Wert, Vergleich mit Roborock.</li>
+  <li><a href="http://fund.eastmoney.com/a/202612213960315175.html" target="_blank" rel="noopener">Eastmoney, 21. Dezember 2026</a> &mdash; Zahlen der Jahresfeier, AWE-Halle, Umbau vom 18. Juni.</li>
+  <li><a href="https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewuys8592837.shtml" target="_blank" rel="noopener">Jiemian via Sina, 21. Dezember 2026</a> &mdash; Lieferantenschlangen, 24-Raten-Plan, Vermögenssperren.</li>
+  <li><a href="https://www.jiemian.com/article/15480446.html" target="_blank" rel="noopener">Jiemian News, 23. Dezember 2026</a> &mdash; IDC-Quartalszahlen, Europaanteil, Fabrikbericht.</li>
+  <li><a href="https://www.tfcaijing.com/index.php/article/page/414c74597a77632f767a5067424372653332694577773d3d" target="_blank" rel="noopener">Time Finance, 21. Dezember 2026</a> &mdash; CES-Rückzug, Ladenschließungen, offene Löhne.</li>
+  <li><a href="https://cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101yj49" target="_blank" rel="noopener">LatePost via Sina, 23. Dezember 2026</a> &mdash; Deal-Konditionen, Covenants, Kontrollrisiko.</li>
+  <li><a href="http://www.ctdsb.net/c1716_202612/2939242.html" target="_blank" rel="noopener">Jimu News, 22. Dezember 2026</a> &mdash; JD.com-Erklärung im Wortlaut.</li>
+  <li><a href="https://www.huxiu.com/article/4916001.html" target="_blank" rel="noopener">Huxiu, 23. Dezember 2026</a> &mdash; Forderungsverlauf Chongguang, 57 Sperren, zwei Umsatzreihen.</li>
+  <li><a href="https://finance.sina.com.cn/stock/relnews/cn/2026-03-09/doc-inhqknrq7040217.shtml" target="_blank" rel="noopener">IDC-Daten via IT Home, 9. März 2026</a> &mdash; weltweite Auslieferungen 2025.</li>
+  <li><a href="https://www.frandroid.com/marques/3359715_dreame-ecrase-le-marche-europeen-des-aspirateurs-robots-et-talonne-roborock-dans-le-monde" target="_blank" rel="noopener">Frandroid, 10. Dezember 2026</a> &mdash; Europaanteil nach Stück und Wert.</li>
 </ul>
 
 <h2>Verwandte Analysen</h2>
