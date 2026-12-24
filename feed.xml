@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China's robots now build robots. The money didn't follow.</title>
+    <link>https://www.robotichina.com/china-robotics-week-dec-21-24.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-robotics-week-dec-21-24.html</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <description>A Beijing pilot line now finishes a humanoid an hour, assembled by another humanoid, at a rated 5,000 units a year. In the same three days MIR put only 4% of dexterous-hand shipments on an industrial line, November embodied-AI funding fell to a fifth of June's peak, and Lingyi iTech's four assembly bases went into production.</description>
+    <media:content url="https://www.robotichina.com/assets/products/robots-build-robots-beijing.webp" medium="image"/>
+  </item>
   <item>
     <title>OpenAI's robot brain arrives, and China's startups do the math</title>
     <link>https://www.robotichina.com/openai-robot-brain-china-startups.html</link>
