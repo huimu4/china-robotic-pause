@@ -32,12 +32,12 @@ META = {
     "de": {
         "lang": "de",
         "title": "Chinas Roboter bauen jetzt Roboter. Das Geld folgt nicht.",
-        "desc": "In Peking montieren Roboter st&uuml;ndlich einen Humanoiden. Im selben Zeitraum fiel die Finanzierung im November auf ein F&uuml;nftel des Juni-Hochs.",
+        "desc": "In Peking montieren Roboter stündlich einen Humanoiden. Im selben Zeitraum fiel die Finanzierung im November auf ein Fünftel des Juni-Hochs.",
         "h1": "Chinas Roboter bauen jetzt Roboter. Das Geld folgt nicht.",
         "kicker": "Analyse &middot; 24. Dezember 2026",
-        "standfirst": "In Yizhuang verl&auml;sst st&uuml;ndlich ein Humanoider die Pilotlinie, montiert von anderen Humanoiden. Die Zahlen der drei Tage drumherum zeigen in die andere Richtung: weniger Deals, billigere H&auml;nde, und nur 4% der Nachfrage stehen wirklich auf einer Linie.",
-        "alt": "Ein wei&szlig;er humanoider Roboter auf Radbasis montiert Teile an einem zweiten Humanoiden auf einer Fertigungslinie in einer dunklen Fabrik",
-        "caption": "Illustration. Die X-Humanoid-Pilotlinie in Yizhuang f&auml;hrt den Radroboter Tianyi 2.0 gegen Tiangong-3.0-Humanoide, sieben Arbeitsschritte pro Takt.",
+        "standfirst": "In Yizhuang verlässt stündlich ein Humanoider die Pilotlinie, montiert von anderen Humanoiden. Die Zahlen der drei Tage drumherum zeigen in die andere Richtung: weniger Deals, billigere Hände, und nur 4% der Nachfrage stehen wirklich auf einer Linie.",
+        "alt": "Ein weißer humanoider Roboter auf Radbasis montiert Teile an einem zweiten Humanoiden auf einer Fertigungslinie in einer dunklen Fabrik",
+        "caption": "Illustration. Die X-Humanoid-Pilotlinie in Yizhuang fährt den Radroboter Tianyi 2.0 gegen Tiangong-3.0-Humanoide, sieben Arbeitsschritte pro Takt.",
     },
     "ko": {
         "lang": "ko",
