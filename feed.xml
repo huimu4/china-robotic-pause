@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 24 Dec 2026 11:30:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 11:40:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>DeepSeek bought a robot stack in 90 days. Then it posted job ads</title>
+    <link>https://www.robotichina.com/deepseek-embodied-ai-bet.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/deepseek-embodied-ai-bet.html</guid>
+    <pubDate>Fri, 25 Dec 2026 11:40:00 +0000</pubDate>
+    <description>DeepSeek paid about RMB 141m for 933,399 Unitree shares in the August IPO placement, agreed to lead a tens-of-millions-dollar seed at Winverse AI at about $400m post-money, and joined Grid Robotics' first round. On December 1 it posted roles covering embodied data, simulation and robot motion control; headhunters say body-level positions are open too. What the three positions cover, and what would count as proof.</description>
+    <media:content url="https://www.robotichina.com/assets/products/deepseek-embodied.webp" medium="image"/>
+  </item>
   <item>
     <title>Dreame went from $10bn to $700m in six months</title>
     <link>https://www.robotichina.com/dreame-expansion-crisis.html</link>
