@@ -22,6 +22,7 @@ META = {
     "en": {
         "lang": "en",
         "title": "China's surgical robots won the tender. The margin is still in the consumable",
+        "seo_title": "China's surgical robots won the tender. The margin isn't.",
         "desc": "Beijing wrote a price code for robot surgery, provinces cut machine prices by a quarter, and domestic brands took 63% of laparoscopic awards. The annuity behind the install base is still missing.",
         "h1": "China's surgical robots won the tender. The margin is still in the consumable",
         "kicker": "Analysis &middot; December 27, 2026",
@@ -33,6 +34,7 @@ META = {
     "de": {
         "lang": "de",
         "title": "Chinas Operationsroboter gewinnen die Ausschreibung &ndash; die Marge bleibt beim Verbrauchsmaterial",
+        "seo_title": "Chinas Roboterchirurgie: gewonnen, nicht verdient",
         "desc": "Peking schreibt eine Geb&uuml;hrenposition f&uuml;r Roboterchirurgie, die Provinzen dr&uuml;cken den Ger&auml;tepreis um ein Viertel, chinesische Marken holen 63% der Laparoskopie-Zuschl&auml;ge. Die Rente hinter dem installierten Bestand fehlt weiter.",
         "h1": "Chinas Operationsroboter gewinnen die Ausschreibung &ndash; die Marge bleibt beim Verbrauchsmaterial",
         "kicker": "Analyse &middot; 27. Dezember 2026",
@@ -57,13 +59,14 @@ META = {
 
 def head_block(m, url, img_url):
     sub = "" if m["lang"] == "en" else (m["lang"] + "/")
+    seo = m.get("seo_title") or m["title"]
     return f"""<!DOCTYPE html>
 <html lang="{m['lang']}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-  <title>{m['title']}</title>
+  <title>{seo}</title>
   <meta name="description" content="{m['desc']}">
   <link rel="canonical" href="{url}">
   <link rel="alternate" type="application/rss+xml" title="China Robotics Insider — Insights" href="https://www.robotichina.com/feed.xml">
@@ -79,7 +82,7 @@ def head_block(m, url, img_url):
   <meta property="article:published_time" content="{DATE}">
   <meta property="og:image" content="{img_url}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{m['title']}">
+  <meta name="twitter:title" content="{seo}">
   <meta name="twitter:description" content="{m['desc']}">
   <meta name="twitter:image" content="{img_url}">
   <link rel="stylesheet" href="{'css/style.css' if m['lang']=='en' else '../css/style.css'}">
