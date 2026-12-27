@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 11:40:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 10:20:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China's surgical robots won the tender. The margin is still in the consumable</title>
+    <link>https://www.robotichina.com/china-surgical-robots-price-war.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-surgical-robots-price-war.html</guid>
+    <pubDate>Sun, 27 Dec 2026 10:20:00 +0000</pubDate>
+    <description>A January national fee catalogue gave robot-assisted surgery 37 priced items; July rules put laparoscopic systems into compulsory provincial bulk buying; the permit allocation rose 143.6%. Domestic brands won 63% of first-half laparoscopic awards while the average price fell 25%. What the install base costs to run.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-surgical-robots.webp" medium="image"/>
+  </item>
   <item>
     <title>DeepSeek bought a robot stack in 90 days. Then it posted job ads</title>
     <link>https://www.robotichina.com/deepseek-embodied-ai-bet.html</link>
