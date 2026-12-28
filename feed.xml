@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 27 Dec 2026 10:20:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 03:30:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China built 40,000 humanoids in six months. The invoices are another matter</title>
+    <link>https://www.robotichina.com/china-humanoid-order-book.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-humanoid-order-book.html</guid>
+    <pubDate>Mon, 28 Dec 2026 03:30:00 +0000</pubDate>
+    <description>China produced more than 40,000 humanoids in the first half of 2026 and shipped about 25,000 worldwide. Procurement contracts show the buyers: vocational universities, provincial labs and local state platforms, paying after acceptance and after the treasury releases funds. UBTech's mid-year filing shows the working capital cost: 216 receivable days and 133m yuan of customer prepayments against more than 1bn yuan of orders.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-humanoid-invoices.webp" medium="image"/>
+  </item>
   <item>
     <title>China's surgical robots won the tender. The margin is still in the consumable</title>
     <link>https://www.robotichina.com/china-surgical-robots-price-war.html</link>
