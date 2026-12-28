@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 08:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 16:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China's robot hands are selling in volume. The hand makers may keep the least of it</title>
+    <link>https://www.robotichina.com/china-dexterous-hand-supply-chain.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-dexterous-hand-supply-chain.html</guid>
+    <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+    <description>China's dexterous-hand volume tripled in 2025, but the value splits between OEM in-house take-back and catalogue component suppliers. Unitree's March 2026 STAR response: 3,551 humanoids Jan&ndash;Sep 2026, only 27.2% carrying a hand; in-house ahead of external purchases. GGII counts 19,200 units, up 236.84%; MIR puts research, education and data collection at 74.4% of demand.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-dexterous-hand-supply-chain.webp" medium="image"/>
+  </item>
   <item>
     <title>China's screw plants are built. The grinders still decide the output</title>
     <link>https://www.robotichina.com/china-roller-screw-grinder-bottleneck.html</link>

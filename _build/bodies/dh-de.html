@@ -1,0 +1,126 @@
+<p>In seiner Antwort auf die Börsenzulassung an der STAR-Börse im März 2026 legte Unitree Robotics die 3.551 zwischen Januar und September 2026 ausgelieferten Humanoiden nach dem aufgeschlüsselten Endeffektor dar. Nur 27,2 % trugen eine dexteröse Hand: 445 von externen Zulieferern bezogen (12,53 %) und 521 hausintern gebaut (14,67 %), während 2.585 Roboter &mdash; 72,80 % &mdash; mit einem einfachen Greifer oder ohne Endeffektor das Werk verließen. 2024 lautete die Liste auf 410 Roboter, sieben externe Hände und 53 interne; 2023 gingen alle fünf ohne Hand aus. Die interne Linie hat die externe bereits überholt, und Unitrees Full-Stack-Modell deckt die Hand neben Körper, Gelenken, Energieversorgung und Steuerung mit ab.</p>
+
+<p>Diese Börsenangabe ist die sauberste öffentliche Zahl in einem Markt, der sonst wie ein Boom wirkt: GGII beziffert den Absatz dexteröser Hände 2025 auf rund 19.200 Einheiten, plus 236,84 % gegenüber dem Vorjahr, mit Prognosen von 70.200 für 2026 und mehr als 430.000 bis 2030. Inspire Robots, der Spezialist aus Peking, lieferte 2025 mehr als 10.000 Hände &mdash; über die Hälfte dieser Zahl &mdash; und schloss Ende Dezember 2026 eine Series C3 im mehrhundertmillionen Yuan-Bereich. WUJI Technology bestätigte vertrauliche Gespräche zur Hongkong-Börsenzulassung mit CICC und Goldman Sachs. Das kontraintuitive Moment ist die Wertverteilung: Mit dem Wachstum der Kategorie behalten unabhängige Handhersteller nicht zwangsläufig den größten Anteil. Die Hand wird von zwei Seiten gezogen &mdash; vom OEM, der sie wieder ins Haus holt, und von Komponentenherstellern, die Motoren, Taktilsensoren und Getriebe als Katalogteile verkaufen. Die ganze Hand wird zu einer neu aufgeteilten Lieferkette.</p>
+
+<p>Für Leser, die das Bauteil nicht kennen: Eine dexteröse Hand ist der fünfhmige, vielgelenkige Endeffektor am Armende eines Humanoiden, nicht der zweifingrige Parallelgreifer der meisten Industrieroboter. Ein Freiheitsgrad (DoF) ist ein unabhängig bewegbares Gelenk; Spitzenhände konvergieren auf etwa 20&ndash;22 aktive DoF. Die Antriebsroute verläuft über Seilzug, Koppel oder Direktantrieb, die meisten Konstruktionen von 2026 mischen sie. Die Hand berührt das Werkstück: ein Greifer nimmt und legt ab; eine vielgelenkige Hand schraubt einen Deckel auf, steckt ein Kabel ein oder faltet Verpackung.</p>
+
+<h2>Der Standard kommt vor der Schnittstelle</h2>
+
+<p>Der erste Mechanismus ist institutionell und landete erst im November 2026. Am 16. November 2026 erließ das Ministerium für Industrie und Technik seine Bekanntmachung Nr. 30 von 2026, fünf Humanoid-Standards unter dem TC8-Gremium &mdash; dem Gremium, das Chinas Industrieministerium in der Weise einsetzt, wie ISO- oder ANSI-Gremien Produktklassen standardisieren. Einer ist SJ/T 12357&mdash;2026, die technische Spezifikation für die dexteröse Hand. Sie deckt Aussehen und DoF, Bewegungs- und Sensorfunktion, Greifen und Manipulation, Schnittstellen, elektromagnetische Verträglichkeit, Umweltanpassung und Zuverlässigkeit ab. Als Problem werden uneinheitliche Schnittstellen und geringe Ganzen-Integrations-Effizienz genannt.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>MIIT-Standard 2026</th><th>Code</th><th>Bezug zur Hand</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Dexteröse Hand</td><td>SJ/T 12357&mdash;2026</td><td>Aussehen/DoF, Bewegung, Sensor, Greifen, Schnittstelle, EMC, Umwelt, Zuverlässigkeit; Entwurf, Prüfung, Bewertung, Lieferung</td></tr>
+    <tr><td>Integrated Joint</td><td>SJ/T 12356&mdash;2026</td><td>Rumpf- und Bein-Gelenke; schließt die kleinen Handgelenke ausdrücklich aus</td></tr>
+    <tr><td>Intelligenzgrad; Trainingsfeld; Trainingsdaten</td><td>SJ/T 12355, 12353, 12354</td><td>Stufung L0&ndash;L5, Feldaufbau, Daten-Lebenszyklus; gemeinsamer Kontext für Prüfung und Training</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Der Standard ist eine Voraussetzung für modulare Beschaffung, doch ein Prüfstandards und ein Schnittstellenstandard sind unterschiedliche Dinge. SJ/T 12357 definiert, wie eine Hand gemessen wird, nicht eine universelle Flanschverbindung, einen Stecker oder einen Steuerbus, der die Hand eines Zulieferers in den Arm eines anderen einsetzen lässt. Der zugehörige Gelenkstandard schließt die kleinen Handgelenke bewusst aus, die eigene Antriebsschnittstelle der Hand bleibt damit herstellerspezifisch. Ein Peking-Plan 2026&ndash;2028 setzt Zwischenziele: eine Million Zyklen Nennlast, Kraft-Regelauflösung 0,1 Newton am Fingerspitzen, Stückkosten unter 10.000 Yuan ($1.410 bei 7,1 zum Dollar). Der Standard mag Hände vergleichbar machen; er macht sie noch nicht austauschbar.</p>
+
+<h2>Drei Lager, und OEMs holen die Hand zurück</h2>
+
+<p>Der zweite Mechanismus ist Kapital und Arbeitsteilung. Branchen-Tracker teilen die Lieferkette in drei Archetypen. Unabhängige Integratoren &mdash; Inspire, LinkerBot, PaXini, BrainCo, Xynova &mdash; verkaufen Hände als Kerngeschäft, ohne einen eigenen ganzen Roboter, der sie absorbiert. OEMs &mdash; Unitree, Agibot, UBTECH, Galbot, Fourier, und Tesla im Ausland &mdash; entwerfen die Hand zuerst für die eigene Plattform, bei der Hardware, Daten und Algorithmus sich gegenseitig speisen, mit begrenzter externer Vermarktung. Komponenten-Ausbauer &mdash; Zhaowei, Leadshine, DH Robotics, Inspire aus frühen Mikro-Servo-Zylindern, OYMotion aus Reha-Prothesen &mdash; steigen von einem Präzisionsteil nach oben.</p>
+
+<p>Die OEM-Linie ist wichtiger als die Etiketten. Unitrees Börsenangabe erklärt es: Bevor die eigene fünfhmige Hand existierte, wollten einige Kunden eine, also kaufte es externe Hände; die interne Palette reicht heute vom hochlastigen Dex1-1-Greifer über die leichten Dex2/5 und taktilen Dex3-1, Dex5-1 bis zur 22-DoF Dex5-S nahe menschlicher Größe. In der Liste Januar&ndash;September 2026 steht intern bereits 14,67 % gegen extern 12,53 %; der interne Anteil steigt weiter. Andere Spitzen-OEMs folgen demselben Muster: Die 36Kr-Übersicht listet Tesla Gen3, Unitree Dex5, Agibot Critical Point, Galbot und UBTECH Walker S1 als intern oder tiefgehend kundenspezifisch und warnt, Drittlieferanten gewännen gegen einen OEM, der die Hand in seine Roadmap einziehen kann, selten langfristige Katalogteil-Aufträge.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Spezialist / gelisteter Upstream</th><th>Offen Position 2026</th><th>Lieferstatus</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Inspire Robots (nicht gelistet, Peking)</td><td>Mehr als 10.000 Hände 2025, über Hälfte des Inlands-Tallies; Kunden Unitree, Agibot, Galbot; C3 mehrere hundert Mio. Yuan; C1+C2 mehrere hundert Mio. Februar 2026</td><td>Volumenlieferung; dritte C-Runde unter einem Jahr; Betrag und Bewertung nicht offengelegt</td></tr>
+    <tr><td>WUJI Technology (nicht gelistet, Shenzhen)</td><td>WUJI Hand 2: 20 aktive DoF, unter 600 g; auf NVIDIA Agile ONE SN und Unitree G1; vertrauliche HKEX-Anmeldung, CICC und Goldman Sachs; Hunderte Kunden, mehrere tausend Hände kumuliert bis Oktober 2026</td><td>Finanziert bis A+ Juli 2026 (Monolith, Ant, Meituan Longzhu); IPO-Termin nicht final</td></tr>
+    <tr><td>Forlai New Materials (gelistet)</td><td>Flexible taktile Haut und Datenhandschuhe; 300.000-Satz-Kooperation mit LinkerBot und Casia-Silicon; mehr als 30.000 Sätze bis Ende August 2026 an LinkerBot geliefert</td><td>Elektronikhaut in Chargenlieferung; Handschuhlinie parallel</td></tr>
+    <tr><td>Fiyta / Changkong Gear (gelistet)</td><td>100 % Changkong Gear erworben Juli 2026; Miniatur-Planeten- und Parallelwellen-Getriebe für die Hand aus über 50 Jahren Luftfahrt-Getriebebau</td><td>Robotikteile in Chargenfertigung; Kopf-Kunden-Kooperation aufgebaut</td></tr>
+    <tr><td>Weihong / Hanmu Electronics (gelistete Beteiligung)</td><td>Mikro-Servo und integrierte Gelenkmodule; Hanmu lieferte mehr als 50.000 Hand-Gelenkmotoren im H1 2026; 30.000-Satz-Antriebsmodul-Auftrag eines europäischen Kopf-Kunden im August; 80.000 Monats-Kapazität für 2027 geplant</td><td>Motoren im Volumen; europäischer Auftrag offengelegt; Kapazitätsplan noch nicht gelaufen</td></tr>
+    <tr><td>Lushan New Materials (gelistet)</td><td>Druck-Temperatur-Dualmodus-Elektronikhaut; an Kunden gemustert; geplante 5,0 Mio.-Satz-Jahreslinie</td><td>Musterstadium; Kapazität geplant, nicht gebaut</td></tr>
+    <tr><td>Tonglian Precision (gelistet)</td><td>MIM-Handteile; ausländische Humanoid-Kunden in Validierung und Kleinmuster, plus weitere Teile außerhalb der Hand</td><td>Mustervalidierung; Umsatzbeitrag noch klein</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Die Upstream-Aufteilung zeigt die modulare Logik. Taktilarrays kommen als Hautrollen und Sensormodule; Motoren und Getriebe als Gelenkmodule; Seile und Miniatur-Spindeln liefern Textil- und Spindelhersteller. Der Integrator besitzt die Palmstruktur, Seilführung und Steueralgorithmus, doch seine Komponenten sind zunehmend Katalogteile gelisteter Zulieferer, und sein OEM-Kunde kann dieselben Teile jederzeit intern aufnehmen. Das Venture, das das unabhängige Lager am Leben hält, unterstützt teilweise die Welle aus Forschung, Bildung und Datenerfassung, die MIR mit 74,4 % der Inlands-Handnachfrage 2026 ansetzt, statt einen Wiederholkauf-Markt an der Fabriklin.</p>
+
+<h2>Die Stückliste: zwei Deflationskurven, ein Regal</h2>
+
+<p>Der dritte Mechanismus ist die Kosten, und die Zahlen rechnen nicht, weil sie Messgrößen sind. Die Hand liegt bei etwa 14&ndash;18 % der Körperkosten eines Humanoiden. Morgan Stanley setzt die Hand bei etwa 17,3 % der Tesla-Optimus-Materialrechnung an, rund $8.650&ndash;10.380 pro Hand; eine China-Post-Securities-G1-Zerlegung bei nahe 18 %. Innerhalb der Hand teilen sich vier Module &mdash; Aktuator (Motor, Getriebe, Encoder), Übertragung (Seil, Koppel, Spindel), Sensorik (Tast, Kraft, Position), Steuerung &mdash; auf verschiedene veröffentlichte Prozentsätze auf.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Kostenschicht pro Hand</th><th>Anteil</th><th>Quelle / Hinweis</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Gelenk-Aktuator</td><td>40&ndash;60 %</td><td>M2 Mitu Consultation, zitiert von Guojin; umfasst Motor, Getriebe, Encoder</td></tr>
+    <tr><td>Übertragungssystem</td><td>15&ndash;30 %</td><td>Selbes Tallie; Seile, Koppel, Spindeln</td></tr>
+    <tr><td>Sensorsystem</td><td>10&ndash;15 %</td><td>Selbes Tallie; Tast, Kraft, Position</td></tr>
+    <tr><td>Strukturteile</td><td>8&ndash;15 %</td><td>Selbes Tallie</td></tr>
+    <tr><td>Steuerung</td><td>5&ndash;10 %</td><td>Selbes Tallie</td></tr>
+    <tr><td>Mikro-Motor</td><td>etwa 38 % der Hand-Stückliste</td><td>Caitong Securities; taktile Sensorik über 25 % als zweite Zeile</td></tr>
+    <tr><td>Kernlosmotor</td><td>etwa 41 % der Handkosten</td><td>Herstellerangabe an Sina Finance; ein Direktantrieb-DoF über 1.000 Yuan, eine 22-DoF-Hand kauft sich mit 20.000&ndash;30.000 Yuan vor anderen Teilen ein</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Der Preis ist der Punkt, an dem die beiden Deflationskurven auseinandergehen, und sie zu mischen führt in die Irre. Eine Zheshang-August-Schätzung setzt eine aktuelle Hand-Stückliste nahe 28.000 Yuan ($3.940), mit Ziel 15.000 Yuan bei Reife, mit 12 Kernlosmotoren zu 1.200 Yuan je Stück &mdash; allein 14.400 Yuan. Eine Guojin-Juli-Notiz setzt den aktuellen Handwert bei 45.000&ndash;133.000 Yuan je Stück gegen ein Massenproduktionsziel nahe 9.100 Yuan. Das Regal 2026 spannt sich über rund $380 bis $35.000: ein Inspire RH für $4.500, ein Unitree Dex3-1 für $5.199&ndash;6.000, ein Agibot OmniHand für $5.999&ndash;7.499, ein WUJI Hand 2 für $19.500, ein PaXini DexH13 für $19.800, ein BrainCo Revo 3 Vision für $35.000. Inlands-Offerten reichen vom eHand-6 für 2.999 Yuan und LinkerBot O6 für 6.666 Yuan über Sechs-DoF-Hände für 6.000&ndash;8.000 Yuan bis zum LinkerBot O30 für 59.000 Yuan ohne Tast und 69.000 Yuan mit. Das ausländische obere Ende bleibt apart: eine Shadow Dexterous Hand nahe $100.000 (eine chinesische Tallie listet 1,6&ndash;2,6 Mio. Yuan), eine Sharpa Wave etwa $50.000, eine Wonik nahe $19.000.</p>
+
+<p>Der eigentliche Erschwinglichkeitstest ist die Last auf dem ganzen Roboter. Ein taktiles Paar Unitree Dex5-1P listet mit $47.000 &mdash; 217,6 % eines G1 Basic für $21.600 und 107,1 % eines G1 Edu Standard; ein Paar BrainCo Revo 3 Vision für $70.000 ist 94,7 % des teuersten G1 Edu; ein OmniHand Pro für $19.999 ist 66,7 % des Agibot X2. Bei einem Consumer-Roboter nahe 30.000 Yuan nimmt selbst eine 6.000-Yuan-Hand noch etwa ein Fünftel der Stückliste. Das untere Ende 3.000&ndash;6.000 Yuan sitzt nahe der Kostenlinie; niedriger heißt Verkauf um Marktanteil. Die High-End-Marge hängt davon ab, wie tief das Taktilarray und das Miniatur-Spindel- oder Seil-Know-how intern sind. Dritt-Tallien setzen Inlands-Ausbeute auf 60&ndash;70 % gegen etwa 90 % im Ausland, Nacharbeit rund 30 pro 10.000 inländisch gegen fünf pro 10.000 ausländisch; Mainstream-Fingerspitzen tragen noch unter 200 Taktilzellen, Taktildaten bleiben knapp. Ein Fingerantrieb kostete importiert 200 Yuan, heute 120 Yuan inländisch; eine Taktilzelle über 100.000 Yuan am Importspitzenpunkt verkauft ab 199 Yuan. Komponentendeflation ist real, läuft aber durch die Hand durch, statt beim Integrator zu bleiben.</p>
+
+<p>Drei Größen sind in den nächsten zwei Quartalen verifizierbar:</p>
+
+<ul>
+  <li><strong>Ob der Standard austauschbare Schnittstellen erzeugt.</strong> Beobachten, ob neue Hände einen gemeinsamen Flansch, Stecker und Steuerbus veröffentlichen oder ob SJ/T 12357 ein Prüf- und Bewertungsstandard bleibt, während jeder OEM die eigene Schnittstelle hält. Die Zahl der an einen OEM-Arm qualifizierten Zulieferer nach 2027 zeigt, ob sich modulare Beschaffung geöffnet hat.</li>
+  <li><strong>Die interne versus externe OEM-Aufteilung.</strong> Watch den nächsten Prospectus oder Zerlegung im Unitree-Stil: holt der interne Anteil weiter auf extern, und kehren externe Hände für kostengünstige oder Forschungs-Roboter zurück? Unabhängige Integratoren gewinnen nur dort, wo der OEM die Hand nicht intern einzieht.</li>
+  <li><strong>Preisuntergrenze und High-End-Marge.</strong> Ob 3.000&ndash;6.000-Yuan-Hände über der Kostenlinie halten oder in Loss-Leader-Territorium gleiten, und ob hohe DoF-Märkte die Marge durch selbstentwickelte Taktilarrays und Spindeln oder Seile schützen. Ausbeute und Nacharbeit bei genannten Herstellern sind die verifizierbare Version.</li>
+</ul>
+
+<p>Ein Gegensignal bleibt von der Volumenkurve getrennt: Der 74,4 %-Anteil aus Forschung, Bildung und Sammlung bedeutet, dass die meisten jetzt gekauften Hände einen Roboter trainieren, statt einen Linienarbeiter zu ersetzen; eine zweite Medien-Tallie setzt den 2025-Produktionslinien-Anteil sehr niedrig an, ohne den Originalbericht zur Verifikation, und wird nur als Größenreferenz geführt. Taktildaten und Langzeitzuverlässigkeit sind die offenen Lücken, in keinem Kapazitätsplan angekündigt. Die ehrliche Zusammenfassung für 2026&ndash;2027: Der Handmarkt wächst, doch der Gewinn darin folgt, wer Antrieb, Taktilarray und Schnittstelle besitzt &mdash; zunehmend im eigenen Werk des OEM oder beim gelisteten Komponentenzulieferer, nicht beim eigenständigen Handintegrator.</p>
+
+<h2>Quellen und Methode</h2>
+<ul class="related-links">
+  <li><a href="https://static.sse.com.cn/stock/disclosure/announcement/c/202603/002178_20260320_BLK4.pdf" target="_blank" rel="noopener">Unitree STAR-Markt Anfrageantwort, SSE, März 2026</a> &mdash; Jan&ndash;Sep 2026: 445 extern, 521 intern, 2.585 ohne Hand; Listen 2024/2023.</li>
+  <li><a href="http://m.hibor.com.cn/wap_detail.aspx?id=bcf8574155fc5d553f75fb953c37e57d" target="_blank" rel="noopener">Guojin Securities Hand-Tiefennotiz, 10. Dezember 2026</a> &mdash; Forlai 300.000-Satz-Deal, >30.000 an LinkerBot; Hanmu >50.000 Motoren, europäischer Auftrag; M2-Kostenanteile.</li>
+  <li><a href="https://www.cnenergynews.cn/article/4UQ9mCvtgFd" target="_blank" rel="noopener">China Energy News, 14. Dezember 2026</a> &mdash; MIR Forschung/Bildung plus Datenerfassung 74,4 %; Counterpoint >38.000 Humanoide; Unitree-Hand 27,2 %.</li>
+  <li><a href="https://m.gelonghui.com/p/7784022" target="_blank" rel="noopener">Gelonghui, 17. Dezember 2026</a> &mdash; WUJI vertrauliche HKEX-Anmeldung, CICC und Goldman Sachs; Hand 2 auf Agile ONE SN und G1; Runden; mehrere tausend Hände bis Oktober.</li>
+  <li><a href="https://news.pedaily.cn/202612/573457.shtml" target="_blank" rel="noopener">Investment Community, 20. Dezember 2026</a> &mdash; WUJI-Gründer Pan Yunzhe; Hand 2 unter 600 g, 20 aktive DoF; ICRA 2026; Shenzhen-Kette.</li>
+  <li><a href="https://theroboticsmedia.com/article/inspire-robots-c3-funding-dexterous-hands" target="_blank" rel="noopener">The Robotics Media, 28. Dezember 2026</a> &mdash; Inspire C3 mehrere hundert Mio. Yuan; >10.000 Hände 2025; Kunden Unitree, Agibot, Galbot.</li>
+  <li><a href="http://finance-app.people.cn/n1/2026/1116/c1004-40834224.html" target="_blank" rel="noopener">Volksblatt, 16. November 2026</a> &mdash; GGII 19.200 (+236,84 %), 2026E 70.200, 2030 >430.000; Antrieb 200 auf 120 Yuan; Zelle 100.000 auf 199; Peking-Ziele.</li>
+  <li><a href="http://www.jjckb.cn/20261118/c0c610c8038745d4a94c22eec4ffc9d7/c.html" target="_blank" rel="noopener">Wirtschafts-Information Daily, 18. November 2026</a> &mdash; MIIT 2026 Nr. 30; Codes SJ/T 12353 bis 12357; Hand-Spezifikation Prüfung und Bewertung.</li>
+  <li><a href="https://www.ncsti.gov.cn/kjdt/kjrd/qtrd_kjrd/202611/t20261118_264190.html" target="_blank" rel="noopener">Nationale Wissenschafts- und Technologiezentrale, 18. November 2026</a> &mdash; TC8-Sekretariat; fünf Standards über Fähigkeit, Komponenten, Training.</li>
+  <li><a href="https://www.163.com/dy/article/LC21649G05129QAF.html" target="_blank" rel="noopener">NetEase, 18. November 2026</a> &mdash; SJ/T 12357-Geltungsbereich; SJ/T 12356 Gelenkstandard schließt kleine Handgelenke aus.</li>
+  <li><a href="https://pdf.dfcfw.com/pdf/H3_AP202612191832909033_1.pdf" target="_blank" rel="noopener">Dongfang Securities Hand-Notiz, 19. Dezember 2026</a> &mdash; Tesla 11 bis 22 DoF und Seilpatente; Unitree Dex5-S 22 DoF; Inlands-Routenkarte.</li>
+  <li><a href="http://m.hibor.com.cn/wap_detail.aspx?id=389eeef835949212ad300de78a048996" target="_blank" rel="noopener">Kaiyuan Securities Notiz, 17. Dezember 2026</a> &mdash; Unitree-Liste nach Jahr; Dex1-1 bis Dex5-S; Agibot-Liefertallie differiert nach Broker.</li>
+  <li><a href="https://36kr.com/p/3864146944414980" target="_blank" rel="noopener">36Kr, 22. Juni 2026</a> &mdash; GGII Top-Fünf und drei Lager; Spitzen-OEMs intern oder tief kundenspezifisch.</li>
+  <li><a href="https://robottoday.com/article/china-dexterous-hand-vendors-2026" target="_blank" rel="noopener">RobotToday, 6. September 2026</a> &mdash; MIR-Archetypen: Hand-eigen, Greifer-Ausbau, Reha, OEM-intern, Komponente.</li>
+  <li><a href="https://jinguxun.com/article/news/11244812" target="_blank" rel="noopener">Guojin-Notiz über JinGuxun, 15. Dezember 2026</a> &mdash; Frost &amp; Sullivan 600 Mio. Yuan 2024 auf 22,3 Mrd. 2029, CAGR 106 %; M2-Anteile.</li>
+  <li><a href="https://pdf.dfcfw.com/pdf/H3_AP202612111832623001_1.pdf" target="_blank" rel="noopener">Dongfang Hand-Forschung, 11. Dezember 2026</a> &mdash; Hersteller-Routenmatrix; Aktuator und Übertragung über 55 % der Handkosten.</li>
+  <li><a href="https://houtai.microbell.com/data/a42e4f63bf1645108f9bb16f51e8ddc1.html" target="_blank" rel="noopener">Caitong Securities, 10. Oktober 2026</a> &mdash; Hand etwa 14 % der Körperkosten; Motor 38 % der Stückliste, Tast >25 %; Preisstufen.</li>
+  <li><a href="https://finance.sina.com.cn/jjxw/2026-09-14/doc-inirveaq9298765.shtml" target="_blank" rel="noopener">Sina Finance, 14. September 2026</a> &mdash; MS Optimus-Hand 17,3 %, $8.650&ndash;10.380; G1 nahe 18 %; Kernlos 41 %; Fingerspitzen <200 Zellen.</li>
+  <li><a href="http://ifengweekly.com/detil.php?id=28382" target="_blank" rel="noopener">Phoenix Weekly, 25. Oktober 2026</a> &mdash; Zheshang Stückliste 28.000 auf 15.000; Guojin 45.000&ndash;133.000 auf 9.100; 6-DoF 6.000&ndash;8.000; Omni 14.800.</li>
+  <li><a href="https://www.qbitai.com/2026/08/469213.html" target="_blank" rel="noopener">QbitAI, 10. August 2026</a> &mdash; Sharpa Wave 22 DoF etwa $50.000; Revo3 21 DoF; DoF-Stufen; 10.000&ndash;50.000-Yuan-Band.</li>
+  <li><a href="http://www.fj.chinanews.com.cn/news/2026/2026-07-24/588077.html" target="_blank" rel="noopener">China News Weekly, 24. Juli 2026</a> &mdash; O30 59.000/69.000 Yuan; Shadow 1,6&ndash;2,6 Mio. Yuan; OmniHand 3 Lite vier aktiv plus sieben passiv.</li>
+  <li><a href="https://mnews.dzh.com.cn/wap/esp/imback_vip/ai-article/6b21ea9ed149130840017384/37aa4259b9426b0df92eb895e745aa8628f384a52dbf4b9624e961ebde1e6539.html" target="_blank" rel="noopener">Dazhihui, 16. Dezember 2026</a> &mdash; eHand-6 2.999; O6 6.666; Shadow $100.000&ndash;110.000; Ausbeute 60&ndash;70 % vs 90 %; Nacharbeit 30 vs 5 pro 10.000.</li>
+  <li><a href="https://www.grabarobot.com/blog/robot-hand-cost-2026/" target="_blank" rel="noopener">GrabaRobot-Preistabelle, 11. August 2026</a> &mdash; RH $4.500&ndash;10.900; Dex3-1 $5.199&ndash;6.000; Revo2 $5.400&ndash;8.900; Paare gegenüber G1 und X2.</li>
+  <li><a href="https://www.1x.tech/discover/neos-hands" target="_blank" rel="noopener">1X Technologies, NEO-Hände, 2026</a> &mdash; 25 DoF (22 Palm/Finger, 3 Handgelenk), Seilzug, kraftgeregelt, rücktreibbar.</li>
+  <li><a href="https://www.techniahqservice.com/robotics-news/humanoid-robot-hands-compared" target="_blank" rel="noopener">TechniaHQ, 11. Oktober 2026</a> &mdash; Sharpa >1.000 Pixel pro Fingerspitze, 0,02 N, >20 N; Shadow 20 DoF, EtherCAT/ROS; GR-2 12 DoF.</li>
+  <li><a href="https://aiwiki.ai/wiki/end_effector" target="_blank" rel="noopener">AI Wiki Endeffektor, 5. Dezember 2026</a> &mdash; Shadow etwa $100.000; Optimus Gen3 22 DoF; NEO Seil 5:1&ndash;15:1; Clone 27 DoF.</li>
+  <li><a href="https://arxiv.org/pdf/2611.06724" target="_blank" rel="noopener">arXiv-Übersicht, 4. November 2026</a> &mdash; Spitzenmodelle 20&ndash;22 aktive DoF; Xiaomi 17&ndash;21 Greiferfolg; Daumenopposition und Lebensdauer offen.</li>
+  <li><a href="https://stock.10jqka.com.cn/20261228/c683352395.shtml" target="_blank" rel="noopener">Tonglian Precision-Note, 28. Dezember 2026</a> &mdash; MIM-Handteile an ausländische Humanoid-Kunden in Validierung und Kleinserie; Umsatz klein.</li>
+</ul>
+
+<p class="related-note">Umrechnung der Yuan-Beträge zu Dollar bei 7,1. Marktgröße, Ausbeute, Nacharbeit und Konfigurationsanteile stammen aus Börsenangaben, Investoren-Notizen und Branchenberichten wie zitiert; GGII, MIR, M2 Mitu, Frost &amp; Sullivan, Counterpoint und Dritt-Preistabellen sind unterschiedliche Tallien und werden nicht gemischt. Die 28.000 und 15.000 Yuan sind Broker-Stücklisten-Schätzungen, keine Verkaufspreise; die 300.000-Satz- und 5,0 Mio.-Satz-Zahlen sind Kooperations- und Kapazitätspläne, keine installierte Leistung. Diese Analyse beruht auf öffentlichen Dokumenten und ist keine Anlageberatung.</p>
+
+<h2>Verwandte Analysen</h2>
+<ul class="related-links">
+  <li><a href="dexterous-hand-bom.html">Die Hand ist jetzt eine Stückliste: wie China Robot Hände neu bepreist</a></li>
+  <li><a href="../china-dexterous-hand-suppliers.html">Chinas dexteröse Hand-Lieferanten: wer die Hände an Ihrem Humanoiden baut</a></li>
+  <li><a href="../china-force-tactile-sensor-suppliers.html">Chinas Kraft- und Taktilsensor-Lieferanten, kartiert</a></li>
+  <li><a href="china-roller-screw-grinder-bottleneck.html">Chinas Spindelwerke sind gebaut. Die Schleifer entscheiden über die Lieferung</a></li>
+</ul>
