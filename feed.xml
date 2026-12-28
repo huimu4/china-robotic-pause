@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 28 Dec 2026 08:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 08:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China's screw plants are built. The grinders still decide the output</title>
+    <link>https://www.robotichina.com/china-roller-screw-grinder-bottleneck.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-roller-screw-grinder-bottleneck.html</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+    <description>China's announced million-unit screw capacity rests on high-precision thread grinders on 12&ndash;24 month lead times at tens of millions RMB per unit. Leaderdrive's 10 July 2026 inquiry response shows micron-class nut grinding still relies on German and Japanese brands. Domestic head makers run 60&ndash;70% yield against above 85% overseas; maker ramp plans are stepped and screws have not yet moved the results.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-roller-screw-grinder-bottleneck.webp" medium="image"/>
+  </item>
   <item>
     <title>China's reducer boom is volume. The margin is a different story</title>
     <link>https://www.robotichina.com/china-harmonic-margin-compression.html</link>
