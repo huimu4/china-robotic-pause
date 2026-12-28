@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 28 Dec 2026 03:30:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 08:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China's reducer boom is volume. The margin is a different story</title>
+    <link>https://www.robotichina.com/china-harmonic-margin-compression.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-harmonic-margin-compression.html</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Leaderdrive grew revenue 45% in the first nine months of 2026 while gross margin fell to 32.71%, down from 52.52% in 2021. The second tier prices to share: Laifual posted H1 revenue up 80.1% at a 27.3% margin, near break-even on an adjusted basis. The incumbent's China sales fell 28% year on year. The price war has moved from standard industrial units into humanoid-size reducers.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-harmonic-margin.webp" medium="image"/>
+  </item>
   <item>
     <title>China built 40,000 humanoids in six months. The invoices are another matter</title>
     <link>https://www.robotichina.com/china-humanoid-order-book.html</link>
