@@ -1,0 +1,125 @@
+<p>In June 2026 Lightwheel Intelligence, a Chinese data-collection specialist, crossed a post-money valuation above RMB 15 billion (about $2.11 billion at 7.1 yuan to the dollar), making it the world's first embodied-data unicorn. Its disclosed tally: more than 1.5 million hours of human-behavior video, 25,000 environment nodes, over 100,000 task types, and RMB 550 million ($77.5 million) in new orders in Q1 2026. Twelve months of funding across six rounds totaled about RMB 3.1 billion ($437 million), roughly 70% of the Chinese embodied-data sector's capital that year, per an overseas trade tracker. The valuation reads as a market calling data the most certain cash flow in physical AI. The unit economics behind it tell a quieter story.</p>
+
+<p>That story starts with a price ladder few buyers see in full. Real-robot teleoperation &mdash; a human wears a headset or holds a master arm and moves a robot through a task while cameras and joint sensors record the episode &mdash; lists at RMB 500&ndash;1,000 per collected hour ($70&ndash;141). The same hour, after a data center buys it back from the robot maker, resells through subcontractors and reaches the front-line collector, can settle at RMB 40&ndash;70 ($5.6&ndash;9.9) of labor: a hundredfold gap. The counterintuitive question is not how much data is collected, but how much can be sold a second time, reused on another robot, or reused in another model.</p>
+
+<p>For readers new to the vocabulary: a <em>trajectory</em> is one recorded attempt at a task &mdash; frames, joint angles and, where equipped, force readings from start to finish. Teleoperation is the highest-fidelity source; motion capture and wrist-worn devices record a human without occupying a robot; simulation generates trajectories in a physics engine; internet video supplies pixels and hand motion but no joint angles or contact force. A VLA (vision-language-action) model turns video and language into robot motion; a WAM (world-action model) predicts how the scene changes before choosing an action. Data is reusable only if it carries a shared format, synchronized timing and labels another robot can interpret.</p>
+
+<h2>Standards arrive after the price ladder, not before it</h2>
+
+<p>The first mechanism is institutional, and China's data standards are still catching up with its data market. On 8 June 2026 the National Data Bureau issued an action plan for high-quality industry datasets &mdash; six workstreams for expansion, annotation, quality, application, management and value release, with usable, application-validated datasets targeted by end-2028; embodied intelligence is listed among the frontier fields alongside autonomous driving. The plan sits in the same policy layer as government-backed shared-testing infrastructure in the West: it sets what a good dataset must contain, not who wins the contract.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Institutional layer, 2026</th><th>Measure</th><th>What it fixes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>National Data Bureau plan, 8 June 2026</td><td>Six workstreams; high-quality dataset targets by 2028; embodied intelligence a listed frontier field</td><td>Supply, annotation, quality, circulation; no robot-data schema yet</td></tr>
+    <tr><td>National standards committee, 15th Five-Year Plan</td><td>20+ national standards across collection, governance, evaluation, circulation, security; six guidance documents discussed November 2026</td><td>Metadata format, temporal alignment, synthetic-data credibility, cross-platform adaptation, security; embodied annotation requirements at initiation</td></tr>
+    <tr><td>MIIT and SASAC practical-training action, 2026</td><td>Consortiums: user units open real space and provide process data; robot makers solve scene adaptation</td><td>Links factory floors to collection; IP and profit split per consortium contract</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>The missing piece is a shared operating grammar. The standards committee concedes robots speak different "dialects": different link lengths, gear ratios, control buses and action spaces, with no comparable task slice or failure-label system across platforms. A record on one embodiment transfers imperfectly to another, multiplying collection cost rather than amortizing it. The drafting annotation standard targets temporal reference, action and physical-interaction semantics, physical executability and label provenance &mdash; but it labels a record, it does not port a trajectory between robots.</p>
+
+<p>The closest overseas reference is Open X-Embodiment: 21 institutions pooled 60 datasets across 22 embodiments into one RLDS format, over one million real trajectories and 527 skills. That is an academic collaboration, not a market standard. The gap stays open in two 2026 signals. A Tsinghua-affiliated study cited by the China Academy of Information and Communications Technology (CAICT) found a model trained on Open X-Embodiment alone reached 77.3% on LIBERO, while mixing in heterogeneous real-robot data dropped it to 73.8%: more data did not help, because bodies and collectors did not match. And failure and human-intervention trajectories, the key input for post-training reward models, are still broadly missing from production collection.</p>
+
+<h2>Capital chased capacity before the gross margin</h2>
+
+<p>The second mechanism is capital. From January to October 2026, tracker data shows 78 Chinese embodied-data entities closing 143 rounds, up 160% year on year, totaling about RMB 46.07 billion ($6.49 billion), up 271.8%. Independent data providers rose from nine to 35 entities; their funding share climbed from 2.6% to 14.6% (RMB 323 million to RMB 6.71 billion). Capital flowed to the layer expected to book revenue first, though Wing Venture Capital's Tanay Jaipuria tells PitchBook the long-term prize is data that returns from real robot operation, not data sold off a collection floor.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Player, 2026</th><th>Disclosed scale</th><th>Funding / position</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Lightwheel Intelligence (unlisted)</td><td>>1.5m hours human video; 25k nodes; >100k tasks; 10× 2025 revenue growth</td><td>Post-money >$2B after Ant-led rounds; RMB 550m Q1 2026 orders; own simulation engine, synthetic-and-video engine, RoboFinals evaluation</td></tr>
+    <tr><td>MiFeng Technology (AgiBot spin-out)</td><td>20,000 MEgo body-worn devices; >1m hours effective data</td><td>Several-hundred-million-yuan rounds through August 2026, led by China Telecom; Sequoia China and others oversubscribed</td></tr>
+    <tr><td>Galbot AstraData (in-house)</td><td>Five-layer pyramid: internet, human operation, synthetic, real teleoperation, autonomous return; tens-of-billions synthetic episodes; 1.0m human hours; 500k returned</td><td>Built for own models; synthetic is the training backbone, real teleoperation for task alignment</td></tr>
+    <tr><td>JD Logistics (in-house)</td><td>100,000 real tasks; plan to collect 10m human-video hours and 1m robot-body hours by 2028</td><td>Owns the scenario; no external dataset sales disclosed</td></tr>
+    <tr><td>AgiBot World (open dataset)</td><td>1,001,552 trajectories, 2,976.4 hours, 217 tasks, 87 skills, 106 scenes; 100+ G1 robots</td><td>Open benchmark; Theme 3: 11,430 trajectories, 1,024 successful and 1,369 failed rollouts, 98,159 subtask segments</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>The infrastructure is expensive. A scaled training field &mdash; a "robot school" where arms repeat tasks under motion capture and multi-view sensors &mdash; costs tens of millions to over RMB 100 million. A field with 100 humanoids alone costs tens of millions in bodies; capture equipment, scenes and compute each run to the million-yuan level; annual operations to several million. As of end June 2026 CAICT counted more than 70 fields active and 46 more under construction or planning across 18 provinces. Under an idealized model &mdash; 100,000 hours a year, RMB 50 million outlay, every hour sold &mdash; payback still takes three years or more; thinner demand or homogenized scenes stretch it further.</p>
+
+<p>The funding math is inverted. Robot OEMs still ramp production and have not proven a gross margin, yet data-service valuations have crossed the unicorn line. An investor who audited domestic data companies reportedly first judged collection the only business in the chain that had worked its model, then reversed the view months later. What capital bought so far is capacity and a position in the data chain, not a verified per-trajectory margin. Several 2026 rounds went to synthetic and world-model teams unpopular before 2025; the run-up treats all sources as one bet.</p>
+
+<h2>Four cost ladders, and the one that cannot be resold</h2>
+
+<p>The third mechanism is cost, and the published numbers differ because they measure different things. The four paths sit on a clear cost scale, with simulation cheapest and real teleoperation most expensive.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Collection path</th><th>Reported cost</th><th>Main strength</th><th>Main gap</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Real-robot teleoperation</td><td>RMB 500&ndash;1,000 listed hour; about RMB 275 per effective hour at scale (IT桔子, incl. depreciation, labor, scene); several thousand yuan at small scale</td><td>Native action space, joint angles, contact force; gold standard</td><td>Heavy assets: one set above RMB 200k, a body RMB 600k&ndash;700k; one operator yields 2&ndash;3 effective hours/day; no 24/7</td></tr>
+    <tr><td>Body-worn / portable</td><td>RMB 100&ndash;200/hour (RMB 100&ndash;300 in one CEO tally); raw phone/GoPro RMB 5&ndash;10/hour; annotated sets up to RMB 500/hour</td><td>Lowest threshold, enters real homes and factories; no robot occupied</td><td>SLAM, hand-pose estimation, retargeting are hard post-processing; motion mismatch to the robot</td></tr>
+    <tr><td>Simulation / synthetic</td><td>About 1/100 of real-robot cost; near-zero marginal cost per episode</td><td>Unlimited capacity, long-tail and dangerous tasks; controllable randomization</td><td>Sim-to-real gap: 89.4% sim success vs 12% real homes, 77 points, per Stanford HAI AI Index 2026; weak force/tactile physics</td></tr>
+    <tr><td>Internet extraction</td><td>Cross-embodiment integration 3&ndash;5× source cost; RLDS de facto format</td><td>Massive volume, broad scenes and objects</td><td>Modal compression, usually single RGB; no angles or torque; pretraining only, not direct control</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>The teleoperation ladder shows the resale problem. Listed at RMB 500&ndash;1,000 an hour, the data center buys back at RMB 120&ndash;150; after subcontracting the collection company nets RMB 70&ndash;90, and the collector settles at RMB 40&ndash;70 an hour, about a RMB 250 daily wage. These figures sit at different links and are not one price, but the scissors show the listing has not been tested by an actual sale. A data product is mostly a one-off delivery: once handed over, it is hard to sell again, because the buyer's robot, task and schema differ.</p>
+
+<p>Quality is the other filter. One industry source interviewed by trade press judged fewer than 1% of domestic real-robot products meet training-standard quality; low-quality episodes waste compute and pollute post-training. The supply gap, by CAICT and other estimates, is close to 99% on a conservative reading: a foundation model reaching a ChatGPT-style jump needs at least tens of millions of hours of high-quality real interaction, while global usable real data sits in the hundreds of thousands to a million hours. The ministry frames the gap at two orders of magnitude &mdash; a millions-of-hours stock against a head demand in the hundreds of millions.</p>
+
+<p>Simulation and human video do the expansion work, and their ceiling shows in overseas benchmarks. Generalist GEN-1 pretrained on 500,000 hours and needed one hour of robot-specific data to learn new tasks at 99% average success; GEN-1.5 adapted from a single 3&ndash;12-second demonstration, 59% across ten tasks. Dyna-2 pretrained on over one million first-person hours, lifting zero-shot site success from 46% to 87%. Figure's Index holds over 16 million clips from more than 44,000 weekly-active creators, $15 million paid cumulatively. In Chinese tracks, Lingchu's Psi-R2 pretrained on a 100,000-hour scale of human data and adapts in fewer than 100 real trajectories; NVIDIA EgoScale used 20,854 annotated egocentric hours to raise 22-DoF hand success 54% over baseline. A 2026 arXiv framework, CAPEX, used a foundation model as autonomous demonstrator: 4.3× more successful episodes at 80% lower cost per successful one.</p>
+
+<p>None replaces the real hour at the alignment layer. Real teleoperation carries a small-sample effect: about 10% real data already lifts success noticeably, and full real-robot training reaches 76.8% in the ministry's reported figure, far above internet or generic data alone. Galbot's five-layer pyramid ranks synthetic as the training backbone and real teleoperation as the small, high-quality alignment layer, with autonomous return as the final loop. The most expensive source &mdash; a robot in the field sending back successes, failures and corrections &mdash; is also the layer most likely to retain value, because it ties to that robot's own deployment and cannot be resold to a rival.</p>
+
+<p>Three things are observable over the next two quarters:</p>
+
+<ul>
+  <li><strong>Whether a transaction price anchor emerges.</strong> Track third-party closing prices rather than listing quotes, and government awards such as the RMB 2.946 million IDEA tender. If standards and annotation certification take hold, the listing-to-resale spread should narrow; until then the listing is a claim, not a sale.</li>
+  <li><strong>The returned-data share in head vendors' stacks.</strong> Watch whether disclosed autonomous real-return hours overtake teleoperation and externally bought episodes in a head OEM's mix. The return loop is the layer an OEM cannot outsource, and its share shows where durable value sits.</li>
+  <li><strong>The sim-to-real boundary.</strong> Whether synthetic and simulation data's real-home, contact-rich success rises off the 12% benchmark as simulation fidelity, force modeling and tactile physics improve. A lift lowers the real-hour need; a flat line keeps teleoperation as the alignment bottleneck.</li>
+</ul>
+
+<p>One counter-signal stays separate from the funding chart: adjacent humanoid-component demand still sits 74.4% in research, education and data collection, so much of what is collected now trains a robot rather than replacing a line worker; that figure comes from second-hand press tallies without the original report, kept as a magnitude reference only. Tens-of-billions synthetic episodes and planned million-hour lines are capacity plans, not installed output. The honest summary for 2026&ndash;2027: China's data capacity expands on a tide of capital, but the data most easily sold is one-off raw material; the scarce, reusable layer is closed-loop return data tied to real deployment, and its size and resale value are still unproven. This analysis is based on public documents and is not investment advice.</p>
+
+<h2>Sources and method</h2>
+<ul class="related-links">
+  <li><a href="https://m.thepaper.cn/newsDetail_forward_34333420" target="_blank" rel="noopener">The Paper, Embodied Data Development Report 2026, 26 October 2026</a> &mdash; four paths; real teleoperation RMB 500&ndash;1,000/hour; body-worn RMB 100&ndash;200; equipment >RMB 200k, body RMB 600k&ndash;700k; 2&ndash;3 effective hours/day.</li>
+  <li><a href="http://app.cb.com.cn/share/article/309754" target="_blank" rel="noopener">China Business Journal, training-field payback, 26 August 2026</a> &mdash; field cost tens of millions to >RMB 100m; scaled teleop about RMB 275/effective hour; 100-robot body purchase tens of millions; annual operations several million.</li>
+  <li><a href="https://finance.sina.com.cn/roll/2026-11-09/doc-iniycrzy3325529.shtml" target="_blank" rel="noopener">Sina Finance, embodied data turns, 9 November 2026</a> &mdash; two-order-of-magnitude gap; 10% real-robot small-sample effect; 76.8% full real success; real data ~100× simulation; 77-point gap.</li>
+  <li><a href="https://www.163.com/dy/article/LBERCE1E0550B1DU.html" target="_blank" rel="noopener">NetEase / STIC, price survey, 11 November 2026</a> &mdash; body-worn RMB 100&ndash;300, real RMB 300&ndash;1,000+; raw monocular RMB 5&ndash;10/hour, annotated to RMB 500; <1% training-standard real robots.</li>
+  <li><a href="http://news.qq.com/rain/a/20261027A02XCB00" target="_blank" rel="noopener">Tencent News, 70+ robot schools, 27 October 2026</a> &mdash; >70 fields active, 46 planned, 18 provinces (CAICT); price chain 500&ndash;1,000 / 120&ndash;150 / 70&ndash;90 / 40&ndash;70; 100,000-hour/year payback over three years.</li>
+  <li><a href="https://www.tmtpost.com/8229966.html" target="_blank" rel="noopener">TMTPost, the data business, 5 December 2026</a> &mdash; 78 entities, 143 rounds, RMB 46.07bn (+271.8%); independents 9 to 35; Galbot five-layer pyramid; Lightwheel 1.5m hours; JD 100k tasks.</li>
+  <li><a href="https://m.chinaventure.com.cn/news/80-20260913-393230.html" target="_blank" rel="noopener">China Venture, RMB 250 daily wage and RMB 15bn unicorn, 13 September 2026</a> &mdash; Lightwheel >RMB 15bn; Lingchu >RMB 10bn; 2026 robotics >RMB 34.5bn, >RMB 10bn into collection; investor reversal.</li>
+  <li><a href="https://www.embodiedglobal.com/en/article/china-embodied-data-collection-97-players-44-7b-yuan-funding-2026" target="_blank" rel="noopener">Embodied Global, 97 players, $4.47bn, 12 July 2026</a> &mdash; Lightwheel RMB 3.1bn six rounds, ~70% sector; post-money >$2B; 1.5m hours; 10× 2025 revenue; RMB 550m Q1 orders.</li>
+  <li><a href="https://pdf.dfcfw.com/pdf/H3_AP202611201831888296_1.pdf" target="_blank" rel="noopener">Dongfang Caifu Securities, data expansion, 20 November 2026</a> &mdash; Generalist GEN-0 270k, GEN-1 >500k hours; Figure >16m clips, 44k creators, $15m; AutoRT 77k trials; JD 2028 plan; AgiBot >1m trajectories; MiFeng 20k devices; IDEA RMB 2.946m award.</li>
+  <li><a href="https://pdf.dfcfw.com/pdf/H3_AP202612081832486002_1.pdf" target="_blank" rel="noopener">Dongfang Caifu Securities, physical-AI simulation, 8 December 2026</a> &mdash; four-path cost table; simulation ~1/100; 89.4% vs 12%, 77 points; internet 3&ndash;5×; Open-X 60 subsets, 22 bodies; 10% small-sample effect.</li>
+  <li><a href="https://www.caict.ac.cn/english/research/whitepapers/202610/P020261019573043429079.pdf" target="_blank" rel="noopener">CAICT, Embodied AI Development Report 2026, October 2026</a> &mdash; GEN-1 500k hours plus one-hour adaptation at 99%; GEN-1.5 3&ndash;12s demo at 59%; Dyna-2 >1m hours, 46% to 87%; Open-X alone 77.3%, mixed 73.8% LIBERO.</li>
+  <li><a href="https://www.nda.gov.cn/sjj/zwgk/tzgg/0608/20260608172117399715004_pc.html" target="_blank" rel="noopener">National Data Bureau, dataset action plan, 8 June 2026</a> &mdash; six workstreams; 2028 target; embodied intelligence a listed frontier field.</li>
+  <li><a href="https://h5.cinn.cn/davmu/share/holly/doc/2026/12/9k65ejYD/index.html" target="_blank" rel="noopener">China Industry News, 20+ data national standards, 2 December 2026</a> &mdash; standards across collection/evaluation/circulation/security; six guidance documents; annotation at initiation; cross-embodiment benchmark gap.</li>
+  <li><a href="https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_f291ccd3da4c47ce95741de63cc088e6.html" target="_blank" rel="noopener">MIIT and SASAC, 2026 practical-training action, 8 June 2026</a> &mdash; consortium model; user units open space and process data; IP and profit split per contract.</li>
+  <li><a href="https://hub.baai.ac.cn/view/60805" target="_blank" rel="noopener">BAAI RoboCOIN, one year, 18 December 2026</a> &mdash; 180,000+ trajectories, 15 platforms, 421 tasks, 16 scenes; 100m downloads, 140 citations.</li>
+  <li><a href="https://agibot-world.com/blog/agibot_go1.pdf" target="_blank" rel="noopener">AgiBot World platform document</a> &mdash; 1,001,552 trajectories, 2,976.4 hours, 217 tasks, 87 skills, 106 scenes; eight cameras, 30 Hz; VR and motion capture.</li>
+  <li><a href="http://www.cnstock.com/commonDetail/783986" target="_blank" rel="noopener">Shanghai Securities News, AgiBot Theme 3, 1 September 2026</a> &mdash; 11,430 trajectories; 1,024 successful and 1,369 failed; 98,159 subtask segments, 26,493 interference, 5,795 errors, 10,684 takeovers.</li>
+  <li><a href="https://arxiv.org/html/2610.10515" target="_blank" rel="noopener">arXiv RoboJEPA tally, 7 October 2026</a> &mdash; DROID 92k/414/138 h; Open-X 2.4265m/4,298/2,677; AgiBot 167.5k/8,036/2,734; 1X 23.5k/90/90; total 2.8713m episodes.</li>
+  <li><a href="https://openreview.net/pdf?id=Ml2pTYLNLi" target="_blank" rel="noopener">DROID paper, OpenReview</a> &mdash; 76k trajectories/350 hours, 564 scenes, 52 buildings, 86 tasks, 18 labs, 12 months, Franka Panda, three views plus depth.</li>
+  <li><a href="https://arxiv.org/html/2310.08864v9/" target="_blank" rel="noopener">Open X-Embodiment paper, arXiv</a> &mdash; 1m+ trajectories, 22 embodiments, 60 datasets, 527 skills, 160,266 tasks; RLDS, 21 institutions.</li>
+  <li><a href="https://arxiv.org/pdf/2609.33007" target="_blank" rel="noopener">CAPEX, arXiv 2609.33007, 26 September 2026</a> &mdash; autonomous demonstrator: 4.3× successful episodes, 80% lower cost per successful one.</li>
+  <li><a href="https://finance.sina.com.cn/stock/t/2026-05-21/doc-inhyrrtp6433659.shtml" target="_blank" rel="noopener">Sina Finance, Lingchu CEO, 21 May 2026</a> &mdash; glove to 1/10 real-robot cost, sub-millimeter; Psi-R2 100k-hour human WAM; <100 trajectories to adapt; 1,000-hour open release.</li>
+  <li><a href="https://arxiv.org/html/2611.05320v1" target="_blank" rel="noopener">PyRUA-DataFarm, arXiv 2611.05320, 3 November 2026</a> &mdash; $21 per task, $5 render contract, $0.80/episode; $1.06/episode over 100; $107 three-view hour vs $117 China teleop and $290 North America labor.</li>
+  <li><a href="https://www.stcn.com/article/detail/4048197.html" target="_blank" rel="noopener">Securities Times, data infrastructure funding, 29 July 2026</a> &mdash; Delta near RMB 500m angel++; Lightwheel two rounds RMB 2bn, >RMB 15bn; MiFeng rounds; Q1 RMB 550m orders.</li>
+  <li><a href="https://36kr.com/p/3926205461985408" target="_blank" rel="noopener">36Kr, H1 RMB 17bn to 25 startups, 5 August 2026</a> &mdash; IT桔子: 25 data startups >RMB 17bn H1 2026; LiberAI rounds and RMB 5bn valuation.</li>
+  <li><a href="https://www.thepaper.cn/newsDetail_forward_34704815" target="_blank" rel="noopener">The Paper, 2026 data review, 17 December 2026</a> &mdash; high-quality data: real, complete, accurate, effective, transferable; failure causes and recovery required; closed-loop return most valuable.</li>
+</ul>
+
+<p class="related-note">Figures converted at RMB 7.1 to the dollar. Listing, buyback and subcontract prices sit at different chain links and are not one price. Funding totals, field counts, dataset hours and trajectory counts come from filings, investor briefs, broker notes and trade reports as cited; CAICT, GGII, MIR, IT桔子, overseas trackers and arXiv tallies are different sources and are not mixed. Tens-of-billions synthetic episodes and planned million-hour lines are capacity plans, not installed output. This analysis is based on public documents and is not investment advice.</p>
+
+<h2>Related analysis</h2>
+<ul class="related-links">
+  <li><a href="embodied-data-factory.html">Inside China's robot data factories, where humans teach machines by hand</a></li>
+  <li><a href="galbot-synthetic-data.html">Galbot's contrarian bet: teach the robot in simulation, sell it in a shop</a></li>
+  <li><a href="deepseek-embodied-ai-bet.html">DeepSeek's embodied bet: buying the three pieces a robot needs</a></li>
+  <li><a href="china-roller-screw-grinder-bottleneck.html">China's screw plants are built. The grinders still decide the output</a></li>
+</ul>

@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 16:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 19:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China's data factories raised billions to scale. The data sold most easily is one-off raw material</title>
+    <link>https://www.robotichina.com/china-embodied-data-cost-curve.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-embodied-data-cost-curve.html</guid>
+    <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+    <description>China's embodied-data capacity raised RMB 46.07bn in 2026, but the easy-to-sell product is one-off raw material. Lightwheel crossed RMB 15bn ($2.11bn) in June 2026; the listing-to-collector gap runs a hundredfold, high-quality real robots are under 1%, and simulation costs a hundredth of real data but misses a 77-point sim-to-real gap.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-embodied-data-cost-curve.webp" medium="image"/>
+  </item>
   <item>
     <title>China's robot hands are selling in volume. The hand makers may keep the least of it</title>
     <link>https://www.robotichina.com/china-dexterous-hand-supply-chain.html</link>
