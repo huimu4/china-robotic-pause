@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 07:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China's robot-as-a-service boom is renting machines to galas and showrooms. The factory payroll hasn't changed hands</title>
+    <link>https://www.robotichina.com/china-raas-rental-showroom-factory.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-raas-rental-showroom-factory.html</guid>
+    <pubDate>Wed, 30 Dec 2026 15:00:00 +0000</pubDate>
+    <description>China's 2025 rental market was about RMB 1bn (USD 141m), mostly gala and showroom bookings. Qingtianzu raised seven rounds at a RMB 7bn valuation; Geek+ booked only 0.10% of H1 2025 revenue from RaaS. Subsidies back equipment purchase, not the service that keeps the asset; event order density pays the unit, factory hours have not cleared break-even.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-raas-rental-showroom-factory.webp" medium="image"/>
+  </item>
   <item>
     <title>China won the humanoid wrist sensor race. The bigger force-sensor market still sits in foreign hands</title>
     <link>https://www.robotichina.com/china-force-sensor-wrist-joint-split.html</link>
