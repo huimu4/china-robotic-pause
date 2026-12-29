@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 19:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 07:00:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China won the humanoid wrist sensor race. The bigger force-sensor market still sits in foreign hands</title>
+    <link>https://www.robotichina.com/china-force-sensor-wrist-joint-split.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-force-sensor-wrist-joint-split.html</guid>
+    <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
+    <description>Chinese vendors took 92.8% of the 2025 humanoid six-axis segment on 13,200 units, but across all robot segments domestic share was only 58.8% by unit count. The joint torque layer and the industrial, research and aerospace high-end remain foreign-led; the 92.8% is a wrist-layer win, not the whole force-sensor market.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-force-sensor-wrist-joint-split.webp" medium="image"/>
+  </item>
   <item>
     <title>China's data factories raised billions to scale. The data sold most easily is one-off raw material</title>
     <link>https://www.robotichina.com/china-embodied-data-cost-curve.html</link>
