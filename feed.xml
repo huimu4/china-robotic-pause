@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 15:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 19:30:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>A 98% success rate does not pass factory acceptance. The second order does.</title>
+    <link>https://www.robotichina.com/china-humanoid-factory-acceptance-kpi.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-humanoid-factory-acceptance-kpi.html</guid>
+    <pubDate>Wed, 30 Dec 2026 19:30:00 +0000</pubDate>
+    <description>Figure 02 ran 1,250+ hours at BMW Spartanburg, but its 99% success and zero-intervention KPIs were targets, not published results. A demo success rate does not pass factory acceptance: the validation is a station holding the takt, measured availability, an MTBF inside the downtime budget, and a repeat paid order. Figure-BMW, Atlas-Hyundai, Agility-GXO and Chinese 3C pilots read against real line KPIs.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-humanoid-factory-acceptance-kpi.webp" medium="image"/>
+  </item>
   <item>
     <title>China's robot-as-a-service boom is renting machines to galas and showrooms. The factory payroll hasn't changed hands</title>
     <link>https://www.robotichina.com/china-raas-rental-showroom-factory.html</link>
