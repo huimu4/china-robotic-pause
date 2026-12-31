@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 00:10:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:40:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China Eldercare Robots: Institutions and Government Buy, Households Lag</title>
+    <link>https://www.robotichina.com/china-eldercare-robot-purchase-finance.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-eldercare-robot-purchase-finance.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:40:00 +0000</pubDate>
+    <description>China's eldercare robot market is about RMB9.1bn in 2025, but institutions and government programs buy; households lag. Subsidies cap RMB1,500&ndash;2,000/unit and LTC insurance pays services, not hardware.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-eldercare-robot-purchase-finance.webp" medium="image"/>
+  </item>
   <item>
     <title>Chinese Cobots Reach Europe on Cheap Arms; Real Barrier Is Certification and Service</title>
     <link>https://www.robotichina.com/china-cobot-europe-entry-barrier.html</link>
