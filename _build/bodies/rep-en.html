@@ -1,0 +1,118 @@
+<p>China ended 2024 with 2,027,190 industrial robots in operation, according to the International Federation of Robotics, and installed another 354,226 units in 2025. That installed base looks close to retirement, and a common read is that the 2018&ndash;2021 wave is about to trigger a replacement rush. The batch that entered China between 2018 and 2021 numbers about 732,000 robots: 155,000 in 2018, 140,492 in 2019, 168,377 in 2020 and 268,195 in 2021. At the end of 2026 that fleet is five to eight years old. On the mechanical and statistical conventions the industry actually uses, most of those arms are still mid-life, not worn out. The replacement wave the suppliers talk about is a late-cycle event, running roughly from 2029 into the early 2030s, and the sales recorded in 2025 remain mostly capacity expansion and general-industry entry rather than substitution of a retired machine.</p>
+
+<p>For readers outside China, the question turns on three clocks that are routinely confused: tax depreciation, the statistical service life IFR uses to size the installed base, and the actual mechanical life of a six-axis arm. A robot written off in the accounts can still be the main machine on a line; a machine past its mechanical life is a different proposition. The sections below separate those clocks, read the installed base against the annual flow, and then look at the aftermarket economics &mdash; maintenance, residual value, used arms and remanufacturing &mdash; that decide when an old robot is really replaced.</p>
+
+<h2>The rule: three clocks, not one retirement date</h2>
+
+<p>The first clock is tax depreciation, which is a bookkeeping convention rather than a wear measure. German tax schedules set a standard useful life of five years for robots in the automotive industry and six years in mechanical engineering; United States tax depreciation runs on a five-year asset class. A low-cost arm may last less than five years, but a well-maintained premium arm does not. The machine is fully depreciated on the balance sheet long before it stops producing, which is why fully written-off robots remain core production equipment in the normal course of factories.</p>
+
+<p>The second clock is the IFR statistical convention. To estimate operational stock for countries outside Japan, IFR sums annual installations over twelve years and assumes immediate withdrawal from service after that point; the 2026 World Robotics methods document repeats that assumption. A 2000 UNECE/IFR pilot study with major manufacturers suggested the average actual service life was closer to fifteen years, and the twelve-year figure was treated as conservative. The statistical stock is therefore an estimate built on an explicit lifespan assumption, not a count of machines still running. The twelve-year cutoff puts a 2018 robot at retirement around 2030 and a 2021 robot around 2033; on the fifteen-year reading those dates move to 2033 and 2036.</p>
+
+<p>The third clock is mechanical and software wear, which varies by duty cycle more than by calendar year. Trade and integrator guidance puts a well-maintained industrial arm at ten to fifteen years of mechanical life, with a mid-life technology refresh typically needed at eight to twelve years and individual component replacement often required at eight to ten years. Mitsubishi Electric System &amp; Service expresses its overhaul guidance in cumulative servo-on hours: the robot body around 24,000 hours and the controller around 36,000 hours, which at roughly 4,000 operating hours a year equals six and nine years respectively. The controller also takes a separate aging path: manufacturers introduce a controller generation jump about every three to five years, and spare parts for a second-decade controller may stop being supplied at some point. A high-duty spot-welding arm that slams through hard accel and decel cycles all day ages differently from a steady rhythm palletizer, even at the same age.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Clock</th><th>Used by</th><th>Typical span</th><th>What it actually measures</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Tax depreciation</td><td>Tax authority accounts</td><td>5 years (US; German auto), 6 years (German mechanical engineering)</td><td>Book write-off, not wear; machine keeps producing after this</td></tr>
+    <tr><td>IFR statistical stock life</td><td>IFR operational stock estimate</td><td>12 years, then assumed withdrawn; pilot study suggested closer to 15</td><td>Convention for summing installations into a stock estimate</td></tr>
+    <tr><td>Mechanical / software life</td><td>Integrators, service contracts, overhaul guides</td><td>10&ndash;15 years mechanical; refresh 8&ndash;12 years; controller 3&ndash;5-year generations</td><td>Actual wear by duty cycle, hours and spare availability</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>China's renewal policy operates on a project, not a per-unit, clock. The 2026 large-scale equipment renewal and consumer trade-in notice (NDRC and Ministry of Finance, 29 December 2025) continues to fund equipment renewal in industry, electronics and information technology, energy, transport, logistics and other fields; the 2025 program carried RMB 200bn in ultra-long special treasury bonds, a cumulative RMB 1.4tn in signed technology-renewal relending, and a 10% income-tax credit for qualifying equipment upgrades. There is no standalone industrial-robot trade-in subsidy on the Chinese schedule comparable to the consumer appliance scheme; a robot cell qualifies through a broader factory renewal or retrofit project, and the subsidy attaches to the project rather than to retiring one arm.</p>
+
+<h2>The stock: a 2.0m base against a 354k annual flow</h2>
+
+<p>The replacement case depends on how large the retired cohort is next to the annual market. China's annual installations and year-end operational stock, on the IFR series, read as follows.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Year</th><th>Installations (units, IFR)</th><th>Year-end operational stock (units, IFR)</th><th>Note</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>2018</td><td>155,000</td><td>not separately reported</td><td>Pre-pandemic plateau</td></tr>
+    <tr><td>2019</td><td>140,492 (&minus;9%)</td><td>~783,000</td><td>Auto and electronics softness</td></tr>
+    <tr><td>2020</td><td>168,377 (+20%)</td><td>943,223</td><td>Pandemic-year automation pull</td></tr>
+    <tr><td>2021</td><td>268,195 (+51%)</td><td>1,224,236</td><td>First year China passed half the global share</td></tr>
+    <tr><td>2022</td><td>290,144</td><td>not separately reported</td><td>Record then</td></tr>
+    <tr><td>2023</td><td>276,288 (&minus;5%)</td><td>1,755,132</td><td>Adjustment year</td></tr>
+    <tr><td>2024</td><td>295,045 (+7%)</td><td>2,027,190</td><td>Stock passed two million</td></tr>
+    <tr><td>2025</td><td>354,226 (+20%)</td><td>not publicly reported in the 2026 release</td><td>New record; 59% of global installations</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Two readings follow. First, the stock is roughly seven times the annual flow: 2.027m units at end-2024 against 295,045 installations in 2024. Even if every arm retired on a fixed schedule, replacement would be a steady annual slice of the base, not a one-off rush; the 2018&ndash;2021 cohort of about 732,000 units spreads its retirement across 2030 to 2033 on the twelve-year convention. Second, most 2025 sales are entering new capacity. The 2025 downstream split, per the IFR China release, was electronics and electrical equipment 96,400 units (27%, +16%), automotive 78,900 units (+38%, a new peak), and metal and machinery 78,700 units (+44%); these are capacity lines in expanding sectors, not plants tearing out a worn 2017 arm to match it.</p>
+
+<p>The old fleet, where it exists, sits mainly in the pre-2019 foreign-supplier base. In 2019 about 71% of China installations were delivered by foreign suppliers; the IFR series puts domestic suppliers at 29% in 2015, around 29% in 2019, 47% in 2023, 57% in 2024 and 55% in 2025 (195,000 domestic units against roughly 160,000 foreign units in 2025). MIR DATABANK's 2025 China ranking has Estun, FANUC and KUKA above 30,000 units each, Inovance and ABB above 20,000, and Epson, Efort, Yaskawa and Luoshi above 10,000. The four major foreign families therefore still hold a deep installed base in automotive and older electronics lines, but their share of the new flow has been eroded through the 2020s; the stock they service is older on average than the machines domestic brands are shipping today.</p>
+
+<h2>The cost: TCO, residual value and the used-robot gap</h2>
+
+<p>Whether an old robot is replaced instead of serviced turns on the aftermarket cost stack, where the arm itself is only one line. In installed cells the robot arm typically accounts for 25&ndash;40% of total system cost; the five-year total cost of ownership runs three to five times the hardware price once integration, maintenance, energy and reprogramming are included. After the warranty ends, maintenance is commonly modelled at 3&ndash;12% of capex per year, around 6% in the typical case, and carries no audited cross-industry dataset behind it. Keeping an eight-year arm alive means bearing spare-part lead times, callout cost for a service team fluent in that controller generation, and the risk that an obsolete controller cannot be repaired.</p>
+
+<p>The used market is the price signal for retirement, and it is still thin. A used arm can list at 50&ndash;70% below new, but the saving on the whole cell is closer to 10&ndash;20% once inspection, re-greasing, batteries, re-mastering, older-controller interface work and integration are added; an arm bought at half price is roughly 14% of the finished cell, not half of it. QYResearch puts the global used industrial-robot market at about USD 3.2bn in 2025, growing near 8% a year; a separate used-plus-refurbished estimate reports RMB 28.9bn in 2025. ABB reports remanufacturing about 12,000 robots over twenty-five years, which frames how small the certified second life still is next to a multi-million-unit global base.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Aftermarket line</th><th>Indicative range</th><th>Condition behind the number</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Arm share of installed cell</td><td>25&ndash;40% of system cost</td><td>Integration, EOAT, guarding, programming sit outside the arm price</td></tr>
+    <tr><td>Five-year TCO</td><td>3&ndash;5x hardware price</td><td>Integration, maintenance, energy, reprogramming included</td></tr>
+    <tr><td>Annual maintenance post-warranty</td><td>3&ndash;12% of capex/yr, typical ~6%</td><td>Planning range, no audited cross-industry dataset</td></tr>
+    <tr><td>Used arm discount</td><td>50&ndash;70% off new arm; cell saving only 10&ndash;20%</td><td>Inspection, mastering, interface and integration narrow the gap</td></tr>
+    <tr><td>Global used market</td><td>~USD 3.2bn in 2025, ~8% CAGR</td><td>QYResearch; used-plus-refurbished estimate RMB 28.9bn</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>The residual market also sorts by condition, not age. Dealers and checklists lead with four wear signals: actual servo-on hours (the hour meter on many older FANUC controllers logs controller power-on time, not axis motion, and can overstate hours by a factor near three), matched arm-and-controller serials, encoder-mastering battery condition, and reducer backlash. Below roughly 30,000 servo-on hours counts as low usage on a arm rated for a fifteen-to-twenty-year mechanical life; the same nominal age in a high-duty welding cell can show a different reducer and precision profile. Brand and controller support matter as much as hours: a current-generation ecosystem with local service commands a premium, while an obsolete controller may be unsellable outside the workshop that knows it.</p>
+
+<p>China's circular-reuse step is still forming. Per a 36Kr-cited China Securities Journal report, robot makers are moving from a policy concept of circular reuse toward commercial recovery, inspection, rebuild and remanufacturing, and established vendors such as ABB and FANUC already run repair, upgrade, buy-back, reconditioning and remanufacturing programs. The report does not identify a single national platform or a completed industry-wide network; the second-hand flow in China is still fragmented across independent dealers, integrators and trade-in channels. For now the aftermarket economics push incumbents to service and refresh the installed fleet rather than retire it in bulk, and push buyers in general industry toward a new low-cost domestic arm rather than a foreign used one.</p>
+
+<p>Three things are observable over the next four to six quarters:</p>
+
+<ul>
+  <li><strong>Whether retirement shows up in the stock-versus-flow gap.</strong> Track IFR operational stock growth against annual installations: if stock growth runs clearly below the installation pace, that is the first statistical sign that machines are actually leaving service rather than accumulating. Watch used-robot transaction volume, refurbished share of new installations and vendor buy-back programs as leading indicators.</li>
+  <li><strong>Who wins the old-line refresh.</strong> When the pre-2019 foreign fleet in automotive and older electronics lines is renewed, follow whether domestic arms take that high-payload, high-cycle business or whether the incumbents retain it through spare-parts and service lock-in. The four major families' installed-base service revenue is the sensitive read.</li>
+  <li><strong>Software obsolescence before mechanical wear.</strong> Watch whether controller-generation and software capability, rather than reducer or motor wear, triggers early replacement in electronics and high-cycle welding lines; and which used models hold residual value against which depreciate fast, as that signals real demand and support depth.</li>
+</ul>
+
+<p>One calibration note: IFR stock and installation figures are supplier-reported statistics summed on a twelve-year service-life assumption; the 2025 China operational stock was not published in the 2026 release. The maintenance and TCO ranges are trade planning figures without an audited cross-industry dataset. The 2026 equipment-renewal program funds project-level factory upgrades and carries no per-unit robot trade-in subsidy; the RMB 200bn special treasury bond, RMB 1.4tn relending and 10% tax credit figures apply to the wider industrial renewal program. The used-market size figures come from QYResearch and a separate used-plus-refurbished estimate and are not directly comparable. Figures convert at RMB 7.1 to the dollar. This analysis is based on public documents and is not investment advice.</p>
+
+<h2>Sources and method</h2>
+<ul class="related-links">
+  <li><a href="https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf" target="_blank" rel="noopener">IFR, World Robotics 2025 Executive Summary</a> &mdash; 2024 operational stock 2,027,190 units (43% of global); 2024 installations 295,045, +7%; global stock 4,663,698.</li>
+  <li><a href="https://ifr.org/downloads/press_docs/EN-2026-SEP-24-IFR_Press_Release_WR-CHINA.pdf" target="_blank" rel="noopener">IFR, China Installs 59 Percent of World's Industrial Robots, 24 September 2026</a> &mdash; 2025 China installations 354,000; electronics 96,400 (27%, +16%), automotive 78,900 (+38%), metal and machinery 78,700 (+44%).</li>
+  <li><a href="https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf" target="_blank" rel="noopener">IFR, World Robotics 2026 Executive Summary</a> &mdash; 2025 global installations 603,307 (+11%); China 354,226 (+20%); domestic supplier share over half since 2024.</li>
+  <li><a href="https://ifr.org/img/worldrobotics/Sources___Methods_WR_2026_-_Industrial_Robots.pdf" target="_blank" rel="noopener">IFR, World Robotics 2026 Sources and Methods</a> &mdash; operational stock summed over a 12-year assumed service life; 2000 UNECE/IFR pilot suggested closer to 15 years; German tax schedules 5 years automotive, 6 years mechanical engineering.</li>
+  <li><a href="https://ifr.org/ifr-press-releases/news/robot-sales-rise-again" target="_blank" rel="noopener">IFR, World Robotics 2021 press release</a> &mdash; 2020 China installations 168,377 (+20%); year-end stock 943,223 (+21%).</li>
+  <li><a href="https://ifr.org/img/worldrobotics/Executive_Summary_WR_Industrial_Robots_2022.pdf" target="_blank" rel="noopener">IFR, World Robotics 2022 Executive Summary</a> &mdash; 2021 China installations 268,195 (+51%); year-end stock 1,224,236 (+27%).</li>
+  <li><a href="https://ifr.org/img/worldrobotics/Executive_Summary_WR_2020_Industrial_Robots.pdf" target="_blank" rel="noopener">IFR, World Robotics 2020 Executive Summary</a> &mdash; 2019 China installations 140,492 (&minus;9%); 2019 year-end stock about 783,000.</li>
+  <li><a href="https://chinainfigures.com/indicators/industrial-robots/" target="_blank" rel="noopener">China in Figures, IFR industrial robot indicators</a> &mdash; 2023 stock 1,755,132; 2023 installations 276,288; 2024 stock 2,027,000; domestic-share series 2015&ndash;2025.</li>
+  <li><a href="https://www.gov.cn/zhengce/zhengceku/202512/content_7053236.htm" target="_blank" rel="noopener">NDRC and Ministry of Finance, 2026 large-scale equipment renewal and consumer trade-in notice, 29 December 2025</a> &mdash; equipment renewal covered across industry, electronics, energy, transport, logistics; no per-unit robot trade-in line.</li>
+  <li><a href="https://www.ndrc.gov.cn/fggz/202507/t20250725_1399401.html" target="_blank" rel="noopener">NDRC, results of the equipment renewal and trade-in program, 25 July 2025</a> &mdash; RMB 200bn ultra-long special treasury bonds in 2025; RMB 1.4tn signed renewal relending; 10% income-tax credit for qualifying upgrades.</li>
+  <li><a href="https://chem.jgvogel.cn/c1582433.shtml" target="_blank" rel="noopener">MIR DATABANK, 2025 China industrial robot TOP10 ranking, February 2026</a> &mdash; Estun, FANUC, KUKA above 30,000 units; Inovance, ABB above 20,000; Epson, Efort, Yaskawa, Luoshi above 10,000; domestic share over 54%.</li>
+  <li><a href="http://feature.mei.net.cn/jxgysww2026b/pdf/zygh/28.pdf" target="_blank" rel="noopener">China Machinery Industry Federation, 15th Five-Year industrial robot guidance, November 2026</a> &mdash; 2025 China market sales 361,000 units; downstream split and general-industry growth.</li>
+  <li><a href="https://www.qyresearch.com.cn/reports/7255132/used-industrial-robots" target="_blank" rel="noopener">QYResearch, global used industrial robot market 2026&ndash;2032</a> &mdash; 2025 market about USD 3.2bn, projected USD 5.484bn by 2032, ~8.0% CAGR.</li>
+  <li><a href="https://www.grabarobot.com/blog/industrial-robot-5-year-tco-modeled-2026/" target="_blank" rel="noopener">GrabaRobot, 5-year industrial robot TCO model, 2026</a> &mdash; arm 25&ndash;40% of lifetime total; five-year TCO 3&ndash;5x hardware; 10&ndash;15-year maintained life, refresh at 8&ndash;12 years.</li>
+  <li><a href="https://rellingsystems.com/resources/robot-cost/used-vs-new-robots" target="_blank" rel="noopener">Relling Systems, Used vs New Industrial Robots, October 2026</a> &mdash; used arm 50&ndash;70% off but whole-cell saving 10&ndash;20%; integration, interface and mastering offset the arm discount.</li>
+  <li><a href="https://www.industrialroboticshub.com/blog/buying-a-used-industrial-robot-checklist/" target="_blank" rel="noopener">Industrial Robotics Hub, used-robot checklist, July 2026</a> &mdash; servo-on hours, matched serials, mastering batteries, reducer backlash; under 30,000 hours low usage; older controllers meter power-on not motion time.</li>
+  <li><a href="https://tomastc.com/en/blog/robot-maintenance-support-2026-en/" target="_blank" rel="noopener">TOMAS Tech, robot maintenance support 2026</a> &mdash; Mitsubishi overhaul guide: body 24,000 servo-on hours, controller 36,000; statutory five-year life is a tax depreciation period, not machine life.</li>
+  <li><a href="https://www.remio.ai/pt/post/chinas-robot-makers-face-a-new-test-who-owns-the-machines-after-retirement-pt" target="_blank" rel="noopener">Remio, citing 36Kr and China Securities Journal, circular reuse of retired robots, 28 July 2026</a> &mdash; vendors building recovery, inspection, rebuild and remanufacturing; no single national platform identified.</li>
+</ul>
+
+<p class="related-note">IFR stock and installations are supplier-reported statistics summed on a 12-year service-life assumption; the 2025 China operational stock was not published in the 2026 release. Maintenance and TCO ranges are trade planning figures without an audited cross-industry dataset. The 2026 equipment-renewal program funds project-level upgrades and carries no per-unit robot trade-in subsidy; the used-market size figures come from different research providers and are not directly comparable. Figures convert at RMB 7.1 to the dollar. This analysis is based on public documents and is not investment advice.</p>
+
+<h2>Related analysis</h2>
+<ul class="related-links">
+  <li><a href="china-robot-arms-vs-abb-kuka.html">Chinese Robot Arms vs ABB &amp; KUKA: China's 55% Share Takeover</a></li>
+  <li><a href="china-kuka-vs-domestic-share-battle.html">KUKA's Heavy-Load Fortress: How Chinese Champions Are Attacking the Last Foreign Stronghold</a></li>
+  <li><a href="china-welding-robots-estun-vs-fanuc-yaskawa.html">China's Welding Robots Beat Fanuc &amp; Yaskawa: Estun's 10,000-Robot Quarter</a></li>
+</ul>
