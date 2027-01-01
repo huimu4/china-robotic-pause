@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <title>VLA-Training: GPU-Stunden, OpenVLA, pi0, GR00T Kosten</title>
+  <meta name="description" content="Das Referenz-Open-VLA OpenVLA trainierte auf 64 A100s 14 Tage, etwa 21.500 A100-Stunden, die zu Cloud-Preisen vom Dezember 2026 grob US$30k&ndash;75k mieten. Das roboterseitige Aktionsmodell ist nicht der Geldort: das Internet-Pretraining des VLM-Backbones, teleoperierte Daten und die Tausend-GPU-Cluster der Frontier-Anbieter tragen die Realkosten. Diese Analyse teilt die VLA-Rechenrechnung in Zweisystem-Architektur und Datenkaliber (Episoden vs Stunden), Kapital für Trainingscluster (gemietete H100s, Lock-in-Deals, Personalkosten) sowie Lauf- und Inferenzkosten. Offene Basen decken 0,45B bis 7B ab; geschlossene Spuren halten Gewichte und Daten privat.">
+  <link rel="canonical" href="https://www.robotichina.com/de/vla-model-compute-cost.html">
+  <link rel="alternate" type="application/rss+xml" title="China Robotics Insider — Insights" href="https://www.robotichina.com/feed.xml">
+  <link rel="alternate" hreflang="en" href="https://www.robotichina.com/vla-model-compute-cost.html">
+  <link rel="alternate" hreflang="de" href="https://www.robotichina.com/de/vla-model-compute-cost.html">
+  <link rel="alternate" hreflang="ko" href="https://www.robotichina.com/ko/vla-model-compute-cost.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.robotichina.com/vla-model-compute-cost.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="China Robotics Insider">
+  <meta property="og:title" content="Das Training eines Roboter-VLA ist nicht der teure Teil: Open-Weight-Basen, Daten und der Tausend-GPU-Cluster tragen die Kosten">
+  <meta property="og:description" content="Das Referenz-Open-VLA OpenVLA trainierte auf 64 A100s 14 Tage, etwa 21.500 A100-Stunden, die zu Cloud-Preisen vom Dezember 2026 grob US$30k&ndash;75k mieten. Das roboterseitige Aktionsmodell ist nicht der Geldort: das Internet-Pretraining des VLM-Backbones, teleoperierte Daten und die Tausend-GPU-Cluster der Frontier-Anbieter tragen die Realkosten. Diese Analyse teilt die VLA-Rechenrechnung in Zweisystem-Architektur und Datenkaliber (Episoden vs Stunden), Kapital für Trainingscluster (gemietete H100s, Lock-in-Deals, Personalkosten) sowie Lauf- und Inferenzkosten. Offene Basen decken 0,45B bis 7B ab; geschlossene Spuren halten Gewichte und Daten privat.">
+  <meta property="og:url" content="https://www.robotichina.com/de/vla-model-compute-cost.html">
+  <meta property="article:published_time" content="2027-01-02">
+  <meta property="og:image" content="https://www.robotichina.com/assets/products/vla-model-compute-cost.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VLA-Training: GPU-Stunden, OpenVLA, pi0, GR00T Kosten">
+  <meta name="twitter:description" content="Das Referenz-Open-VLA OpenVLA trainierte auf 64 A100s 14 Tage, etwa 21.500 A100-Stunden, die zu Cloud-Preisen vom Dezember 2026 grob US$30k&ndash;75k mieten. Das roboterseitige Aktionsmodell ist nicht der Geldort: das Internet-Pretraining des VLM-Backbones, teleoperierte Daten und die Tausend-GPU-Cluster der Frontier-Anbieter tragen die Realkosten. Diese Analyse teilt die VLA-Rechenrechnung in Zweisystem-Architektur und Datenkaliber (Episoden vs Stunden), Kapital für Trainingscluster (gemietete H100s, Lock-in-Deals, Personalkosten) sowie Lauf- und Inferenzkosten. Offene Basen decken 0,45B bis 7B ab; geschlossene Spuren halten Gewichte und Daten privat.">
+  <meta name="twitter:image" content="https://www.robotichina.com/assets/products/vla-model-compute-cost.webp">
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Das Training eines Roboter-VLA ist nicht der teure Teil: Open-Weight-Basen, Daten und der Tausend-GPU-Cluster tragen die Kosten",
+  "description": "Das Referenz-Open-VLA OpenVLA trainierte auf 64 A100s 14 Tage, etwa 21.500 A100-Stunden, die zu Cloud-Preisen vom Dezember 2026 grob US$30k&ndash;75k mieten. Das roboterseitige Aktionsmodell ist nicht der Geldort: das Internet-Pretraining des VLM-Backbones, teleoperierte Daten und die Tausend-GPU-Cluster der Frontier-Anbieter tragen die Realkosten. Diese Analyse teilt die VLA-Rechenrechnung in Zweisystem-Architektur und Datenkaliber (Episoden vs Stunden), Kapital für Trainingscluster (gemietete H100s, Lock-in-Deals, Personalkosten) sowie Lauf- und Inferenzkosten. Offene Basen decken 0,45B bis 7B ab; geschlossene Spuren halten Gewichte und Daten privat.",
+  "inLanguage": "de",
+  "datePublished": "2027-01-02",
+  "dateModified": "2027-01-02",
+  "image": "https://www.robotichina.com/assets/products/vla-model-compute-cost.webp",
+  "author": {
+    "@type": "Organization",
+    "name": "China Robotics Insider"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Robotics Insider"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.robotichina.com/de/vla-model-compute-cost.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.robotichina.com/de/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "News",
+      "item": "https://www.robotichina.com/de/news.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Das Training eines Roboter-VLA ist nicht der teure Teil: Open-Weight-Basen, Daten und der Tausend-GPU-Cluster tragen die Kosten",
+      "item": "https://www.robotichina.com/de/vla-model-compute-cost.html"
+    }
+  ]
+}
+  </script>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="shortcut icon" href="../assets/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M63KB9ZNFK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-M63KB9ZNFK');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5339038392744176" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="China Robotics Insider Startseite"><svg class="logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="8" y="16" width="24" height="15" rx="4" fill="#2563eb"/><rect x="5" y="12" width="4" height="9" rx="2" fill="#f59e0b"/><rect x="31" y="12" width="4" height="9" rx="2" fill="#f59e0b"/><rect x="13" y="20" width="4" height="4" rx="1" fill="#fff"/><rect x="23" y="20" width="4" height="4" rx="1" fill="#fff"/><rect x="18" y="27" width="4" height="4" rx="1" fill="#fff"/><circle cx="9" cy="30" r="2.4" fill="#0d9488"/><circle cx="31" cy="30" r="2.4" fill="#0d9488"/></svg><span>China Robotics <b>Insider</b></span></a>
+    <button class="nav-toggle" aria-label="Navigation umschalten" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="atlas.html">Atlas</a></li>
+        <li><a href="articles.html" class="active">Analysen</a></li>
+        <li><a href="trade.html">Handel</a></li>
+        <li><a href="about.html">Über uns</a></li>
+        <li class="nav-search">
+          <form class="search-form" action="search.html" method="get" role="search">
+            <input type="search" name="q" placeholder="Search…" aria-label="Search this site">
+          </form>
+        </li>
+      </ul>
+    </nav>
+    <div style="margin-left:12px;font-size:12px;white-space:nowrap;">
+      <a href="../index.html" style="opacity:0.6;">EN</a><span style="margin:0 6px;color:var(--ink-300);">|</span>
+      <a href="../ko/index.html" style="opacity:0.6;">KO</a><span style="margin:0 6px;color:var(--ink-300);">|</span><strong>DE</strong>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container ph-inner">
+      <span class="kicker">Analyse &middot; 2. Januar 2027</span>
+      <h1>Das Training eines Roboter-VLA ist nicht der teure Teil: Open-Weight-Basen, Daten und der Tausend-GPU-Cluster tragen die Kosten</h1>
+      <p>Das Referenz-Open-VLA OpenVLA trainierte auf 64 A100s 14 Tage, etwa 21.500 A100-Stunden, die zu Cloud-Preisen vom Dezember 2026 grob US$30k&ndash;75k mieten. Das roboterseitige Aktionsmodell ist nicht der Geldort: das Internet-Pretraining des VLM-Backbones, teleoperierte Daten und die Tausend-GPU-Cluster der Frontier-Anbieter tragen die Realkosten. Diese Analyse teilt die VLA-Rechenrechnung in Architektur und Datenkaliber, Kapital für Trainingscluster sowie Lauf- und Inferenzkosten.</p>
+    </div>
+    <div class="container">
+      <figure class="p-figure">
+        <img src="../assets/products/vla-model-compute-cost.webp" alt="VLA-Rechenrechnung aufgeteilt: GPU-Serverracks auf der einen, Roboterarm und dexteröse Hand auf der anderen Seite, Datenfluss und gestaffelte Kostenknoten dazwischen, neutrale flache Editorial-Illustration, tiefblau und off-White" loading="lazy">
+        <figcaption>Illustration. Der roboterseitige VLA-Trainingslauf ist eine bescheidene Cloud-Mietrechnung; das Backbone-Pretraining, Daten und Frontier-Cluster tragen die größeren Kosten. Bild mit KI erzeugt.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="prose" style="max-width:860px;">
+<p>Die klarste öffentliche Zahl zum Trainieren eines Roboter-VLA stammt von OpenVLA, dem Stanford-geführten offenen Modell: Der finale 7B-Checkpoint wurde auf einem Cluster aus 64 A100-GPUs 14 Tage lang trainiert, etwa 21.500 A100-Stunden bei Batch-Größe 2048. Gemietet zu Cloud-Preisen vom Dezember 2026 beläuft sich dieser roboterseitige Trainingslauf auf grob US$30.000&ndash;75.000 &mdash; US$29.900 zum günstigsten gelisteten A100-Tarif von US$1,39 je Stunde, etwa US$64.300 zum Median US$2,99 und etwa US$73.700 zum Hyperscaler-Satz US$3,43. Das ist die gesamte robotische Aktions-Pretraining-Rechnung eines Referenz-Generalisten, der auf mehreren Manipulations-Suites das geschlossene 55B RT-2-X schlägt. Die Schlagzeilen in der chinesischen Fachpresse lesen einen Roboter-VLA hingegen oft als ein Rechenprojekt im Milliarden-Yuan-Bereich: Ein Tausend-GPU-Cluster kostet jährlich etwa RMB100&ndash;200 Mio. (etwa US$14,1&ndash;28,2 Mio.), und ein Weltmodell-Pfad kann den jährlichen Rechenaufwand über RMB100 Mio. heben. Die beiden Bilder beschreiben unterschiedliche Ebenen. Diese Analyse liest, wohin die VLA-Rechenrechnung tatsächlich fällt: Architektur und Datenkaliber, das Kapital für Trainingscluster, sowie Kosten je Lauf und Inferenz.</p>
+
+<p>Vor dem Vergleich zweier Zahlen gelten wenige Kaliber-Regeln. Ein VLA, oder Vision-Language-Action-Modell, ist ein Vision-Language-Modell, das kontinuierliche oder tokenisierte Roboteraktionen ausgibt; sein Wissen über Objekte und Szenen stammt überwiegend aus internetskaligen Bild-Text- und Text-Pretraining, nicht aus Roboter-Daten. Das roboterseitige Training, das ein VLA-Papier meldet, ist die Feinabstimmung oder das Pretraining auf Roboter-Trajektorien auf diesem Sockel; das Internet-Pretraining des darunterliegenden VLM ist eine separate, deutlich größere Rechenrechnung, die das Roboter-Modell nicht auf eigener Rechnung trägt. Modellgrößen sind die im Papier oder in der Modellkarte genannten Zahlen; Hugging-Face-safetensors melden oft eine etwas höhere BF16-Zählung. Roboter-Daten werden entweder in Episoden oder Trajektorien (geloggte Manipulationsläufe) oder in Teleoperationsstunden angegeben, und die beiden Einheiten sind ohne Episodenlänge nicht gegeneinander umrechenbar. Geschlossene Anbieter legen Trainingsrechenleistung, Datensatzgröße und Kosten nicht offen; diese Felder sind als nicht offengelegt markiert, nicht geschätzt.</p>
+
+<h2>1. Der Fahrweg und das Kaliber: Zweisystem-Architektur, Parametergröße und zwei Dateneinheiten</h2>
+
+<p>Der erste Mechanismus ist Architektur und Datendefinition. Die meisten VLAs von 2025&ndash;2026 teilen die Politik in zwei Systeme: Ein Vision-Language-Modell (System 2) liest Kamera und Befehl und begründet die Szene, ein Diffusion-Transformer oder Flow-Matching-Kopf (System 1) wandelt diese Begründung in hochfrequente Motorbefehle. OpenVLA und die RT-2-Familie behalten den älteren einzelnen autoregressiven Token-Kopf; GR00T N1, die pi0-Familie und LingBot-VLA hängen an einen VLM-Backbone einen Flow-Matching- oder DiT-Aktionsexperten. Der Backbone trägt das Internetwissen; am Aktionskopf wird die Roboterbewegung gelernt.</p>
+
+<div class="table-wrap">
+<table class="spec-table">
+  <thead>
+    <tr><th>Modell (Organisation)</th><th>Parameter</th><th>Roboter-Daten, wie gemeldet</th><th>Gewichte</th><th>Inferenz-Hardware</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>RT-2 (Google DeepMind, 2023)</td><td>55B / 5B / 12B</td><td>RT-1-Roboter-Trajektorien (13 Roboter, 17 Monate) plus Web-WebLI-Daten, gefiltert auf 1B Beispiele; Roboter-Anteil 50&ndash;66% der Mischung</td><td>Geschlossen</td><td>Multi-TPU-Cloud, über Netzwerk abgefragt</td></tr>
+    <tr><td>Octo (UC Berkeley, 2023&ndash;24)</td><td>27M / 93M</td><td>800k Open-X-Embodiment-Trajektorien; etwa 100 Trajektorien für das Post-Training</td><td>Offen, MIT</td><td>Consumer-GPUs, wenige Stunden zur Anpassung</td></tr>
+    <tr><td>OpenVLA (Stanford-geführt, 2024)</td><td>7B (7,54B BF16)</td><td>970k Open-X-Embodiment-Episoden; 27 Epochen</td><td>Offen; Code MIT, Gewichte Llama-2-Community-Lizenz</td><td>15GB bf16, ~6Hz auf einer RTX 4090</td></tr>
+    <tr><td>pi0 (Physical Intelligence, 2024)</td><td>3,3B (PaliGemma 3B + 300M Aktionsexperte)</td><td>10.000+ Teleoperationsstunden, 7 Roboter-Konfigurationen, 68 Aufgaben</td><td>pi0 / pi0-FAST / pi0.5 über openpi; neuere pi0.6/0.7 nur per API</td><td>50-Aktions-Chunk, 73ms auf einer RTX 4090; bis zu 50Hz</td></tr>
+    <tr><td>GR00T N1 (NVIDIA, 2025)</td><td>2,2B (1,34B VLM)</td><td>Echte Demos, Simulation, neural-generierte Trajektorien und Web-Video</td><td>Offen; N1&ndash;N1.6 nicht-kommerziell, N1.7 NVIDIA Open Model License</td><td>16-Aktions-Chunk, 63,9ms auf einer L40</td></tr>
+    <tr><td>GR00T N1.7 (NVIDIA, 2026)</td><td>3B</td><td>~32K Stunden echte Roboter, ~8K Stunden Simulation, 20K Stunden EgoScale-Menschenvideo</td><td>Offene Gewichte, kommerziell nutzbar</td><td>~16GB, 27,9ms gemeldet</td></tr>
+    <tr><td>SmolVLA (Hugging Face, 2025)</td><td>450M</td><td>22,9K Episoden aus 481 LeRobot-Datensätzen</td><td>Offen, Apache 2.0</td><td>Ausgelegt für Consumer-GPUs und CPUs</td></tr>
+    <tr><td>LingBot-VLA 1.0 (Ant Group Lingbo, China)</td><td>4B</td><td>20.000 Stunden Echtwelt-Daten, 9 Zweihand-Konfigurationen</td><td>Offene Gewichte auf HF und ModelScope, offener Code</td><td>Post-Training auf 8-GPU-Cluster, 261 Samples/Sek</td></tr>
+    <tr><td>Helix (Figure AI), Gemini Robotics (Google DeepMind)</td><td>Helix ursprünglich 7B VLM + 80M Policy; Gemini Robotics nicht offengelegt</td><td>Nicht offengelegt</td><td>Geschlossen; Gemini Robotics nur für Early-Access-Partner</td><td>Nicht offengelegt</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Die Datenteilung ist der Punkt, an dem das Kaliber am meisten zählt. Die offenen Modelle von 2023 bis Anfang 2025 wurden auf etwa einer Million Episoden trainiert: Open X-Embodiment hält mehr als 70 Datensätze und über 2M Trajektorien, Octo nutzte 800k, OpenVLA 970k. Die nachfolgenden Frontsysteme wechselten die Einheit zu Stunden: pi0 meldet 10.000+ Stunden, LingBot-VLA 1.0 meldet 20.000 Stunden, LingBot-VLA 2.0 meldet 60.000 Stunden bereinigter Echtroboter-Daten, nachdem 90.000 Stunden auf 50.000 gefiltert wurden plus 10.000 Stunden, destilliert aus 20.000 Stunden egozentrischem Menschenvideo, über 17 Roboter-Marken und 20 Konfigurationen. GR00T 2 mischt 402.730 Stunden egozentrisches Menschenvideo, 10.184 Stunden Demos mit einem handgeführten UMI-Greifer über 2.897 Aufgaben und 23.500 Stunden Roboter-Teleoperation. Eine Episodenzahl und eine Stundenzahl lassen sich nicht gegeneinander dividieren, und ein Modell mit Menschenvideo plus Simulation ist nicht vergleichbar mit einem, das nur auf echten Armen trainiert wurde.</p>
+
+<p>Auf der Eigentumsseite spaltet sich das Feld in offene Gewichte und geschlossene Spuren. Offene Checkpoints decken inzwischen 0,45B bis 7B ab: Octo, OpenVLA, SmolVLA, die GR00T-Linie, pi0 bis pi0.5, LingBot-VLA und Xiaomi-Robotics-1 geben Gewichte und Code frei, mit Lizenzen von MIT und Apache 2.0 über Llama-2-Community-Bedingungen bis zur kommerziell offenen NVIDIA-Modelllizenz. Geschlossene Spuren halten Gewichte und Daten privat: Physical Intelligences pi0.6 und pi0.7, Googles Gemini Robotics 1/1.5/2, Figures Helix und sein 2.5-Update sowie die 1X- und Tesla-Roboterpolitiken geben keine Checkpoints heraus. In der offenen Linie laufen Releases zunehmend über Code- und Modellkarten-Updates statt über Papiere; GR00T N1.5, N1.6 und N1.7 haben keinen arXiv-Bericht, sodass ihre Daten und Evaluationen nicht auf Papierstandard geprüft werden können.</p>
+
+<h2>2. Die Kapitalseite: gemietete Cluster, gebundene Chips und die Personalrechnung</h2>
+
+<p>Der zweite Mechanismus ist, wie Trainingsrechenleistung finanziert und bereitgestellt wird. Der Referenzlauf von OpenVLA ist ein einzelner kurzer Cluster auf gemieteten A100s; die Frontier- und Humanoidunternehmen arbeiten auf anderer Skala. Zhiyuan Robotics (Agibot) gibt an, seine Trainingsrechenleistung gemietet statt besessen zu haben, und die zum Trainieren der Modelle genutzte Kapazität entspreche mehreren tausend NVIDIA-H100s; Co-Präsident Yao Maoqing beschrieb die Zahl, Gründer Peng Zhihui sagte, die Trainingschips seien auf nahezu zehntausend gestapelt. Zhiyuan legt etwa 30% der Forschung auf Hardware und 70% auf Intelligenz und meldete im ersten Halbjahr 2026 einen Umsatz nahe RMB2 Mrd. Die Mehrtausend-H100-Zahl ist eine Management-Beschreibung von Rechenäquivalent, keine Beschaffungsliste; exakte GPU-Zahl und Mietvertrag sind nicht offengelegt.</p>
+
+<p>Branchenschätzungen für die laufende Rechenrechnung rahmen die Zhiyuan-Zahl ein. Ein Tausend-GPU-Cluster kostet laut dem in der chinesischen Fachpresse zitierten Zhiyuan-Manager jährlich etwa RMB100&ndash;200 Mio. (US$14,1&ndash;28,2 Mio.); Yuanli-Lingjiu-CEO Tang Wenbin formulierte die Schwelle unverblümt, ein Team, das nicht rund RMB100 Mio. in Rechenleistung investiert habe, solle kein Modell trainieren, und Branchenschätzungen beziffern ein paar VLA-Demos auf RMB30&ndash;50 Mio. im Jahr, ein Weltmodell-Pfad auf über RMB100 Mio. im Jahr Rechenaufwand. Die Hardware selbst ist beschränkt: Eine H100-Liste liegt bei etwa US$20.000&ndash;23.000 je Karte, chinesische Sekundärmarktpreise einmal über US$30.000 mit Lieferzeiten von Monaten. Im September 2026 unterzeichnete Figure AI einen US$3,5-Mrd.-Deal zur Bindung von bis zu 100.000 NVIDIA-Chips, mit Option auf Ausweitung Richtung US$6 Mrd. &mdash; die größte bekannte Rechenzusage eines Humanoidunternehmens. Als kleinen Referenzpunkt nutzte Apples HALO etwa 300 Stunden synthetischer Clips und 250 H100s 48 Stunden, um auf einem Unitree G1 eine Einzelaufgaben-Erfolgsquote von 91% zu erreichen, wie eine Brokerage-Notiz vom November 2026 wiedergab.</p>
+
+<p>Die Personalrechnung steht neben der Cluster-Rechnung. Ein 300-köpfiges Embodied-AI-Unternehmen gibt nach Fachpresse-Schätzung jährlich etwa RMB300 Mio. für Personal aus: gewöhnliche Algorithmusingenieure liegen nahe RMB50.000 im Monat, und hochkarätige Talente für Reinforcement Learning, Weltmodelle und Bewegungssteuerung verlangen RMB2&ndash;3 Mio. im Jahr; Ubtechs Suche nach einem Embodied-AI-Chefwissenschaftler im April 2026 trug ein Einstiegspaket von RMB15 Mio., bis zu RMB124 Mio. Auf der offenen Seite halten chinesische und westliche Modellteams, die einen offenen Checkpoint anpassen, ihren Aufwand auf Post-Training und Daten statt auf ein volles VLM-Pretraining; LingBot-VLAs gemeldeter 8-GPU-Trainingscluster mit 261 Samples/Sek liegt eine Größenordnung unter einem geschlossenen Frontier-Cluster.</p>
+
+<h2>3. Die Kostenseite: Rechenlauf, Feinabstimmung und der eigentliche Engpass</h2>
+
+<p>Der dritte Mechanismus ist Kosten je Lauf und Inferenz, sowie die Linie zwischen Rechenleistung und Daten. Das roboterseitige Training eines offenen Referenz-VLA ist der oben genannte US$30k&ndash;75k-A100-Lauf; der dahinterliegende Basis-VLM &mdash; PaliGemma, Llama 2, Eagle-2 oder Qwen3-VL &mdash; wurde auf Internetdaten vorab trainiert, eine Rechnung, die das Roboter-Modell erbt statt zu bezahlen. Das Post-Training auf einem neuen Roboter oder einer neuen Aufgabe ist noch günstiger: OpenVLA stimmt eine Aufgabe auf 8 A100s 5&ndash;15 Stunden auf 10&ndash;150 Demos ab, und LoRA erreicht Vollabstimmung bei Training von nur 1,4% der Parameter. Die Inferenzseite setzt dann das On-Robot-Budget: OpenVLA hält 15GB in bf16 und läuft etwa 6Hz auf einer einzelnen RTX 4090; pi0 gibt einen 50-Aktions-Chunk in 73ms auf einer 4090 aus; GR00T N1 sampelt einen 16-Aktions-Chunk in 63,9ms auf einer L40, N1.7 läuft mit etwa 16GB und 27,9ms; LingBot-VLA 2.0 bleibt unter 130ms auf einer 4090. Edge- und automotivegrade Einsätze passen diese auf Jetson Thor, Orin oder inländische Karten wie den Digiya S600 und Ascend an, wobei Quantisierung Speicher und Latenz senkt, zu einem gewissen Benchmark-Preis.</p>
+
+<p>In der Brokerage- und Übersichts-Literatur von 2026 wird der bindende Engpass als Daten statt Rechenleistung beschrieben. Ein Modell mit bereits breitem VLM-Backbone lässt sich mit einem bescheidenen Post-Training-Lauf auf einen Roboter richten; der teure Input sind teleoperierte Episoden, Cross-Embodiment-Abdeckung und die Closed-Loop-Fehlerproben, die aus echtem Einsatz kommen. Die Skalierungsbelege zu echten Roboter-Daten sind bislang monoton: LingBot-VLA meldet, dass die Erfolgsraten nach unten mit wachenden Pretraining-Daten von 3.000 auf 20.000 Stunden steigen, ohne Sättigung bei der 20.000-Stunden-Marke. Um die Daten zu strecken, setzen aktuelle Releases auf egozentrisches Menschenvideo, neural-generierte Trajektorien und Simulation statt nur auf echte Arme; GR00T N1.7 ergänzt 20K Stunden Menschenvideo, GR00T 2 greift auf 402.730 Stunden egozentrisches Filmmaterial zurück, und synthetische sowie Sim-Daten füllen die Lücken zwischen echten Chargen. Ein Gegenpol ist der Allgemeinmodell-Pfad: GPT-6 Astra trieb ohne Roboter-Trainingsdaten in einem gemeldeten Versuch einen Roboter auf 95% Blockstapel-Erfolg und erreichte auf einem Benchmark ein abgestimmtes pi0.5, doch seine Planungsinferenz läuft 13&ndash;18 Sekunden je Entscheidung gegen einige zehn Millisekunden bei einem spezialisierten VLA, womit dem dedizierten Bewegungskopf vorerst ein Fenster bleibt.</p>
+
+<p>Drei Punkte sind in den nächsten vier bis sechs Quartalen beobachtbar:</p>
+
+<ul>
+  <li><strong>Ob offene Basen die Eigen-Trainings-Marge weiter auffressen.</strong> Verfolgen Sie, ob chinesische und westliche Teams auf kostenlosen GR00T-, OpenVLA-, LingBot- oder Qwen-VL-Checkpoints mit Post-Training und eigenen Daten aufbauen, oder weiter einen großen VLM-Backbone von Grund auf trainieren; die Brokerage-Sicht ist, dass ein eigenständiges Drittanbieter-Robotergehirn sich schwer verkaufen lässt gegen die offene Basis und den selbst trainierten Vollstack-Anbieter. Beobachten Sie, wie viele neue chinesische VLAs Gewichte freigeben gegenüber geschlossenen internen Politiken.</li>
+  <li><strong>Ob die Rechenrechnung herunterkommt.</strong> Beobachten Sie, ob die jährlichen Tausend-GPU-Cluster-Kosten von RMB100&ndash;200 Mio. fallen, wenn inländische Beschleuniger (Ascend, Digiya S600) und Sub-1B-Modelle nach SmolVLA-Vorbild reifen, und ob H100-Liste und Sekundärpreise plus Lieferzeiten konvergieren; ein günstigerer Post-Training-Pfad würde die Hürde für mittelgroße Teams senken.</li>
+  <li><strong>Ob sich der Engpass weiter von Rechenleistung zu Daten verschiebt.</strong> Verfolgen Sie die Roboter-Daten in Stunden-Kaliber hinter neuen Releases &mdash; pi0 bei 10K, LingBot 1.0 bei 20K, LingBot 2.0 bei 60K &mdash; und ob die Erfolgsraten weiter mit den Stunden steigen, wie viel Menschenvideo, synthetische und Sim-Daten in die Mischung eingehen, und ob ein Weltmodell-Pfad, der künftiges Video neben Aktionen vorhersagt, den jährlichen Rechenaufwand verdoppelt.</li>
+</ul>
+
+<p>Kaliberhinweis: Episoden und Stunden werden hier nicht umgerechnet; das Internet-Pretraining des VLM-Backbones ist aus der roboterseitigen Trainingsrechnung ausgenommen. Parameterzahlen sind Papier- oder Modellkarten-Angaben, HF-BF16-Zählungen können leicht abweichen. Dollar-Umrechnungen der Cloud-Miete sind Schätzungen aus On-Demand- und Marketplace-Tarifen Dezember 2026 und schwanken mit Anbieter und Vertragsbindung; Trainingsrechenleistung, Datensatzgröße und Kosten geschlossener Quellen sind nicht offengelegt und werden hier nicht geschätzt. Benchmark-Erfolgsraten hängen von Daten und Recipe ab, und Suites sind nicht direkt vergleichbar. RMB rechnet zu 7,1 zum Dollar; diese Analyse ruht auf öffentlichen Dokumenten und ist keine Anlageberatung.</p>
+
+<h2>Quellen und Methode</h2>
+<ul class="related-links">
+  <li><a href="https://arxiv.org/html/2406.09246v1" target="_blank" rel="noopener">OpenVLA: An Open-Source Vision-Language-Action Model, arXiv 2406.09246</a> &mdash; 7B-Modell; 970k Open-X-Embodiment-Episoden; 64 A100-GPUs 14 Tage, 21.500 A100-Stunden, Batch 2048, 27 Epochen; Post-Training 8 A100 5&ndash;15 Stunden je Aufgabe auf 10&ndash;150 Demos; LoRA trainiert 1,4% der Parameter; 15GB bf16, ~6Hz RTX 4090.</li>
+  <li><a href="https://arxiv.org/pdf/2410.24164" target="_blank" rel="noopener">pi0: A Vision-Language-Action Flow Model for General Robot Control, arXiv 2410.24164</a> &mdash; 3,3B gesamt (PaliGemma 3B plus 300M Aktionsexperte); 10.000+ Teleoperationsstunden, 7 Konfigurationen, 68 Aufgaben; 50-Aktions-Chunk, 73ms je Chunk an Bord, bis zu 50Hz; pi0-small 470M ohne VLM-Initialisierung.</li>
+  <li><a href="https://arxiv.org/html/2503.14734" target="_blank" rel="noopener">GR00T N1: An Open Foundation Model for Generalist Humanoid Robots, arXiv 2503.14734</a> &mdash; Zweisystem-VLM plus DiT-Flow-Matching-Politik; GR00T-N1-2B insgesamt 2,2B mit 1,34B im VLM; 16-Aktions-Chunk, 63,9ms auf L40 in bf16.</li>
+  <li><a href="https://github.com/nvidia/isaac-gr00t" target="_blank" rel="noopener">NVIDIA Isaac GR00T N1.7 Release-Notes und Repository</a> &mdash; 3B-Basis-Checkpoint; Cosmos-Reason2-2B (Qwen3-VL)-Backbone; 20K Stunden EgoScale-Menschenvideo; Apache-2.0-Code, NVIDIA-Open-Model-License-Gewichte; ~40Hz auf RTX PRO 6000, ~28Hz auf Jetson AGX Thor mit TensorRT.</li>
+  <li><a href="https://research.nvidia.com/labs/gear/gr00t-2/" target="_blank" rel="noopener">NVIDIA GR00T 2: Scaling Robot Foundation Models</a> &mdash; 402.730 Stunden egozentrisches Menschenvideo, 10.184 Stunden UMI-Handdemos über 2.897 Aufgaben, 23.500 Stunden Roboter-Teleoperation; 2B; 40% Zero-Shot über 50 Aufgaben, 71% nach einer Demo, 95% nach fünf.</li>
+  <li><a href="https://arxiv.org/pdf/2307.15818.pdf" target="_blank" rel="noopener">RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control, arXiv 2307.15818</a> &mdash; 55B- und 5B-PaLI-X-Varianten, 12B-PaLM-E; RT-1-Roboter-Daten (13 Roboter, 17 Monate) plus auf 1B Beispiele gefiltertes WebLI; Roboter-Anteil 50% (PaLI-X) und 66% (PaLM-E); 6.000 Evaluationsläufe.</li>
+  <li><a href="http://www.shturl.cc/3bd4bc106aaa1aec697ac5cf9c53ba05" target="_blank" rel="noopener">Octo: An Open-Source Generalist Robot Policy, arXiv 2405.12213</a> &mdash; 27M- und 93M-Transformer-Politiken; 800k Open-X-Embodiment-Trajektorien; etwa 100 Trajektorien für das Post-Training auf Consumer-GPUs; MIT-Release.</li>
+  <li><a href="https://www.ifirsthand.com/guides/how-much-data-to-train-a-vla" target="_blank" rel="noopener">Firsthand, VLA Dataset Size: How Much Data to Train a VLA</a> &mdash; Datensatzgrößen je Modell in den eigenen Einheiten der Papiere; RT-2-, OpenVLA-, Octo-Episodenzahlen und Mischungsanteile, in Originaleinheiten ohne Umrechnung gehalten.</li>
+  <li><a href="https://arxiv.org/pdf/2611.18372" target="_blank" rel="noopener">Vision-Language-Action Models: A Life-Cycle Survey, arXiv 2611.18372</a> &mdash; Parameter-, Geschwindigkeits- und Hardware-Tabelle über RT-2, OpenVLA, TinyVLA, pi0, OpenVLA-OFT, GR00T N1, Gemini Robotics, SmolVLA, VLA-Adapter, VLA-0; Divergenz von ~1M Episoden zu 10K&ndash;20K Stunden; Menschenvideo-Ergänzungen in N1.7.</li>
+  <li><a href="https://github.com/yiran-xyz/lingbot-vla" target="_blank" rel="noopener">LingBot-VLA: A Pragmatic VLA Foundation Model, Repository und Modellkarte</a> &mdash; 4B; 20.000 Stunden Echtwelt-Daten aus 9 Zweihand-Konfigurationen; 8-GPU-Cluster mit 261 Samples/Sek; Gewichte auf Hugging Face und ModelScope; Skalierung von 3.000 auf 20.000 Stunden ohne gemeldete Sättigung.</li>
+  <li><a href="https://m.ithome.com/html/974115.htm" target="_blank" rel="noopener">IT Home, Ant Lingbo open-source LingBot-VLA 2.0, 8. Jul 2026</a> &mdash; 60.000 Stunden bereinigter Echtroboter-Daten (90.000 gefiltert auf 50.000 plus 10.000 destilliert aus 20.000 Stunden egozentrischem Video); 17 Roboter-Marken, 20 Konfigurationen; unter 130ms Inferenz auf RTX 4090; Digiya-S600- und NVIDIA-Thor/Orin-Anpassung.</li>
+  <li><a href="https://www.caixin.com/2026-10-29/102498620.html" target="_blank" rel="noopener">Caixin, Zhiyuan-Umsatz nahe RMB2 Mrd. im H1, Antwort auf die Debatte „KI stört Embodied AI", 29. Okt 2026</a> &mdash; Zhiyuan mietet Rechenleistung; Trainingskapazität mehreren tausend NVIDIA-H100s gleichwertig (Co-Präsident Yao Maoqing); 30% Hardware, 70% Intelligenz; Astra-Modell-Inferenz etwa 18 Sekunden je Entscheidung.</li>
+  <li><a href="https://36kr.com/p/4104666712393224" target="_blank" rel="noopener">36Kr, Embodied AI: Der Preis des frühen Ruhms, 9. Dez 2026</a> &mdash; Tausend-GPU-Cluster etwa RMB100&ndash;200 Mio. jährlich; Yuanli-Lingjiu-CEO Tang Wenbin zur RMB100-Mio.-Rechenschwelle; ein paar VLA-Demos RMB30&ndash;50 Mio. im Jahr, Weltmodell über RMB100 Mio.; H100-Liste US$20&ndash;23k, chinesischer Sekundärmarkt über US$30k; Figure US$3,5 Mrd. für bis zu 100.000 NVIDIA-Chips, Option Richtung US$6 Mrd.; Zhiyuan-Trainingschips nahe zehntausend; 300-köpfiges Personal etwa RMB300 Mio. im Jahr.</li>
+  <li><a href="http://m.microbell.cn/wap_detail.aspx?id=9b8bae36c446b6a548fafddde77abe5a" target="_blank" rel="noopener">Zhongtai Securities, Humanoid-Robot-Ausblick 2027: Modell-Knick erreicht, Realmasse im Transit, 28. Nov 2026</a> &mdash; GPT-6 Astra 95% Blockstapel ohne Roboter-Daten, erreicht abgestimmtes pi0.5 auf RoboDojo; Apple HALO etwa 300 Stunden synthetische Clips, 250 H100s 48 Stunden, 91% Einzelaufgabe auf Unitree G1; pi0.5 einige zehn Millisekunden; Einsatz- und Amortisations-Benchmarks.</li>
+  <li><a href="https://voxel51.com/blog/vla-models-compared" target="_blank" rel="noopener">Voxel51, 2026 VLA Model Comparison: OpenVLA, pi0, GR00T, SmolVLA</a> &mdash; offene Gewichte, Lizenzen, Größen, Aktionsausgaben und Trainingsdaten je Familie; Helix 7B VLM plus 80M Policy; Gemini Robotics geschlossen; SmolVLA 450M, 22,9K Episoden.</li>
+  <li><a href="https://iotdigitaltwinplm.com/robot-foundation-model-leaderboard-december-2026-spirit-v1-8-pi0-5-gr00t-xiaomi-robotics-benchmarks-compared/" target="_blank" rel="noopener">Robot Foundation Models Compared, Dezember 2026 Leaderboard</a> &mdash; offene Gewichte vs geschlossen, Lizenzen und offengelegte Ergebnisse; pi0.6 proprietär mit Recap RL; Xiaomi-Robotics-1 Apache 2.0; pi0.5-openpi-Gewichte unter Apache-2.0-Repo mit separater Gemma-Lizenz.</li>
+  <li><a href="https://dev.to/devtoaaron/cloud-gpu-price-changes-2026-98-rises-11-cuts-318d" target="_blank" rel="noopener">Cloud GPU Price Changes 2026, Anbieter-Erhebung Dezember 2026</a> &mdash; A100 80GB SXM Median US$2,99/Std. (US$1,39&ndash;4,24); H100 SXM Median US$4,43/Std. (US$2,60&ndash;11,06); L40S Median US$1,57; On-Demand- und Marketplace-Tarife.</li>
+  <li><a href="https://reportify.cn/reports/1312099725083807744" target="_blank" rel="noopener">Reportify-Brokerage-Note, Humanoide Roboter: Vollstack-Eigenentwickler führen die Landschaft, 26. Okt 2026</a> &mdash; Vier-Schichten-Steuerung (Planung, Aktionsgenerierung, Ganzkörpersteuerung, Gelenk-Servo); Sicht, dass ein eigenständiges Drittanbieter-Robotergehirn sich gegen offene Basen und Vollstack-Anbieter schwer monetisieren lässt; Einsatz-Amortisierung für radgetragenen Zweihand- und Beinhandling.</li>
+</ul>
+
+<p class="related-note">Episoden und Stunden werden nicht umgerechnet; das VLM-Backbone-Internet-Pretraining ist aus der roboterseitigen Trainingsrechnung ausgenommen. Geschlossene Rechenleistung, Daten und Kosten sind nicht offengelegt; Benchmark-Suites sind nicht direkt vergleichbar. RMB7,1 zum Dollar; Analyse auf öffentliche Dokumente, keine Anlageberatung.</p>
+
+<h2>Verwandte Analysen</h2>
+<ul class="related-links">
+  <li><a href="china-embodied-data-cost-curve.html">China's Embodied-Data Cost Curve: Teleop Frames, Hourly Rates and the Simulation Share</a></li>
+  <li><a href="deepseek-embodied-ai-bet.html">DeepSeek's Embodied Bet: Buying the Three Pieces of the Robot Stack, Then Hiring to Validate</a></li>
+  <li><a href="china-humanoid-oem-gross-margin.html">Chinese Humanoid OEMs: Healthy Gross Margins, Negative Net Profit, and the Compute Slot Inside the BOM</a></li>
+</ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html" style="color:#fff;"><span>China Robotics <b style="color:#fbbf24;">Insider</b></span></a>
+        <p>Ein unabhängiger Guide zur chinesischen Robotik-Industrie — Gründer, Unternehmen, Geschichte und Produkte.</p>
+      </div>
+      <div>
+        <h4>Entdecken</h4>
+        <a href="history.html">Geschichte</a>
+        <a href="people.html">Köpfe</a>
+        <a href="companies.html">Unternehmen</a>
+        <a href="products.html">Produkte</a>
+        <a href="database/index.html">Datenbank</a>
+      </div>
+      <div>
+        <h4>Sparten</h4>
+        <a href="companies.html#humanoid">Humanoide &amp; Embodied AI</a>
+        <a href="companies.html#industrial">Industrieroboter</a>
+        <a href="companies.html#service">Service &amp; Reinigung</a>
+        <a href="companies.html#components">Komponenten</a>
+      </div>
+      <div>
+        <h4>Analysen</h4>
+        <a href="articles.html">Alle Artikel</a>
+        <a href="humanoid-robot-race.html">Das Rennen der Humanoiden</a>
+        <a href="china-industrial-robots.html">Industrieroboter</a>
+        <a href="china-robot-exports.html">Robotik-Exporte</a>
+      </div>
+      <div>
+        <h4>Seite</h4>
+        <a href="about.html">Über uns</a>
+        <a href="privacy.html">Datenschutz</a>
+        <a href="terms.html">Nutzungsbedingungen</a>
+        <a href="contact.html">Kontakt</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+      <div>
+        <h4>Sprache</h4>
+        <a href="../index.html">English</a>
+        <a href="../ko/index.html">한국어</a>
+        <a href="index.html">Deutsch</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> China Robotics Insider. Alle Rechte vorbehalten.</span>
+      <span>Unabhängige Redaktion · keine Zugehörigkeit zu den gelisteten Unternehmen.</span>
+    </div>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

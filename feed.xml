@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 02 Jan 2027 01:20:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 02:40:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Training a Robot VLA Is Not the Expensive Part: Open Weight Bases, Data and the Thousand-GPU Cluster Carry the Cost</title>
+    <link>https://www.robotichina.com/vla-model-compute-cost.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/vla-model-compute-cost.html</guid>
+    <pubDate>Sat, 02 Jan 2027 02:40:00 +0000</pubDate>
+    <description>OpenVLA trained its 7B VLA in 21,500 A100-hours (~US$30k&ndash;75k cloud rental), excluding the VLM backbone internet pretraining. Open bases run Octo 27M to GR00T N1.7 3B and LingBot 4B; closed tracks keep weights and data private. The binding constraint is data, not GPU hours; thousand-GPU clusters run RMB100&ndash;200m a year.</description>
+    <media:content url="https://www.robotichina.com/assets/products/vla-model-compute-cost.webp" medium="image"/>
+  </item>
   <item>
     <title>China Robot Exports Have No Single Customs Number: Cleaning, Bionic and Arms Are Separate Baskets</title>
     <link>https://www.robotichina.com/china-robot-export-customs-breakdown.html</link>
