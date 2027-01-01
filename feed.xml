@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 01:20:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 01:20:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>China Robot Exports Have No Single Customs Number: Cleaning, Bionic and Arms Are Separate Baskets</title>
+    <link>https://www.robotichina.com/china-robot-export-customs-breakdown.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-robot-export-customs-breakdown.html</guid>
+    <pubDate>Sat, 02 Jan 2027 01:20:00 +0000</pubDate>
+    <description>Robot exports split across separate HS headings: industrial arms 8479.50, bionic humanoids/quadrupeds 8479.8970, cleaning machines 8508, parts under 8483/8501/8537. The wide RMB24.85bn basket is over 70% cleaning; the three baskets are not additive; 2025 surplus is thin and 72.1% of imports still come from Japan.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-robot-export-customs-breakdown.webp" medium="image"/>
+  </item>
   <item>
     <title>Chinese Humanoid OEMs: Gross Margins Look Fine, Net Profit Is Mostly Negative</title>
     <link>https://www.robotichina.com/china-humanoid-oem-gross-margin.html</link>
