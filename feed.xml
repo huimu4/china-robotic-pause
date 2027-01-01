@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 00:40:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 01:20:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Chinese Humanoid OEMs: Gross Margins Look Fine, Net Profit Is Mostly Negative</title>
+    <link>https://www.robotichina.com/china-humanoid-oem-gross-margin.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/china-humanoid-oem-gross-margin.html</guid>
+    <pubDate>Fri, 01 Jan 2027 01:20:00 +0000</pubDate>
+    <description>Unitree keeps a 63.18% humanoid segment margin but per-unit gross profit fell 42%; UBTECH and Dobot still post net losses despite 46&ndash;55% gross margins. R&amp;D, sales and management absorb the hardware profit; the BOM falls fast, the price falls faster.</description>
+    <media:content url="https://www.robotichina.com/assets/products/china-humanoid-oem-gross-margin.webp" medium="image"/>
+  </item>
   <item>
     <title>China Eldercare Robots: Institutions and Government Buy, Households Lag</title>
     <link>https://www.robotichina.com/china-eldercare-robot-purchase-finance.html</link>
