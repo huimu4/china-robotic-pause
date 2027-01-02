@@ -5,8 +5,16 @@
   <link>https://www.robotichina.com/articles.html</link>
   <description>Independent analysis of China's robotics and semiconductor industries.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 02 Jan 2027 02:40:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 08:10:00 +0000</lastBuildDate>
   <atom:link href="https://www.robotichina.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Spare Parts and Repair Out-earn New Robot Arms: Why Chinese OEMs Still Hide the Aftermarket Inside Project Margins</title>
+    <link>https://www.robotichina.com/robot-aftermarket-spare-parts-margin.html</link>
+    <guid isPermaLink="true">https://www.robotichina.com/robot-aftermarket-spare-parts-margin.html</guid>
+    <pubDate>Sat, 02 Jan 2027 08:10:00 +0000</pubDate>
+    <description>UR cobot parts catalog lists a UR5e at US$39,083; aftermarket parts and service run 30-50% gross margin against 10-20% on new machines, services about 2.5x the new-equipment operating margin. China's 2.03m installed robots pay the bills; FANUC service is 16.5% of group sales, Komatsu aftermarket ratio 51%. Chinese listed OEMs still book service inside project-system margin and do not break out a service segment.</description>
+    <media:content url="https://www.robotichina.com/assets/products/robot-aftermarket-spare-parts-margin.webp" medium="image"/>
+  </item>
   <item>
     <title>Training a Robot VLA Is Not the Expensive Part: Open Weight Bases, Data and the Thousand-GPU Cluster Carry the Cost</title>
     <link>https://www.robotichina.com/vla-model-compute-cost.html</link>
